@@ -1,4 +1,4 @@
-# Báo cáo vận hành 2026-12-24 08:36 UTC
+# Báo cáo vận hành 2026-12-24 08:37 UTC
 
 ## Cần Founder
 - Apify: Tạo tài khoản, bật 2FA, kiểm tra Việt Nam có trong mục Payouts
@@ -29,21 +29,21 @@
 ## Ngách chờ AI thẩm định
 | Ngách | Actor | Người dùng 30 ngày | Người mới điển hình | Điểm |
 |---|---:|---:|---:|---:|
-| stock analyzer | 3 | 911 | 224.5 | 110.65 |
-| reels profiles | 4 | 861 | 179 | 88.36 |
-| zealand job | 3 | 549 | 143 | 74.5 |
-| domains anchors | 4 | 286 | 92 | 60.15 |
-| products categories | 3 | 497 | 117.5 | 55.56 |
-| editor nano | 3 | 401 | 103 | 52.91 |
-| wildberries prices | 4 | 216 | 63 | 42.0 |
-| seek jobs | 7 | 765 | 60 | 39.37 |
-| workday careers | 3 | 280 | 73 | 38.06 |
-| alibaba aliexpress | 3 | 323 | 78 | 37.67 |
-| australia zealand | 4 | 555 | 66 | 34.72 |
-| backlink backlinks | 7 | 392 | 46 | 34.38 |
-| jobs work | 4 | 423 | 77 | 33.13 |
-| work home | 4 | 423 | 77 | 33.13 |
-| estate germany | 4 | 178 | 50 | 31.18 |
+| nano banana | 7 | 634 | 44.5 | 30.81 |
+| backlinks referring | 5 | 286 | 46 | 30.08 |
+| image visual | 4 | 716 | 56 | 29.25 |
+| reels keyword | 14 | 789 | 44 | 29.05 |
+| hirist jobs | 4 | 212 | 54 | 29.04 |
+| jobs workday | 7 | 595 | 50 | 27.9 |
+| companies profiles | 3 | 203 | 48.5 | 23.17 |
+| videos keyword | 14 | 493 | 28 | 23.06 |
+| http request | 7 | 557 | 38.5 | 22.88 |
+| reels plays | 7 | 261 | 32 | 22.44 |
+| india gulf | 4 | 978 | 53 | 21.68 |
+| cloudflare bypass | 5 | 138 | 29.5 | 21.59 |
+| citations sources | 6 | 229 | 35 | 21.4 |
+| taobao product | 6 | 2245 | 37 | 20.01 |
+| request runner | 3 | 149 | 38.5 | 19.9 |
 
 ## Việc bị kẹt
 - Không có

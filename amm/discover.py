@@ -78,10 +78,14 @@ def niches(items, min_actors=3, min_users=60):
 def probe(query, get=get_json):
     """Đo một ngách trước khi xây: người mới (hạng 10, 25, trung vị) có khách không?
 
-    API chỉ trả tối đa 100 kết quả và tìm kiếm khá rộng, nên phải đọc `top` để loại kết quả lạc đề.
+    Chỉ tính Actor có đủ các từ của truy vấn trong tên, vì tìm kiếm của Apify trả nhiều kết quả
+    lạc đề. API trả tối đa 100 kết quả, nên ngách rất đông có thể bị đếm thiếu.
     """
     q = urllib.parse.urlencode({"search": query, "limit": 100})
-    items = sorted(get(f"https://api.apify.com/v2/store?{q}")["data"]["items"], key=users30, reverse=True)
+    need = query.lower().split()
+    items = [i for i in get(f"https://api.apify.com/v2/store?{q}")["data"]["items"]
+             if all(w in f"{i.get('title')} {i['name']}".lower() for w in need)]
+    items.sort(key=users30, reverse=True)
     counts = [users30(i) for i in items]
     return {
         "query": query, "found": len(items), "rank10": counts[9] if len(counts) > 9 else 0,

@@ -124,7 +124,7 @@ class DiscoverTest(unittest.TestCase):
         self.assertEqual(len(got), 2)
 
     def test_probe_reports_newcomer_positions(self):
-        items = [actor(str(n), "T", n) for n in range(30)]
+        items = [actor(str(n), "T", n) for n in range(30)] + [actor("x", "Khac", 999)]
         got = discover.probe("t", get=lambda url: {"data": {"items": items}})
         self.assertEqual((got["found"], got["rank10"], got["rank25"], got["median"]), (30, 20, 5, 14.5))
         self.assertEqual(discover.probe("t", get=lambda url: {"data": {"items": []}})["median"], 0)

@@ -1,2 +1,17 @@
 {"at": "2026-12-24T08:35:13+00:00", "event": "task_done", "task": "discover_apify", "detail": "300 mục, 14 mới"}
 {"at": "2026-12-24T08:35:13+00:00", "event": "task_done", "task": "review_experiments", "detail": "không đổi"}
+{"at": "2026-12-24T08:37:16+00:00", "event": "verdict", "id": "apify:stock analyzer", "text": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"}
+{"at": "2026-12-24T08:37:16+00:00", "event": "verdict", "id": "apify:reels profiles", "text": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"}
+{"at": "2026-12-24T08:37:16+00:00", "event": "verdict", "id": "apify:zealand job", "text": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"}
+{"at": "2026-12-24T08:37:16+00:00", "event": "verdict", "id": "apify:products categories", "text": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"}
+{"at": "2026-12-24T08:37:16+00:00", "event": "verdict", "id": "apify:editor nano", "text": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"}
+{"at": "2026-12-24T08:37:16+00:00", "event": "verdict", "id": "apify:wildberries prices", "text": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"}
+{"at": "2026-12-24T08:37:16+00:00", "event": "verdict", "id": "apify:seek jobs", "text": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"}
+{"at": "2026-12-24T08:37:16+00:00", "event": "verdict", "id": "apify:alibaba aliexpress", "text": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"}
+{"at": "2026-12-24T08:37:16+00:00", "event": "verdict", "id": "apify:australia zealand", "text": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"}
+{"at": "2026-12-24T08:37:16+00:00", "event": "verdict", "id": "apify:jobs work", "text": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"}
+{"at": "2026-12-24T08:37:16+00:00", "event": "verdict", "id": "apify:work home", "text": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"}
+{"at": "2026-12-24T08:37:16+00:00", "event": "verdict", "id": "apify:estate germany", "text": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"}
+{"at": "2026-12-24T08:37:16+00:00", "event": "verdict", "id": "apify:domains anchors", "text": "Loại: cần dữ liệu backlink trả phí, vượt vốn"}
+{"at": "2026-12-24T08:37:17+00:00", "event": "verdict", "id": "apify:backlink backlinks", "text": "Loại: cần dữ liệu backlink trả phí, vượt vốn"}
+{"at": "2026-12-24T08:37:17+00:00", "event": "verdict", "id": "apify:workday careers", "text": "Để dành: có thể thêm Workday vào E03; cần kiểm tra điều khoản trước"}

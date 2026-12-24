@@ -18,6 +18,7 @@ Danh sách: [opportunities.csv](opportunities/opportunities.csv), `python3 -m am
 - 142.475 Actor. Hạng 1.000 có 86 người dùng/30 ngày; hạng 5.000 còn 5 [S26].
 - Apify nói trả nhà phát triển khoảng $1,4–2 triệu mỗi tháng; con số chưa được kiểm toán [S35]. Phần lớn chảy về số ít sản phẩm.
 - Người bán tự công bố: $466 trong khoảng 3 tháng, 64% đến từ một sản phẩm [S36].
+- Dữ liệu mở hợp lệ có rất ít người dùng: FDA, World Bank, OpenAlex, GitHub, npm đều có trung vị 1 người dùng/30 ngày. Cầu lớn nằm ở việc cào trang thương mại, loại ta tránh vì điều khoản. **Chưa có ứng viên E04 đạt chuẩn.**
 - Bị loại nhờ đo trước: hóa đơn điện tử EU, gói thầu chính phủ, quét Supabase, sitemap, SEC, bằng sáng chế.
 
 ## Những điều làm thay đổi kế hoạch ban đầu

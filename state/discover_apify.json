@@ -16,7 +16,7 @@
    "quarra/adobe-stock-analyzer"
   ],
   "first_seen": "2026-12-24T03:54:32+00:00",
-  "verdict": null
+  "verdict": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"
  },
  "apify:threads keywords": {
   "id": "apify:threads keywords",
@@ -54,7 +54,7 @@
    "khadinakbar/instagram-reels-scraper"
   ],
   "first_seen": "2026-12-24T03:54:32+00:00",
-  "verdict": null
+  "verdict": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"
  },
  "apify:zealand job": {
   "id": "apify:zealand job",
@@ -73,7 +73,7 @@
    "abotapi/seek-scraper"
   ],
   "first_seen": "2026-12-24T03:54:32+00:00",
-  "verdict": null
+  "verdict": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"
  },
  "apify:douyin user": {
   "id": "apify:douyin user",
@@ -149,7 +149,7 @@
    "cheapapi/backlink-checker"
   ],
   "first_seen": "2026-12-24T03:54:32+00:00",
-  "verdict": null
+  "verdict": "Loại: cần dữ liệu backlink trả phí, vượt vốn"
  },
  "apify:products categories": {
   "id": "apify:products categories",
@@ -168,7 +168,7 @@
    "automation-lab/trendyol-scraper"
   ],
   "first_seen": "2026-12-24T03:54:32+00:00",
-  "verdict": null
+  "verdict": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"
  },
  "apify:editor nano": {
   "id": "apify:editor nano",
@@ -187,7 +187,7 @@
    "pnda/ai-image-generator"
   ],
   "first_seen": "2026-12-24T03:54:32+00:00",
-  "verdict": null
+  "verdict": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"
  },
  "apify:wildberries prices": {
   "id": "apify:wildberries prices",
@@ -206,7 +206,7 @@
    "blueskyscraper/wildberries-scraper"
   ],
   "first_seen": "2026-12-24T03:54:32+00:00",
-  "verdict": null
+  "verdict": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"
  },
  "apify:holehe osint": {
   "id": "apify:holehe osint",
@@ -263,7 +263,7 @@
    "bovi/seek-jobs-scraper"
   ],
   "first_seen": "2026-12-24T03:54:32+00:00",
-  "verdict": null
+  "verdict": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"
  },
  "apify:workday careers": {
   "id": "apify:workday careers",
@@ -282,7 +282,7 @@
    "gooyer.co/myworkdayjobs"
   ],
   "first_seen": "2026-12-24T03:54:32+00:00",
-  "verdict": null
+  "verdict": "Để dành: có thể thêm Workday vào E03; cần kiểm tra điều khoản trước"
  },
  "apify:alibaba aliexpress": {
   "id": "apify:alibaba aliexpress",
@@ -301,7 +301,7 @@
    "zen-studio/product-search-by-image"
   ],
   "first_seen": "2026-12-24T03:54:32+00:00",
-  "verdict": null
+  "verdict": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"
  },
  "apify:profiles instagram": {
   "id": "apify:profiles instagram",
@@ -339,7 +339,7 @@
    "abotapi/seek-scraper"
   ],
   "first_seen": "2026-12-24T03:54:32+00:00",
-  "verdict": null
+  "verdict": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"
  },
  "apify:backlink backlinks": {
   "id": "apify:backlink backlinks",
@@ -358,7 +358,7 @@
    "cheapapi/backlink-checker"
   ],
   "first_seen": "2026-12-24T03:54:32+00:00",
-  "verdict": null
+  "verdict": "Loại: cần dữ liệu backlink trả phí, vượt vốn"
  },
  "apify:jobs work": {
   "id": "apify:jobs work",
@@ -377,7 +377,7 @@
    "glasswing/remote-jobs-scraper"
   ],
   "first_seen": "2026-12-24T03:54:32+00:00",
-  "verdict": null
+  "verdict": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"
  },
  "apify:work home": {
   "id": "apify:work home",
@@ -396,7 +396,7 @@
    "glasswing/remote-jobs-scraper"
   ],
   "first_seen": "2026-12-24T03:54:32+00:00",
-  "verdict": null
+  "verdict": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"
  },
  "apify:linkedin find": {
   "id": "apify:linkedin find",
@@ -434,7 +434,7 @@
    "igolaizola/immobilienscout24-scraper"
   ],
   "first_seen": "2026-12-24T03:54:32+00:00",
-  "verdict": null
+  "verdict": "Loại: cào trang thương mại, rủi ro điều khoản, đối thủ mạnh"
  },
  "apify:apollo alternative": {
   "id": "apify:apollo alternative",
