@@ -1,6 +1,8 @@
 # E02: Website trọn gói cho cửa hàng Việt Nam
 
 > **Tạm dừng 24/12/2026:** cần Founder vận hành thường xuyên. Tài liệu giữ lại để dùng khi điều kiện thay đổi.
+>
+> **Tìm khách hợp lệ:** Nghị định 91/2020 coi tin nhắn quảng cáo gửi khi chưa được đồng ý là tin rác, và cấm gửi tới số trong danh sách không quảng cáo ([văn bản](https://www.qtsc.com.vn/uploads/files/2020/09/07/91_2020_ND-CP.pdf)). Bộ Công an đang có [dự thảo thay thế](https://lsvn.vn/bo-cong-an-de-xuat-doanh-nghiep-khong-duoc-che-giau-nguon-goi-khi-quang-cao-a179186.html). Cách còn lại là để khách tự tìm đến: trang mẫu công khai, nội dung tìm kiếm, sàn dịch vụ. Các cách này chưa được thử. Đây là tóm tắt từ kết quả tìm kiếm, không phải tư vấn pháp lý.
 
 **Giả thuyết:** cửa hàng quen biết sẽ đặt cọc cho website một trang giá 1.500.000 đồng, thấp hơn mức 3–10 triệu mà Sapo nêu [S6].
 

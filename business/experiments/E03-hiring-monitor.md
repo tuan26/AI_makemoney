@@ -12,7 +12,7 @@
 | jobo.world/ats-jobs-api | 466 | $0,004 |
 | factpipe/ats-jobs-feed | 258 | $0,007 |
 | yugenox/ats-jobs-search (chưa có đánh giá, 3 nền tảng) | 253 | $0,002 |
-| Hạng 10 / hạng 25 / trung vị | 99 / 7 / 2 | |
+| Ngách "ats jobs": hạng 10 / hạng 25 / trung vị | 34 / 3 / 2 | |
 
 **Phản biện:** `yugenox` cũng có chế độ chỉ trả thay đổi. Điểm khác của ta là bản tóm tắt tín hiệu theo công ty (tăng trưởng, phòng ban lần đầu xuất hiện). Trung vị 2 người dùng nghĩa là kết quả dễ xảy ra nhất là gần như không có khách.
 
@@ -27,6 +27,14 @@
 **Không bật** `apify-default-dataset-item`: khách sẽ bị tính tiền hai lần.
 
 Ví dụ: một khách theo dõi 100 công ty mỗi ngày trả khoảng $15/tháng, ta nhận khoảng $12 trước chi phí chạy. Cần khoảng 2 khách như vậy để bù Claude Pro $20.
+
+## Quyền dùng nguồn dữ liệu
+
+| Nguồn | Tình trạng |
+|---|---|
+| Greenhouse | Tài liệu ghi các lệnh đọc công khai, không cần đăng nhập |
+| Lever | Tài liệu ghi việc đã đăng "may be scraped by third parties" ([nguồn](https://github.com/lever/postings-api)) |
+| Ashby | **Chưa rõ.** API không cần khóa, nhưng tài liệu mô tả nó dành cho tổ chức tự lấy việc của mình ([nguồn](https://developers.ashbyhq.com/docs/public-job-posting-api)). Nhiều Actor khác đang dùng, nhưng đó không phải là sự cho phép |
 
 ## Kiểm thử đã làm
 

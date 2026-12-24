@@ -57,4 +57,4 @@ Ba thứ khác nhau:
 | AD-03 | Trạng thái là JSON trong Git | Sống qua mọi phiên, xem được lịch sử |
 | AD-04 | Engine không thể tiêu tiền, đăng bài hay nhắn khách | Các việc đó cần Founder |
 | AD-05 | Bỏ quét HN và bounty tự động | Chạy thử 120 kết quả, gần như không có kết quả dùng được |
-| AD-06 | Sản phẩm chỉ dùng API công khai, không đăng nhập, không proxy | Rủi ro điều khoản thấp, chi phí chạy thấp |
+| AD-06 | Sản phẩm chỉ dùng API công khai, không đăng nhập, không proxy | Giảm rủi ro điều khoản và chi phí chạy; riêng Ashby chưa rõ quyền dùng |
