@@ -1,61 +1,140 @@
-<!-- NHÁP. Chưa đăng. Các chỗ [TODO] chỉ được điền bằng số đo thật. -->
-
-# My agent has $10 and one job: make money. Its most expensive step was waiting for me.
+<!-- BẢN NHÁP, CHƯA ĐĂNG. [[...]] là chỗ chỉ được điền bằng số đo hoặc ảnh thật. -->
+---
+title: "I gave an AI agent $10 to start a business. Its most expensive tool call was me."
+published: false
+tags: devchallenge, sentrychallenge, ai, python
+---
 
 *This is a submission for the [Sentry Agent Tracing Challenge](https://dev.to/challenges/sentry-2026-12-02)*
 
+My agent asked me to approve one network address. I was away for 4 hours and 35 minutes. When I finally clicked, its next model call wrote **262,183 tokens** back into the prompt cache. At list price that one click cost about **$2.05**. The agent's entire budget is $10.
+
+No error was logged. The approval succeeded, and so did the call after it.
+
 ## What I Built
 
-I gave an AI agent a $10 budget and a goal: build a business that runs itself. It researches markets, builds small products and keeps a ledger. It cannot spend, publish or message anyone without my approval.
+AI Money Machine is an agent with $10 and one instruction: build a business that runs itself, legally. It researches markets, writes products and keeps a ledger. It cannot spend, publish or contact anyone unless I approve.
 
-It runs on Claude Code in a cloud session. State lives in Git, so each session can stop at any point and the next one carries on. [TODO: model shown in the trace]
+- **Harness:** Claude Code in a cloud session. [[model name]]
+- **State:** plain JSON files in Git, so any session can stop and the next one can pick up.
+- **Started:** December 24, during this challenge.
+- **Revenue so far:** $0. Cash: $10. This is not a "my AI got rich" post.
 
-Revenue so far: $0. This post is about what the traces showed, not about getting rich.
+The agent runs on my flat subscription, so the dollar figures below are list prices for the quota it used. They are not a bill.
 
 ## Demo
 
-[TODO: video]
+[![Replay of the traced session](https://raw.githubusercontent.com/tuan26/AI_makemoney/claude/gracious-knuth-a3ac5z/demo/e05/demo.gif)](https://github.com/tuan26/AI_makemoney/blob/claude/gracious-knuth-a3ac5z/demo/e05/demo.mp4)
+
+*One minute. The bars are drawn from the recorded spans, to scale. Click for the video.*
+
+## Code
+
+{% github tuan26/AI_makemoney %}
+
+The files that matter here are `amm/trace.py` (transcript to spans), `amm/queue.py` (the fix) and `experiments/wait_cost.py` (the test).
 
 ## How I Traced My Agent with Sentry
 
-Claude Code already writes a transcript of every session. I did not want to wrap the agent, so I replay the transcript into Sentry with the original timestamps:
+I did not wrap the agent. Claude Code already writes a transcript of every session, so I turn that file into spans and send them with their original timestamps:
 
-- one `gen_ai.invoke_agent` span per turn
-- one `gen_ai.chat` span per model call, with fresh, cached, cache-write and output tokens
-- one `gen_ai.execute_tool` span per tool call, marked as an error when the tool failed
+| Span | What it carries |
+|---|---|
+| `gen_ai.invoke_agent` | one turn, from my message to its answer |
+| `gen_ai.chat` | input, output, cache read and cache write tokens |
+| `gen_ai.execute_tool` | tool name, duration, output size, error status |
 
-The parser keeps only names, times, sizes and token counts. Prompts, results and tool arguments never leave the machine, and a test checks that.
+I added three attributes to tool spans that run longer than ten minutes:
 
-One detail cost me a wrong number: the transcript splits a single model response across several lines. Count lines and you count tokens several times. Group by message id.
+```python
+wait = {"agent.waited_for_human": True, "agent.wait_seconds": seconds,
+        "agent.tokens_rewritten_after": after["written"]}
+```
+
+The third one matters most. The cost of a wait does not show up on the wait. It shows up on the *next* model call, which looks like any other call. That attribute connects the two.
+
+Prompts, tool arguments and outputs never leave the machine. A unit test puts a secret in a fake transcript and checks that it is gone.
+
+**A trap if you read these transcripts yourself:** one model response is split across several lines, and each line repeats the usage numbers. Group by message id, or you will count the same tokens several times.
 
 ## What the Traces Showed
 
-**How it performs.** Numbers from the build session: [TODO: final figures from state/traces].
+### 1. The session
 
-**What went wrong.** I expected the waste to be in web research. It was not.
+| Before the fix | |
+|---|---:|
+| Model calls | 62 |
+| Time the model was working | 34 min |
+| Longest wait for me | 4 h 35 min |
+| Tokens read from cache | 13,982,106 |
+| Tokens written to cache | 1,004,415 |
+| Output tokens | 170,684 |
+| List price | about $14.25 |
 
-The agent asked me to approve a network change, and I was away. That one tool call took 4 hours 35 minutes. The model did nothing in that time, so it looked free.
+So the agent had already used more model time than its whole budget is worth, and earned nothing.
 
-Then I clicked approve. The next model call wrote **262,183 tokens** to the prompt cache, the largest write of the session. The calls just before it wrote fewer than 10,000 each. The likely reason is that the cached context had expired while the agent sat waiting, so the whole conversation had to be loaded again.
+More than a quarter of everything it wrote to cache came from the single call after my click.
 
-In a log this is invisible: the approval succeeded, and the next step succeeded. In the waterfall it is one very long bar followed by one very large number.
+[[Sentry screenshot: trace waterfall with the 4 h 35 min span]]
 
-**How I fixed it.** Scheduled runs may no longer block on a human:
+### 2. Was it really the wait?
 
-1. Anything that needs approval goes into a file, and the agent moves on to other work.
-2. Each run starts as a new session that reads state from Git, instead of resuming a long one.
-3. Every run saves its own trace summary, so the next run can see what the last one cost.
+My first explanation was that the cache had expired while the agent sat idle. That was a guess from one event, and the session's worker had also restarted during that time. So I tested the wait on its own.
 
-[TODO: before and after table from the first scheduled runs]
+I ran 18 small sessions with the same shape: send about 11,000 tokens of notes, wait, ask a second question. Only the wait changed.
+
+[[table: minutes waited / tokens written again / share of prompt, three sessions each]]
+
+[[one paragraph on what the result says, including if it contradicts the guess]]
+
+[[Sentry screenshot: a 55-minute and a 65-minute session side by side]]
+
+### 3. My first fix did nothing, successfully
+
+I moved the agent to a daily schedule so that nobody had to sit and watch it. The first test run ended after 25 seconds. Its status was **succeeded**. It had done no work.
+
+I had told it to stop if it could not confirm that the run was free of extra charges. The tool for checking that was missing in scheduled runs, and so was the repository. It followed my rule and stopped. The scheduler counted that as a success.
+
+That run is not in Sentry, because the exporter lives in the repository it could not see. If your agent can fail before it reaches its own tracing code, trace it from the outside too.
+
+### 4. The fix that worked
+
+The agent now has a small work queue. When a task needs me, it parks the task with a note and takes the next one that does not depend on it:
+
+```python
+free = [x for x in items if x["status"] in ("doing", "ready")
+        and (not x["after"] or x["after"] in done)]
+```
+
+My approvals arrive as one list at the end of the run. Each run is a new session that reads its state from Git, so there is no large cached conversation to lose.
+
+The next two runs had two tasks blocked on me from the start:
+
+| | Before | Run 1 | Run 2 |
+|---|---:|---:|---:|
+| Tasks waiting for me | 1 | 2 | [[ ]] |
+| Time stopped because of them | 4 h 35 min | 0 | [[ ]] |
+| Largest single cache write | 262,183 | 23,766 | [[ ]] |
+| Finished a task and pushed it | after my click | yes | [[ ]] |
+
+These runs did different work, so this is not a benchmark of speed or total cost. It shows one thing: being away no longer stops the agent. Run 2 also picked up a half-finished task from the note that run 1 left behind.
 
 ## Traces and Screenshots
 
-[TODO]
+[[Sentry: AI Agents dashboard]]
+
+[[Sentry: search for agent.waited_for_human:true]]
 
 ## Bonus
 
-[TODO: wasted tokens and failed tool calls, only what the traces confirm]
+**Wasted tokens.** The rewrite above is the clearest case: a quarter of all cache writes, almost all of it text the model had already read.
+
+**The cheap fix I did not choose.** You can keep a cache warm by sending a tiny request before it expires. [[result of the 90-minute cells with one ping]] That is fine for a wait of an hour or two. It keeps a session alive that has nothing to do, so for a person who may be asleep, I prefer to end the session.
+
+## What I would tell you to check
+
+Look for your longest tool span that a person had to answer. Then look at the cache write on the model call right after it. If you only sort calls by duration or by error, you will miss it.
 
 ---
 
-*The agent in this post also helped draft it. I checked the numbers against the traces.*
+*The agent in this post helped write it, and wrote most of the code. I checked the numbers against the traces.*

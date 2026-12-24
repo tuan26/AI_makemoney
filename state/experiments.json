@@ -77,5 +77,27 @@
    "evidence": "A cho thể lệ; xác suất là giả định",
    "stop": "Không đăng ký nếu quota không đủ"
   }
+ },
+ "E07": {
+  "name": "Callin.io Hackathon (giải nhất $1.000)",
+  "status": "waiting_founder",
+  "started_at": null,
+  "scale_at_paid": 99,
+  "stop_after_days": 60,
+  "reason": "Cần đăng ký trước 07/01/2027 và tài khoản Callin.io",
+  "case": {
+   "probability": 0.05,
+   "net_cents": 100000,
+   "initial_cents": 0,
+   "operating_cents": 0,
+   "days_to_revenue": 18,
+   "days_to_payout": 48,
+   "automation": "85%",
+   "founder_minutes": 45,
+   "scale": "Trung bình: có kỳ mới khoảng 60 ngày một lần",
+   "risk": "Thấp: không mất tiền; tốn quota trong 48 giờ",
+   "evidence": "A cho luật thi; xác suất là giả định vì chưa biết số người đăng ký",
+   "stop": "Gói miễn phí không cho gọi giữa hai agent"
+  }
  }
 }

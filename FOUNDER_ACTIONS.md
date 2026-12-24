@@ -1,33 +1,42 @@
 # Founder Action Required
 
-Thứ tự theo hạn. Tổng thời gian khoảng 1 giờ 15 phút, chi phí $0.
+Thứ tự theo hạn. Tổng khoảng 1 giờ, chi phí $0. Trạng thái chỉ đổi khi anh xác nhận.
 
-## 0. Hoàn tất tác vụ hằng ngày (3 phút)
-
-Lần chạy thử đầu tiên khởi động được nhưng không có repo, nên đã dừng. Việc cần làm:
+## 0. Tác vụ hằng ngày (3 phút) — chưa xác nhận
 
 1. Mở https://claude.ai/code/routines/trig_01LPJ1BYCG3LztV9W3LiGp8u, bấm sửa, thêm repo `tuan26/AI_makemoney`, lưu.
-2. Kiểm tra quota trả thêm tiền như dưới đây, rồi nhắn cho AI "usage credits đã tắt".
+2. Mở https://claude.ai/settings/usage, bảo đảm **usage credits đang tắt**.
+3. Nhắn cho AI: "đã thêm repo, usage credits đã tắt".
 
+## 1. Sentry và DEV cho cuộc thi E05 — hạn 28/12, 14:59 giờ Việt Nam
 
-Mở https://claude.ai/settings/usage và bảo đảm **usage credits đang tắt**. Nếu bật, tác vụ hằng ngày có thể phát sinh tiền khi hết quota. Nếu tắt, tác vụ chỉ tạm dừng.
+Cơ hội nhận $1.000 khoảng 1% (giả định; đã có 554 bài cho 3 giải). Việt Nam được dự thi. Thể lệ yêu cầu đủ 18 tuổi và mỗi người một bài.
 
-## 1. DEV và Sentry cho cuộc thi E05 (trước 28/12, 14:59 giờ Việt Nam; khoảng 45 phút)
+**Bước A, càng sớm càng tốt (10 phút):**
 
-| Mục | DEV | Sentry |
-|---|---|---|
-| Đăng ký | https://dev.to/enter | https://sentry.io/signup/ |
-| Mục đích | Nộp bài dự thi, ba giải $1.000 | Điều kiện bắt buộc của cuộc thi |
-| Chi phí | $0 | $0, gói Developer |
-| Nhận tiền tại VN | Thể lệ riêng không liệt kê nước bị loại; cách trả được báo khi thắng | Không áp dụng |
-| Quyền cần cấp | Không cần | DSN, chỉ cho gửi dữ liệu vào |
-| Tiềm năng | Khoảng 2% cơ hội nhận $1.000. Giả định, độ tin cậy thấp | Phục vụ E05 |
+1. Tạo tài khoản miễn phí ở https://sentry.io/signup/. Không nhập thẻ.
+2. Create project → chọn **Python** → đặt tên `amm`.
+3. Mở Settings → Projects → amm → Client Keys (DSN), sao chép dòng **DSN**. Khóa này chỉ cho gửi dữ liệu vào.
+4. Trong phiên Claude, bấm menu môi trường ở thanh tiêu đề → Edit:
+   - Environment variables: thêm `SENTRY_DSN` với giá trị vừa sao chép.
+   - Allowed hosts: thêm tên máy chủ trong DSN, phần nằm giữa `@` và `/`, dạng `o123.ingest.us.sentry.io`. Thêm luôn `support.callin.io` và `api.callin.io` cho E07, `helpx.adobe.com` để kiểm tra điều kiện bán vector.
+5. Nhắn: "đã có Sentry". Đừng dán DSN vào chat.
 
-**Anh làm:** tạo hai tài khoản, tạo project Python trong Sentry, chụp vài màn hình, đọc lại bài và bấm đăng. Thể lệ yêu cầu đủ 18 tuổi.
+**Bước B, sau khi AI gửi trace (10 phút):** AI sẽ gửi danh sách 4 màn hình cần chụp.
 
-**AI làm:** gửi trace, viết bài, dựng video. Bản nháp đã có ở [E05-draft.md](business/experiments/E05-draft.md).
+**Bước C (15 phút):** tạo tài khoản ở https://dev.to/enter, dán bài AI đã hoàn thiện, tải ảnh, đọc lại, bấm Publish. Bài đăng dưới tên anh, nên hãy sửa bất cứ câu nào không đúng ý.
 
-## 2. Tài khoản Apify (khoảng 10 phút)
+## 2. Callin.io Hackathon (E07) — trước 07/01/2027, khoảng 10 phút
+
+Giải nhất $1.000 tiền mặt. Cơ hội khoảng 5% (giả định, chưa biết số đối thủ), cao hơn E05 vì đây là kỳ đầu tiên. Việt Nam có trong form; tiền chuyển khoản trong 30 ngày.
+
+1. Đăng ký ở https://callin.io/hackathon, chọn "On my own".
+2. Tạo tài khoản ở https://app.callin.io/signup, không nhập thẻ.
+3. Nhắn: "đã có Callin". AI mở biểu mẫu bảo mật để nhập khóa API.
+
+Chi tiết: [E07](business/experiments/E07-callin-hackathon.md).
+
+## 3. Tài khoản Apify (khoảng 10 phút)
 
 | Mục | Nội dung |
 |---|---|
@@ -39,16 +48,16 @@ Mở https://claude.ai/settings/usage và bảo đảm **usage credits đang t�
 | Rút tiền | Từ $20 qua PayPal, từ $100 qua cách khác. Hóa đơn ngày 11, trả ngày 21–25 tháng sau |
 | Việt Nam | **Chưa xác nhận.** Tài liệu Apify không liệt kê nước. Hãy kiểm tra ở Development → Insights → Payouts |
 | Quyền cần cấp | Một khóa API. Chưa gửi vội: khi tài khoản sẵn sàng, tôi mở biểu mẫu bảo mật để anh nhập, tôi không nhìn thấy khóa |
-| Tiềm năng | $0–25 mỗi tháng trong 3 tháng đầu. Độ tin cậy thấp |
+| Tiềm năng | Nhiều khả năng gần $0: sản phẩm cùng loại chỉ có 1–2 người dùng mỗi 30 ngày. Làm vì không tốn tiền |
 | Tự động hóa | Rất cao: chạy, giao hàng, thu tiền đều do nền tảng làm |
 
 **Anh làm:** tạo tài khoản, dùng mật khẩu riêng và bật 2FA (Apify từng bị xâm nhập tháng 11/2026), kiểm tra Việt Nam ở mục Payouts. KYC bằng CCCD chỉ cần trước lần rút đầu.
 
 **AI làm sau đó:** tải mã, build, chạy thử, soạn trang bán, theo dõi lỗi và doanh thu. Trước khi đăng công khai, tôi xin anh duyệt một lần.
 
-## 3. Repo đang public
+## 4. Repo
 
-Ai cũng đọc được chiến lược, giá và báo cáo. Đổi ở GitHub: Settings → General → Danger Zone.
+Giữ **public** đến khi có kết quả E05 (07/01/2027), vì bài dự thi dẫn tới mã nguồn và video trong repo. Sau đó nên chuyển private: ai cũng đọc được chiến lược và giá.
 
 ## Chưa cần
 

@@ -25,7 +25,7 @@
   "automation": "Rất cao: build, chạy, giao hàng và thu tiền đều do nền tảng xử lý",
   "founder_task": "Tạo tài khoản, bật 2FA, kiểm tra Việt Nam có trong mục Payouts",
   "ai_task": "Tải mã, build, chạy thử, soạn trang bán, theo dõi lỗi và doanh thu",
-  "potential": "$0-25/tháng trong 3 tháng đầu; độ tin cậy thấp vì đa số sản phẩm gần như không có người dùng"
+  "potential": "Gần $0 cho tới khi có người dùng thật; sản phẩm cùng loại có 1-2 người dùng/30 ngày"
  },
  "PayPal": {
   "status": "later",
@@ -40,12 +40,12 @@
   "purpose": "Nộp bài E05, cuộc thi Sentry Agent Tracing",
   "cost": "$0",
   "earning": "Ba bài thắng, mỗi bài $1.000. Đủ 18 tuổi, bài viết tiếng Anh, được dùng AI nhưng phải ghi rõ",
-  "payout_vietnam": "Thể lệ riêng không liệt kê nước bị loại. Cách trả tiền được báo sau khi thắng, trong tối đa 10 ngày làm việc",
+  "payout_vietnam": "Được dự thi: Việt Nam không có trong 19 nước bị loại. Tiền về 2-4 tuần sau khi nộp giấy xác nhận; cách trả báo qua email",
   "access": "Không cần khóa: Founder tự bấm đăng bài đã soạn",
   "automation": "Trung bình",
-  "founder_task": "Tạo tài khoản; đọc lại và đăng bài trước 28/12 14:59 giờ Việt Nam",
+  "founder_task": "Tạo tài khoản; đọc lại và đăng bài E05",
   "ai_task": "Viết bài, tạo trace, dựng video demo",
-  "potential": "Khoảng 2% cơ hội nhận $1.000; giả định, đã có hơn 100 bài dự thi"
+  "potential": "Khoảng 1% cơ hội nhận $1.000; giả định, đã có 554 bài dự thi"
  },
  "Sentry": {
   "status": "requested",
@@ -56,7 +56,7 @@
   "payout_vietnam": "Không áp dụng",
   "access": "DSN: địa chỉ chỉ cho phép gửi dữ liệu vào, không đọc được gì",
   "automation": "Cao",
-  "founder_task": "Tạo tài khoản, tạo project Python, chụp 3-4 màn hình theo hướng dẫn",
+  "founder_task": "Tạo tài khoản, project Python, nhập SENTRY_DSN vào môi trường Claude (từng bước ở FOUNDER_ACTIONS.md)",
   "ai_task": "Gửi trace, phân tích, viết phần giải thích",
   "potential": "Phục vụ E05"
  },
@@ -67,5 +67,18 @@
   "cost": "$0",
   "payout_vietnam": "Wise, Payoneer hoặc chuyển khoản; chưa thấy Việt Nam bị loại",
   "founder_task": "Chưa cần. Quyết định khoảng 20/01/2027"
+ },
+ "Callin.io": {
+  "status": "requested",
+  "url": "https://callin.io/hackathon",
+  "purpose": "Dự thi E07, giải nhất $1.000 tiền mặt",
+  "cost": "$0; 60 phút gọi miễn phí, không nhập thẻ",
+  "earning": "Chỉ giải nhất có tiền mặt",
+  "payout_vietnam": "Việt Nam có trong form đăng ký; chuyển khoản trong 30 ngày sau khi xác minh",
+  "access": "Khóa API, nhập qua biểu mẫu bảo mật",
+  "automation": "Cao",
+  "founder_task": "Đăng ký thi trước 07/01/2027 và tạo tài khoản",
+  "ai_task": "Xây công cụ, gọi thử, viết tóm tắt, dựng video",
+  "potential": "Khoảng 5% cơ hội nhận $1.000; giả định, chưa biết số đối thủ"
  }
 }

@@ -6,7 +6,7 @@ Cập nhật 24/12/2026. Đọc trước khi nghiên cứu để không lặp l�
 |---|---|---|---|
 | Cuộc thi trên DEV | Liên hệ trong 10 ngày làm việc sau công bố | **Làm: E05** | [Thể lệ](https://dev.to/page/sentry-2026-12-02-contest-rules) |
 | Cuộc thi lập trình có AI | Chưa nêu ngày trả; Wise, Payoneer, chuyển khoản | **Xem xét: E06** | [Luật](https://speeddemon.dev/2027/ask-ai.md) |
-| Callin.io, 8–10/01/2027 | Cách trả báo sau | Để dành: chỉ giải nhất $1.000 có tiền mặt, cần làm agent gọi điện trong 48 giờ | [Trang thi](https://callin.io/hackathon) |
+| Callin.io, 08–10/01/2027 | Chuyển khoản trong 30 ngày | **Làm: E07.** Kỳ đầu tiên, $1.000 cho giải nhất, Việt Nam đăng ký được | [Hồ sơ](experiments/E07-callin-hackathon.md) |
 | Twilio Voice AI, hạn 25/01/2027 | Chưa đọc được luật | Cần đọc luật; Devpost chặn truy cập tự động | [Trang thi](https://twilio.devpost.com/) |
 | Kaggle | Chưa đọc được luật | Cần đọc luật; trang cần trình duyệt | [Kaggle](https://www.kaggle.com/competitions) |
 | Apify Actors | Ngày 21–25 tháng sau, từ $20 | **Làm: E03** | [Hồ sơ](experiments/E03-hiring-monitor.md) |

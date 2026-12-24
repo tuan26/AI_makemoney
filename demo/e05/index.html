@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>AI Money Machine: trace replay</title>
+<style>
+:root{--bg:#191919;--ink:#efefef;--mute:#9c9c9c;--line:#383838;--model:#3987e5;--tool:#7d7d7d;--wait:#d95926}
+*{box-sizing:border-box;margin:0}body{background:#000;font:22px/1.4 Inter,"Segoe UI",system-ui,sans-serif;color:var(--ink)}
+#s{width:1280px;height:720px;background:var(--bg);position:relative;overflow:hidden}
+.sc{position:absolute;inset:0;padding:56px 72px;opacity:0}
+h1{font-size:52px;line-height:1.15;font-weight:650;letter-spacing:-.02em;max-width:1040px}
+h2{font-size:34px;line-height:1.2;font-weight:620;letter-spacing:-.01em}
+p{color:var(--mute);max-width:1040px}.b{color:var(--ink)}.mono{font-family:"DejaVu Sans Mono",monospace}
+.cap{position:absolute;left:72px;right:72px;bottom:44px;color:var(--mute);font-size:18px}
+svg{position:absolute;left:0;top:0}svg text{fill:var(--mute);font-size:18px}svg text.b{fill:var(--ink)}
+.big{font-size:104px;font-weight:680;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.key{position:absolute;top:172px;left:72px;display:flex;gap:28px;font-size:18px;color:var(--mute)}
+.key i{display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:8px;vertical-align:-1px}
+.term{font:20px/1.75 "DejaVu Sans Mono",monospace;margin-top:30px;white-space:pre}.term div{opacity:0}
+.dim{color:var(--mute)}.or{color:#f08a5d}.bl{color:#7db4f3}
+</style><div id="s">
+<div class="sc"><p style="margin-top:130px">Trace replay. Every bar and number is from recorded sessions.</p>
+<h1 style="margin-top:18px">I gave an AI agent $10 to start a business. Its most expensive tool call was me.</h1></div>
+<div class="sc"><h2 id="w1">One working session, drawn to scale</h2><p id="w2"></p>
+<div class="key"><span><i style="background:var(--model)"></i>Model working</span><span><i style="background:var(--tool)"></i>Tools running</span><span><i style="background:var(--wait)"></i>Waiting for my approval</span></div>
+<svg id="wf" width="1280" height="720"></svg><div class="cap" id="clock"></div></div>
+<div class="sc"><h2>I clicked Approve. The next model call looked like this.</h2>
+<div style="margin-top:64px"><div class="big" id="n1"></div><p style="margin-top:10px">tokens written to the prompt cache in one call</p></div>
+<div style="margin-top:44px"><div class="big" id="n2"></div><p style="margin-top:10px">extra at list price, compared with reading the same tokens from cache. The agent's whole budget is $10.</p></div>
+<div class="cap">The agent runs on a flat subscription, so this is quota used, not a bill.</div></div>
+<div class="sc"><h2>Was it really the wait? I tested only that.</h2><p>18 small sessions with the same shape. Each asks, waits, then asks again.</p><svg id="ex" width="1280" height="720"></svg></div>
+<div class="sc"><h2>The fix: park the question, take the next task</h2><div class="term" id="term"></div><div class="cap" id="fixcap"></div></div>
+<div class="sc"><h2>Where the business stands</h2><div style="display:flex;gap:110px;margin-top:90px">
+<div><div class="big">$10.00</div><p style="margin-top:10px">cash left</p></div><div><div class="big">$0.00</div><p style="margin-top:10px">revenue</p></div></div>
+<p style="margin-top:80px" class="b">The agent stopped waiting for me. Now it has to find a customer.</p></div>
+</div><script src="data.js"></script><script>
+const $=i=>document.getElementById(i),N="http://www.w3.org/2000/svg",cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ease=x=>1-Math.pow(1-cl(x),3)
+const el=(p,t,a,txt)=>{const e=document.createElementNS(N,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;p.append(e);return e}
+const T=[0,6,21,30,42,56,62],scenes=[...document.querySelectorAll('.sc')],fmt=n=>Math.round(n).toLocaleString('en-US')
+const X0=72,W=1136,t0=D.start,t1=D.end,x=t=>X0+(t-t0)/(t1-t0)*W,bars=[]
+;[['model',D.model,240,'--model'],['tools',D.tools,330,'--tool'],['wait',D.waits,420,'--wait']].forEach(([k,a,y,c])=>a.forEach(([s,e])=>bars.push([s,e,el($('wf'),'rect',{x:x(s),y,height:62,rx:2,fill:`var(${c})`,width:0})])))
+el($('wf'),'line',{x1:X0,x2:X0+W,y1:510,y2:510,stroke:'var(--line)'})
+for(let h=0;h<=Math.floor((t1-t0)/3600);h++){const X=x(t0+h*3600);el($('wf'),'line',{x1:X,x2:X,y1:510,y2:518,stroke:'var(--mute)'});el($('wf'),'text',{x:X,y:542,'text-anchor':'middle'},h+' h')}
+const head=el($('wf'),'line',{y1:225,y2:510,stroke:'var(--ink)','stroke-width':1.5}),lab=el($('wf'),'text',{class:'b',x:(x(D.waits[0][0])+x(D.waits[0][1]))/2,y:458,'text-anchor':'middle',style:'fill:#fff;font-weight:600;opacity:0'},'waiting for one click: '+D.waitText)
+const P={l:150,r:1190,t:230,b:560},ex=(m)=>P.l+m/100*(P.r-P.l),ey=v=>P.b-v/100*(P.b-P.t),g=$('ex')
+for(const v of[0,25,50,75,100]){el(g,'line',{x1:P.l,x2:P.r,y1:ey(v),y2:ey(v),stroke:'var(--line)'});el(g,'text',{x:P.l-14,y:ey(v)+6,'text-anchor':'end'},v+'%')}
+el(g,'text',{x:P.l,y:205},'Share of the prompt written to cache again after the wait')
+for(const m of[5,30,55,65,90])el(g,'text',{x:ex(m),y:P.b+30,'text-anchor':'middle'},m)
+el(g,'text',{x:(P.l+P.r)/2,y:P.b+62,'text-anchor':'middle'},'Minutes waited (three sessions per point)')
+el(g,'line',{x1:ex(60),x2:ex(60),y1:P.t,y2:P.b,stroke:'var(--mute)','stroke-dasharray':'5 5'});el(g,'text',{x:ex(60)-12,y:P.t+24,'text-anchor':'end'},'1-hour cache lifetime')
+const dots=(D.exp||[]).map(([m,v,ping],i)=>[m,el(g,'circle',{cx:ex(m)+((i%3)-1)*13,cy:ey(v),r:8,fill:ping?'var(--bg)':'var(--model)',stroke:ping?'var(--model)':'var(--bg)','stroke-width':ping?3:2,opacity:0})])
+if((D.exp||[]).some(e=>e[2]))el(g,'text',{x:ex(90),y:ey(0)-22,'text-anchor':'middle',class:'b'},'90 min with one ping at 50')
+$('term').innerHTML=D.term.map(l=>`<div>${l}</div>`).join('');$('fixcap').textContent=D.fixCap
+function seek(t){scenes.forEach((s,i)=>{const a=T[i],b=T[i+1];s.style.opacity=i==5?cl((t-a)/.4):cl((t-a)/.4)*cl((b-t)/.3)})
+ let q=(t-T[1]-.8)/11,wa=(D.waits[0][0]-t0)/(t1-t0),wb=(D.waits[0][1]-t0)/(t1-t0),u=ease(1)*cl(q),now=t0+u*(t1-t0);if(t<T[1])now=t0
+ for(const[s,e,r]of bars)r.setAttribute('width',now<=s?0:Math.max(1.2,x(Math.min(e,now))-x(s)-(e-s>300?1:0)))
+ head.setAttribute('x1',x(now));head.setAttribute('x2',x(now));lab.style.opacity=u>wa+.12?1:0
+ $('w2').textContent=u<wa?'The agent researches markets, writes code and keeps a ledger.':u<wb?'It asks to open a network address. I am away. Nothing else runs.':'I am back. The agent carries on.'
+ const d=now-t0;$('clock').textContent=`Session clock ${Math.floor(d/3600)} h ${String(Math.floor(d%3600/60)).padStart(2,'0')} min`
+ const k=ease((t-T[2]-.8)/1.6);$('n1').textContent=fmt(D.rewritten*k);$('n2').textContent='$'+(D.extra*ease((t-T[2]-3.2)/1.2)).toFixed(2)
+ dots.forEach(([m,c])=>c.setAttribute('opacity',cl((t-T[3]-1-m/18)/.4)))
+ ;[...$('term').children].forEach((c,i)=>c.style.opacity=cl((t-T[4]-.6-i*.85)/.25))}
+if(location.hash!='#frames'){const s=performance.now();(function f(){seek(((performance.now()-s)/1000)%T[6]);requestAnimationFrame(f)})()}
+</script></html>
