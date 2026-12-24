@@ -42,6 +42,11 @@ class TraceTest(unittest.TestCase):
         self.assertEqual(s["waits_for_human"], [{"tool": "Approve", "seconds": 3600, "tokens_rewritten_after": 999}])
         self.assertEqual(s["tools"]["Bash"]["errors"], 1)
 
+    def test_saved_trace_can_be_replayed(self):
+        packed = json.loads(json.dumps(trace.pack(self.turns)))
+        self.assertNotIn("model", json.dumps(packed))
+        self.assertEqual(trace.unpack(packed, "m"), self.turns)
+
     def test_content_never_leaves_the_transcript(self):
         kept = json.dumps([self.turns, trace.summarize(self.turns)], default=str)
         self.assertNotIn("private", kept)

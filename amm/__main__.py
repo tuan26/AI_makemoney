@@ -7,6 +7,7 @@ from pathlib import Path
 from . import discover, trace
 from .core import CATEGORIES, KINDS, AMMError, Company, rank, usd
 from .engine import Engine
+from .queue import Queue
 from .state import State, iso, now
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -42,6 +43,14 @@ def main():
     lg.add_argument("kind", choices=("done", "found", "result", "next")); lg.add_argument("text")
     tr = sub.add_parser("trace", help="đo token, thời gian và chỗ lãng phí của một phiên Claude Code")
     tr.add_argument("transcript"); tr.add_argument("--save"); tr.add_argument("--sentry", action="store_true")
+    q = sub.add_parser("add", help="thêm việc vào hàng đợi; rank nhỏ làm trước")
+    q.add_argument("id"); q.add_argument("title"); q.add_argument("--rank", type=int, default=50)
+    q.add_argument("--due"); q.add_argument("--after")
+    sub.add_parser("next", help="lấy việc tiếp theo không bị chặn")
+    for name, text in (("done", "xong việc"), ("park", "gác lại, cần Founder"), ("note", "lưu tiến độ dở dang"),
+                       ("free", "Founder đã xử lý, làm tiếp được")):
+        q = sub.add_parser(name, help=text)
+        q.add_argument("id"); q.add_argument("note")
     a = p.parse_args()
     state = State(ROOT)
     try:
@@ -81,10 +90,18 @@ def main():
             session = trace.parse(a.transcript)
             result = trace.summarize(session)
             if a.save:
-                state.save(f"traces/{a.save}", result)
+                state.save(f"traces/{a.save}", {**result, "calls": trace.pack(session)})
             if a.sentry:
                 print("Đã gửi", trace.send(session), "lượt tới Sentry")
             print(json.dumps(result, ensure_ascii=False, indent=1))
+        elif a.cmd == "add":
+            Queue(state).add(a.id, a.title, a.rank, a.due, a.after)
+        elif a.cmd == "next":
+            item = Queue(state).next()
+            print(json.dumps(item, ensure_ascii=False, indent=1) if item else "Hết việc không bị chặn")
+        elif a.cmd in ("done", "park", "note", "free"):
+            status = {"done": "done", "park": "waiting", "note": "doing", "free": "ready"}[a.cmd]
+            Queue(state).set(a.id, status, a.note)
         elif a.cmd == "probe":
             for query in a.query:
                 print(json.dumps(discover.probe(query), ensure_ascii=False, indent=1))

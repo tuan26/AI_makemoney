@@ -10,6 +10,7 @@ from datetime import datetime, timedelta
 
 from . import discover, kpi
 from .core import AMMError, Company, usd
+from .queue import Queue
 from .state import State, iso, now
 
 MAX_ATTEMPTS = 3
@@ -107,6 +108,7 @@ class Engine:
     def report(self, tasks):
         exps = self.state.load("experiments", {})
         need = [f"{n}: {a['founder_task']}" for n, a in self.accounts().items() if a["status"] == "requested"]
+        need += [f"{x['title']}: {x['note']}" + (f" (hạn {x['due']})" if x["due"] else "") for x in Queue(self.state).waiting()]
         stuck = [f"{n}: {t['error']}" for n, t in tasks.items() if t["status"] == "blocked"]
         day, month = f"{self.clock():%Y-%m-%d}", f"{self.clock():%Y-%m}"
         today = [j for j in self.state.load("journal", []) if j["at"].startswith(day)]

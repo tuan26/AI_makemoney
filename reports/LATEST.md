@@ -1,4 +1,4 @@
-# Báo cáo ngày 2026-12-24 09:19 UTC
+# Báo cáo ngày 2026-12-24 09:29 UTC
 
 ## Tiền
 | Chỉ số | Giá trị | Loại số liệu |
@@ -15,6 +15,8 @@
 - Apify: Tạo tài khoản, bật 2FA, kiểm tra Việt Nam có trong mục Payouts
 - DEV: Tạo tài khoản; đọc lại và đăng bài trước 28/12 14:59 giờ Việt Nam
 - Sentry: Tạo tài khoản, tạo project Python, chụp 3-4 màn hình theo hướng dẫn
+- E05: nộp bài dự thi Sentry: Cần tài khoản Sentry và DEV; Founder đọc và bấm đăng (hạn 2026-12-28 14:59 giờ VN)
+- E03: đưa Company Hiring Monitor lên Apify: Cần tài khoản Apify và duyệt giá
 
 ## Đã làm hôm nay
 - Bỏ nguồn Ashby khỏi E03, nén dữ liệu tải, thêm kiểm thử tính tiền với 17 mức hạn chi

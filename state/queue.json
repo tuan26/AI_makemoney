@@ -1,0 +1,72 @@
+[
+ {
+  "id": "e05-post",
+  "title": "E05: nộp bài dự thi Sentry",
+  "rank": 1,
+  "due": "2026-12-28 14:59 giờ VN",
+  "after": null,
+  "status": "waiting",
+  "note": "Cần tài khoản Sentry và DEV; Founder đọc và bấm đăng",
+  "at": "2026-12-24T09:29:01+00:00"
+ },
+ {
+  "id": "e03-publish",
+  "title": "E03: đưa Company Hiring Monitor lên Apify",
+  "rank": 2,
+  "due": null,
+  "after": null,
+  "status": "waiting",
+  "note": "Cần tài khoản Apify và duyệt giá",
+  "at": "2026-12-24T09:29:01+00:00"
+ },
+ {
+  "id": "e03-optimize",
+  "title": "E03: xem người dùng, tỷ lệ chạy lại, từ khóa; cải thiện trang bán mỗi tuần",
+  "rank": 3,
+  "due": null,
+  "after": "e03-publish",
+  "status": "ready",
+  "note": "",
+  "at": "2026-12-24T09:29:01+00:00"
+ },
+ {
+  "id": "channels-verify",
+  "title": "Kiểm chứng các kênh mới chỉ đánh giá sơ bộ trong business/CHANNELS.md: affiliate, dropshipping, e-commerce, print on demand, digital products, YouTube, TikTok, Facebook, Instagram, micro SaaS. Với mỗi kênh: nguồn gốc về điều kiện tại Việt Nam, vốn cần, lợi thế AI có thể tạo, một ngách cụ thể đáng thử với $0",
+  "rank": 10,
+  "due": null,
+  "after": null,
+  "status": "ready",
+  "note": "",
+  "at": "2026-12-24T09:29:01+00:00"
+ },
+ {
+  "id": "pod-or-digital-test",
+  "title": "Chọn một ngách từ channels-verify và dựng bản mẫu bán được, chưa đăng",
+  "rank": 11,
+  "due": null,
+  "after": "channels-verify",
+  "status": "ready",
+  "note": "",
+  "at": "2026-12-24T09:29:01+00:00"
+ },
+ {
+  "id": "callin-rules",
+  "title": "Đọc luật Callin.io (thi 08-10/01/2027, đăng ký trước 07/01), kết luận có dự thi hay không",
+  "rank": 20,
+  "due": "2027-01-07",
+  "after": null,
+  "status": "ready",
+  "note": "",
+  "at": "2026-12-24T09:29:01+00:00"
+ },
+ {
+  "id": "e06-decide",
+  "title": "E06 Speed Demon II: kết luận có dự thi hay không",
+  "rank": 30,
+  "due": "2027-01-20",
+  "after": null,
+  "status": "ready",
+  "note": "",
+  "at": "2026-12-24T09:29:01+00:00"
+ }
+]

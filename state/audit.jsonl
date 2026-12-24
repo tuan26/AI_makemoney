@@ -15,3 +15,5 @@
 {"at": "2026-12-24T08:37:16+00:00", "event": "verdict", "id": "apify:domains anchors", "text": "Loại: cần dữ liệu backlink trả phí, vượt vốn"}
 {"at": "2026-12-24T08:37:17+00:00", "event": "verdict", "id": "apify:backlink backlinks", "text": "Loại: cần dữ liệu backlink trả phí, vượt vốn"}
 {"at": "2026-12-24T08:37:17+00:00", "event": "verdict", "id": "apify:workday careers", "text": "Để dành: có thể thêm Workday vào E03; cần kiểm tra điều khoản trước"}
+{"at": "2026-12-24T09:29:01+00:00", "event": "queue", "id": "e05-post", "status": "waiting", "note": "Cần tài khoản Sentry và DEV; Founder đọc và bấm đăng"}
+{"at": "2026-12-24T09:29:01+00:00", "event": "queue", "id": "e03-publish", "status": "waiting", "note": "Cần tài khoản Apify và duyệt giá"}

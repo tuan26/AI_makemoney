@@ -47,6 +47,21 @@ def parse(path):
     return [t for t in turns if t["calls"]]
 
 
+def pack(turns):
+    """Dạng lưu được vào Git: thời gian và số đo, không có tên model hay nội dung."""
+    def row(x):
+        return {k: v.isoformat() if hasattr(v, "isoformat") else v for k, v in x.items() if k != "model"}
+    return [{"start": t["start"].isoformat(), "calls": [row(c) for c in t["calls"]], "tools": [row(x) for x in t["tools"]]}
+            for t in turns]
+
+
+def unpack(rows, model):
+    def full(x):
+        return {**x, "start": _time(x["start"]), "end": _time(x["end"])}
+    return [{"start": _time(t["start"]), "calls": [{**full(c), "model": model} for c in t["calls"]],
+             "tools": [full(x) for x in t["tools"]]} for t in rows]
+
+
 def summarize(turns):
     calls = [c for t in turns for c in t["calls"]]
     by_tool = defaultdict(lambda: {"calls": 0, "seconds": 0, "chars": 0, "errors": 0})
