@@ -71,7 +71,7 @@ class BillingTest(unittest.TestCase):
             if boards[name] is None:
                 raise BoardError("down")
             return boards[name]
-        with mock.patch.object(main, "Actor", actor), mock.patch.object(main, "fetch_company", fetch):
+        with mock.patch.object(main, "Actor", actor), mock.patch.object(main, "DELAY", 0), mock.patch.object(main, "fetch_company", fetch):
             asyncio.run(main.main())
         return actor
 

@@ -6,17 +6,20 @@ from apify import Actor
 from .boards import BoardError, apply, compare, fetch_company, summary
 
 
+DELAY = 1  # seconds between requests, as api.lever.co/robots.txt asks
+
+
 async def main():
     async with Actor:
         options = await Actor.get_input() or {}
         companies = list(dict.fromkeys(str(c).strip() for c in options.get("companies") or [] if str(c).strip()))
         if not companies:
-            await Actor.fail(status_message="Add at least one company, for example greenhouse:gitlab")
+            await Actor.fail(status_message="Add at least one company, for example https://jobs.lever.co/palantir")
             return
         only_changes = options.get("onlyChanges", True)
         keep_text = options.get("includeDescriptions", False)
         store = await Actor.open_key_value_store(name="hiring-monitor-state")
-        gate, checked, failed, seen = asyncio.Semaphore(3), 0, 0, set()
+        gate, checked, failed, seen = asyncio.Semaphore(1), 0, 0, set()
 
         async def load(company):
             async with gate:
@@ -24,6 +27,8 @@ async def main():
                     return company, await asyncio.to_thread(fetch_company, company)
                 except BoardError as err:
                     return company, err
+                finally:
+                    await asyncio.sleep(DELAY)
 
         # Work in small batches so a run that reaches its spending limit stops fetching.
         for start in range(0, len(companies), 10):

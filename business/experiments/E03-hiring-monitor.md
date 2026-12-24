@@ -1,4 +1,4 @@
-# E03: Company Hiring Monitor (Apify)
+# E03: Lever Hiring Monitor (Apify)
 
 **Trạng thái:** đã xây, chờ tài khoản Apify. Mã: [products/hiring-monitor](../../products/hiring-monitor).
 
@@ -42,12 +42,14 @@ Chi phí mỗi công ty khoảng $0,0002: tải dữ liệu nén 0,1–1,2 MB ($
 - Cần 2 khách trả tiền để bù Claude Pro $20.
 - Khách dùng gói Apify miễn phí không tạo doanh thu.
 
+**Triển vọng thấp.** Mười sản phẩm theo dõi thay đổi đứng đầu trên Apify chỉ có 1–2 người dùng trong 30 ngày (`amm probe "lever job monitor"`, 24/12/2026). Sản phẩm liệt kê việc làm có tới 258 người dùng nhưng cần nhiều nguồn. Vì vậy: đăng vì chi phí bằng 0, không đầu tư thêm công cho tới khi có người dùng thật.
+
 ## Quyền dùng nguồn dữ liệu
 
 | Nguồn | Căn cứ | Quyết định |
 |---|---|---|
 | Lever | Tài liệu ghi việc đã đăng "may be scraped by third parties" ([nguồn](https://github.com/lever/postings-api)) | Giữ |
-| Greenhouse | API đọc không cần xác thực, chỉ lệnh nộp hồ sơ mới cần ([nguồn](https://docs.greenhouse.io/job-board.html)). Tài liệu viết cho công ty tự làm trang tuyển dụng và **không nói rõ** về bên thứ ba | Giữ, rủi ro trung bình; sẽ hỏi Greenhouse nếu Founder duyệt thư |
+| Greenhouse | API đọc công khai nhưng không có câu nào cho phép bên thứ ba dùng thương mại; đã đọc [tài liệu API](https://docs.greenhouse.io/job-board.html) và [trang pháp lý](https://www.greenhouse.com/legal) | **Đã bỏ 24/12/2026** theo chỉ đạo của Founder |
 | Ashby | Tài liệu và điều khoản không có câu nào cho phép dùng lại ([tài liệu](https://developers.ashbyhq.com/docs/public-job-posting-api), [điều khoản](https://www.ashbyhq.com/resources/terms)) | **Đã bỏ** |
 
 Đây là đánh giá của AI, không phải tư vấn pháp lý.
@@ -56,8 +58,8 @@ Chi phí mỗi công ty khoảng $0,0002: tải dữ liệu nén 0,1–1,2 MB ($
 
 Theo [tài liệu Apify](https://docs.apify.com/actors/publishing/quality-score), điểm chất lượng ảnh hưởng thứ hạng. Phần đã làm: quyền hạn chế, mô tả và lược đồ thống nhất, giá theo sự kiện, câu hỏi thường gặp, ví dụ chi phí. Phần cần khách thật: độ ổn định, số người dùng quay lại, đánh giá.
 
-- Tiêu đề: `Company Hiring Monitor: New & Closed Jobs`.
-- Từ khóa trong mô tả: hiring signals, Greenhouse, Lever, job changes.
+- Tiêu đề: `Lever Hiring Monitor: New & Closed Jobs`.
+- Từ khóa trong mô tả: hiring signals, Lever, job changes.
 - Giá giảm cho nhóm Bronze, Silver, Gold để tăng điểm giá.
 
 ## Kéo người dùng thật, không nhắn tin hàng loạt
@@ -70,7 +72,7 @@ Theo [tài liệu Apify](https://docs.apify.com/actors/publishing/quality-score)
 
 ## Kiểm thử đã làm
 
-- Dữ liệu thật ngày 24/12/2026: GitLab 243 việc, Palantir 315 việc.
+- Dữ liệu thật ngày 24/12/2026: Palantir 315 việc.
 - 17 mức hạn chi từ 0 đến đủ: không bao giờ vượt hạn, không mất và không tính trùng việc nào ở lần chạy sau.
 - Lỗi, tên trùng và lần chạy nền không bị tính tiền phần việc.
 - Chưa thử: build và chạy trên máy chủ Apify.

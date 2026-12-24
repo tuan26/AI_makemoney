@@ -10,7 +10,7 @@
   "reason": "Cần Founder bán hàng"
  },
  "E03": {
-  "name": "Company Hiring Monitor (Apify)",
+  "name": "Lever Hiring Monitor (Apify)",
   "status": "waiting_founder",
   "started_at": null,
   "scale_at_paid": 2,
@@ -18,7 +18,7 @@
   "product": "products/hiring-monitor",
   "reason": "Chờ tài khoản Apify",
   "case": {
-   "probability": 0.15,
+   "probability": 0.05,
    "net_cents": 2500,
    "initial_cents": 0,
    "operating_cents": 0,
@@ -28,7 +28,7 @@
    "founder_minutes": 30,
    "scale": "Cao",
    "risk": "Trung bình: khó có khách, phụ thuộc một chợ",
-   "evidence": "A cho đối thủ, giả định cho xác suất",
+   "evidence": "A cho đối thủ: 10 sản phẩm theo dõi thay đổi đứng đầu chỉ có 1-2 người dùng/30 ngày (đo 24/12/2026)",
    "stop": "90 ngày sau khi đăng mà không phát sinh doanh thu"
   }
  },
@@ -45,7 +45,7 @@
   "stop_after_days": 30,
   "reason": "Cần tài khoản DEV và Sentry; hạn 28/12/2026 14:59 giờ Việt Nam",
   "case": {
-   "probability": 0.02,
+   "probability": 0.01,
    "net_cents": 100000,
    "initial_cents": 0,
    "operating_cents": 0,
@@ -55,7 +55,7 @@
    "founder_minutes": 45,
    "scale": "Thấp: một lần",
    "risk": "Thấp: không mất tiền",
-   "evidence": "A cho thể lệ; xác suất là giả định từ hơn 100 bài dự thi",
+   "evidence": "A cho thể lệ: 554 bài đúng mẫu lúc 09:27 UTC 24/12. Xác suất là giả định, mức nền 3/554 = 0,5%",
    "stop": "Hết hạn nộp"
   }
  },

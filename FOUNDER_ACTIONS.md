@@ -33,7 +33,7 @@ Mở https://claude.ai/settings/usage và bảo đảm **usage credits đang t�
 |---|---|
 | Nền tảng | Apify, chợ công cụ dữ liệu trả tiền theo lượt dùng |
 | Đăng ký | https://console.apify.com/sign-up |
-| Mục đích | Bán Company Hiring Monitor (E03), sản phẩm đã xây xong |
+| Mục đích | Bán Lever Hiring Monitor (E03), sản phẩm đã xây xong |
 | Chi phí | $0. Không nhập thẻ, không mua gói Creator |
 | Kiếm tiền | Nhận 80% doanh thu trừ chi phí chạy. Người dùng gói miễn phí không tạo doanh thu |
 | Rút tiền | Từ $20 qua PayPal, từ $100 qua cách khác. Hóa đơn ngày 11, trả ngày 21–25 tháng sau |

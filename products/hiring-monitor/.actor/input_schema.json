@@ -1,16 +1,16 @@
 {
-  "title": "Company Hiring Monitor",
+  "title": "Lever Hiring Monitor",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
     "companies": {
       "title": "Companies",
       "type": "array",
-      "description": "Job board URLs (https://jobs.lever.co/acme), provider and slug (greenhouse:acme), or just the slug (acme).",
+      "description": "Lever job board URLs (https://jobs.lever.co/acme) or just the name in the URL (acme).",
       "editor": "stringList",
       "items": {"type": "string"},
       "minItems": 1,
-      "prefill": ["greenhouse:gitlab"]
+      "prefill": ["https://jobs.lever.co/palantir"]
     },
     "onlyChanges": {
       "title": "Only return changes",

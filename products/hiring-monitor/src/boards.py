@@ -1,6 +1,5 @@
-"""Read public job boards (Greenhouse, Lever) and compare them with the previous run. Stdlib only."""
+"""Read public Lever job boards and compare them with the previous run. Stdlib only."""
 import hashlib
-import html
 import json
 import re
 import urllib.error
@@ -13,13 +12,10 @@ from datetime import datetime, timezone
 MAX_BYTES = 40_000_000
 SLUG = re.compile(r"^[\w.\- ]{1,100}$")
 API = {
-    "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{}/jobs?content=true",
     "lever": "https://api.lever.co/v0/postings/{}?mode=json",
     "lever-eu": "https://api.eu.lever.co/v0/postings/{}?mode=json",
 }
-HOSTS = {"jobs.lever.co": "lever", "jobs.eu.lever.co": "lever-eu",
-         "boards.greenhouse.io": "greenhouse", "job-boards.greenhouse.io": "greenhouse",
-         "boards.eu.greenhouse.io": "greenhouse", "job-boards.eu.greenhouse.io": "greenhouse"}
+HOSTS = {"jobs.lever.co": "lever", "jobs.eu.lever.co": "lever-eu"}
 
 
 class BoardError(Exception):
@@ -33,8 +29,6 @@ def parse_company(text):
         url = urllib.parse.urlparse(text if "://" in text else "https://" + text)
         ats = HOSTS.get((url.hostname or "").lower())
         slug = urllib.parse.unquote(url.path.strip("/").split("/")[0])
-        if slug == "embed":
-            slug = urllib.parse.parse_qs(url.query).get("for", [""])[0]
         candidates = [ats] if ats else []
     elif ":" in text:
         ats, slug = (p.strip() for p in text.split(":", 1))
@@ -42,7 +36,7 @@ def parse_company(text):
     else:
         slug, candidates = text, list(API)
     if not candidates or not SLUG.match(slug) or not slug.strip(". "):
-        raise BoardError("Not a Greenhouse or Lever board. Use a board URL, or for example greenhouse:acme")
+        raise BoardError("Not a Lever board. Use a URL such as https://jobs.lever.co/acme, or just acme")
     return [(ats, slug) for ats in candidates]
 
 
@@ -69,26 +63,11 @@ def http_json(url):
         raise BoardError("Job board did not return valid JSON") from err
 
 
-def text_of(markup):
-    text = html.unescape(html.unescape(markup or ""))
-    text = re.sub(r"<(script|style)\b.*?</\1>", " ", text, flags=re.S | re.I)
-    text = re.sub(r"</(p|div|li|h\d|ul|ol)>|<br\s*/?>", "\n", text, flags=re.I)
-    text = re.sub(r"<[^>]+>", " ", text).replace("\xa0", " ")
-    return re.sub(r"\s*\n\s*", "\n", re.sub(r"[ \t]+", " ", text)).strip()
-
-
 def _job(id, title, url, locations, department, posted, **extra):
     return {"jobId": str(id), "title": (title or "").strip(), "url": url,
             "locations": list(dict.fromkeys(x.strip() for x in locations if x and x.strip())),
             "department": department or None, "postedAt": posted, "team": None, "workplaceType": None,
             "employmentType": None, "salary": None, "description": "", **extra}
-
-
-def _greenhouse(data):
-    for j in data["jobs"]:
-        yield _job(j["id"], j.get("title"), j.get("absolute_url"), [(j.get("location") or {}).get("name")],
-                   ", ".join(d["name"] for d in j.get("departments") or [] if d.get("name")),
-                   j.get("first_published"), description=text_of(j.get("content")))
 
 
 def _lever(data):
@@ -106,18 +85,17 @@ def _lever(data):
 
 
 def fetch_company(text, get=http_json):
-    """Return (ats, slug, jobs). A bare slug tries each provider until one has the board."""
+    """Return (ats, slug, jobs). A bare slug tries each Lever region until one has the board."""
     for ats, slug in parse_company(text):
         data = get(API[ats].format(urllib.parse.quote(slug, safe="")))
         if data is None:
             continue
-        reader = _greenhouse if ats == "greenhouse" else _lever
         try:
-            jobs = list(reader(data))
+            jobs = list(_lever(data))
         except (KeyError, TypeError, AttributeError) as err:
             raise BoardError("Job board returned an unexpected format") from err
         if not jobs and len(parse_company(text)) > 1:
-            continue  # an empty board under a guessed provider is not evidence of a match
+            continue  # an empty board in a guessed region is not evidence of a match
         return ats, slug, jobs
     raise BoardError("No public job board found for this company")
 

@@ -3,29 +3,28 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "products/hiring-monitor"))
-from src.boards import BoardError, apply, compare, fetch_company, parse_company, summary, text_of  # noqa: E402
+from src.boards import BoardError, apply, compare, fetch_company, parse_company, summary  # noqa: E402
 
 
-def gh(*jobs):
-    return {"jobs": [{"id": i, "title": t, "absolute_url": f"https://x/{i}", "location": {"name": "Berlin"},
-                      "departments": [{"name": d}], "content": "&lt;p&gt;Hi &amp;amp; bye&lt;/p&gt;"} for i, t, d in jobs]}
+def lever(*jobs):
+    return [{"id": str(i), "text": t, "hostedUrl": f"https://x/{i}",
+             "categories": {"location": "Berlin", "department": d}} for i, t, d in jobs]
 
 
 class BoardsTest(unittest.TestCase):
     def jobs(self, *jobs):
-        return fetch_company("greenhouse:acme", get=lambda url: gh(*jobs))[2]
+        return fetch_company("lever:acme", get=lambda url: lever(*jobs))[2]
 
     def test_parse(self):
         self.assertEqual(parse_company("https://jobs.lever.co/acme/123?x=1"), [("lever", "acme")])
-        self.assertEqual(parse_company("https://boards.greenhouse.io/embed/job_board?for=acme"), [("greenhouse", "acme")])
-        self.assertEqual(len(parse_company("acme")), 3)
-        for bad in ("https://evil.com/acme", "https://jobs.lever.co.evil.com/a", "workday:acme", "ashby:acme", "https://jobs.ashbyhq.com/acme", "", "..", "https://jobs.lever.co/"):
+        self.assertEqual(len(parse_company("acme")), 2)
+        for bad in ("https://evil.com/acme", "https://jobs.lever.co.evil.com/a", "workday:acme", "ashby:acme", "greenhouse:acme", "https://boards.greenhouse.io/acme", "https://jobs.ashbyhq.com/acme", "", "..", "https://jobs.lever.co/"):
             with self.subTest(bad), self.assertRaises(BoardError):
                 parse_company(bad)
 
-    def test_bare_name_tries_providers_and_skips_empty_match(self):
+    def test_bare_name_tries_regions_and_skips_empty_match(self):
         def get(url):
-            return {"jobs": []} if "greenhouse" in url else None if "api.lever" in url else [{"id": "a", "text": "T"}]
+            return [] if "api.lever.co" in url else [{"id": "a", "text": "T"}]
         ats, _, jobs = fetch_company("acme", get)
         self.assertEqual((ats, [j["jobId"] for j in jobs]), ("lever-eu", ["a"]))
 
@@ -37,9 +36,9 @@ class BoardsTest(unittest.TestCase):
                          ("1970-01-01T00:00:00+00:00", ["Oslo"], "EUR"))
 
     def test_unexpected_format_is_an_error_not_an_empty_board(self):
-        for data in ({"error": "x"}, {"jobs": [{"title": "no id"}]}, {"jobs": None}):
+        for data in ({"error": "x"}, [{"text": "no id"}], ["x"]):
             with self.assertRaises(BoardError):
-                fetch_company("greenhouse:acme", lambda url: data)
+                fetch_company("lever:acme", lambda url: data)
 
     def test_change_cycle(self):
         first = compare(self.jobs((1, "A", "Eng"), (2, "B", "Eng")), None)
@@ -62,9 +61,6 @@ class BoardsTest(unittest.TestCase):
 
     def test_empty_baseline_is_remembered(self):
         self.assertEqual([r["change"] for r in compare(self.jobs((1, "A", "Eng")), apply(None, []))], ["new"])
-
-    def test_text(self):
-        self.assertEqual(text_of("&lt;p&gt;Hi &amp;amp; bye&lt;/p&gt;&lt;p&gt;x&lt;/p&gt;"), "Hi & bye\nx")
 
 
 if __name__ == "__main__":

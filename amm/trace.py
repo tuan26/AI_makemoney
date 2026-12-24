@@ -111,7 +111,7 @@ def send(turns, dsn=None, transport=None):
             total = c["fresh"] + c["cached"] + c["written"]
             child(root, "chat", f"chat {c['model']}", c["start"], c["end"], {
                 "gen_ai.request.model": c["model"], "gen_ai.usage.input_tokens": total,
-                "gen_ai.usage.input_tokens.cached": c["cached"], "gen_ai.usage.input_tokens.cache_write": c["written"],
+                "gen_ai.usage.cache_read.input_tokens": c["cached"], "gen_ai.usage.cache_creation.input_tokens": c["written"],
                 "gen_ai.usage.output_tokens": c["output"], "gen_ai.usage.total_tokens": total + c["output"]})
         for x in t["tools"]:
             child(root, "execute_tool", f"execute_tool {x['name']}", x["start"], x["end"],
