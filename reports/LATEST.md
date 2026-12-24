@@ -1,4 +1,4 @@
-# Báo cáo ngày 2026-12-24 11:02 UTC
+# Báo cáo ngày 2026-12-24 15:44 UTC
 
 ## Tiền
 | Chỉ số | Giá trị | Loại số liệu |
@@ -38,6 +38,7 @@
 - Adobe Stock: vector chủ đề Việt Nam, $0 vốn; nhu cầu riêng của ngách còn là giả thuyết
 - E07: Callin.io Hackathon, giải nhất 1.000 USD, kỳ đầu tiên, đăng ký trước 07/01/2027
 - Chưa đọc được trang gốc nào của Adobe vì mạng chặn helpx.adobe.com; quy định đang dùng lấy từ bản tóm tắt tìm kiếm
+- Đã mở mạng cho helpx.adobe.com nhưng Adobe từ chối truy cập tự động (403); Founder cần tự đọc điều kiện
 
 ## Kết quả thử nghiệm
 - Phiên xây dựng: một lần chờ duyệt 4 giờ 35 phút, sau đó phải nạp lại 262.183 token

@@ -10,7 +10,7 @@ Hình không có chữ, font, ảnh bitmap, logo, người thật. Hai nông dâ
 
 ## Điều kiện Adobe Stock
 
-**Chưa đọc được trang gốc nào.** Ngày 24/12/2026 mạng của phiên chặn helpx.adobe.com. Các dòng dưới lấy từ bản tóm tắt của công cụ tìm kiếm, chỉ giới hạn ở trang Adobe.
+**Chưa đọc được trang gốc nào.** Ngày 24/12/2026 Founder đã cho phép helpx.adobe.com, nhưng máy chủ Adobe từ chối truy cập tự động (lỗi 403, thử 9 trang). Founder cần tự mở bằng trình duyệt; đừng thử lại bằng AI. Các dòng dưới lấy từ bản tóm tắt của công cụ tìm kiếm, chỉ giới hạn ở trang Adobe.
 
 | Điều kiện (theo bản tóm tắt) | Bộ này | Trang cần mở lại |
 |---|---|---|
