@@ -67,5 +67,18 @@
   "cost": "$0",
   "payout_vietnam": "Wise, Payoneer hoặc chuyển khoản; chưa thấy Việt Nam bị loại",
   "founder_task": "Chưa cần. Quyết định khoảng 20/01/2027"
+ },
+ "Adobe Stock": {
+  "status": "requested",
+  "url": "https://contributor.stock.adobe.com",
+  "purpose": "Bán bộ vector chủ đề Việt Nam",
+  "cost": "$0",
+  "earning": "33% giá thuần mỗi lượt mua, theo bản tóm tắt trang Adobe",
+  "payout_vietnam": "Chưa xác nhận đích danh Việt Nam; PayPal được ghi là dùng toàn cầu, từ $25",
+  "access": "Không cần khóa: Founder tự tải file lên",
+  "automation": "Trung bình: mỗi lô cần Founder tải lên",
+  "founder_task": "Xem 11 hình, đối chiếu điều kiện trang gốc, tạo tài khoản, nộp thử 3 hình có gắn nhãn AI",
+  "ai_task": "Vẽ hình, viết tiêu đề và từ khóa, sửa theo lý do từ chối",
+  "potential": "Chưa có số liệu; ở mức tối thiểu $0,33 cần khoảng 76 lượt mua mới đủ $25"
  }
 }

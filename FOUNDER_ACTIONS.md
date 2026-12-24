@@ -1,6 +1,6 @@
 # Founder Action Required
 
-Thứ tự theo hạn. Tổng thời gian khoảng 1 giờ 15 phút, chi phí $0.
+Thứ tự theo hạn. Tổng thời gian khoảng 1 giờ 40 phút, chi phí $0.
 
 ## 0. Hoàn tất tác vụ hằng ngày (3 phút)
 
@@ -46,7 +46,15 @@ Mở https://claude.ai/settings/usage và bảo đảm **usage credits đang t�
 
 **AI làm sau đó:** tải mã, build, chạy thử, soạn trang bán, theo dõi lỗi và doanh thu. Trước khi đăng công khai, tôi xin anh duyệt một lần.
 
-## 3. Repo đang public
+## 3. Adobe Stock (khoảng 25 phút, không gấp)
+
+11 hình vector chủ đề Việt Nam đã vẽ xong: [xem ảnh tổng hợp](products/stock-vectors/contact-sheet.jpg).
+
+**Anh làm:** xem hình và quyết định có bán không; mở các trang trong [hướng dẫn](products/stock-vectors/README.md) để đối chiếu, vì AI chưa đọc được trang gốc của Adobe; kiểm tra Việt Nam nhận tiền được; tạo tài khoản tại https://contributor.stock.adobe.com; nộp thử 3 hình, có tích nhãn AI.
+
+**Lưu ý:** repo đang public nên ai cũng tải được các file này. Nên làm mục 4 trước khi nộp.
+
+## 4. Repo đang public
 
 Ai cũng đọc được chiến lược, giá và báo cáo. Đổi ở GitHub: Settings → General → Danger Zone.
 

@@ -45,9 +45,9 @@
   "rank": 11,
   "due": null,
   "after": "channels-verify",
-  "status": "doing",
-  "note": "Ngách đã chọn: vector chủ đề Việt Nam trên Adobe Stock (ngách 1 trong business/CHANNELS.md). Vẽ 10 vector mẫu bằng mã, kèm tiêu đề và từ khóa tiếng Anh; đọc lại trang gốc về định dạng, nhãn AI, nhận tiền; rồi park để Founder duyệt và tạo tài khoản",
-  "at": "2026-12-24T09:31:39+00:00"
+  "status": "waiting",
+  "note": "Xem 11 vector ở products/stock-vectors/contact-sheet.jpg; đối chiếu điều kiện Adobe trên trang gốc (AI bị chặn mạng, chưa đọc được); nếu đồng ý thì tạo tài khoản Adobe Stock và nộp thử 3 hình, có gắn nhãn AI",
+  "at": "2026-12-24T09:40:49+00:00"
  },
  {
   "id": "callin-rules",
