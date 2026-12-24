@@ -1,4 +1,4 @@
-# Báo cáo ngày 2026-12-24 09:29 UTC
+# Báo cáo ngày 2026-12-24 09:31 UTC
 
 ## Tiền
 | Chỉ số | Giá trị | Loại số liệu |
@@ -22,17 +22,21 @@
 - Bỏ nguồn Ashby khỏi E03, nén dữ liệu tải, thêm kiểm thử tính tiền với 17 mức hạn chi
 - Tách doanh thu phát sinh, đã xác nhận và đã nhận; lập danh mục theo giá trị kỳ vọng
 - Soạn bản nháp dự thi E05 và công cụ đo quota
+- Kiểm chứng 10 kênh trong CHANNELS.md và rút ra 2 ngách
 
 ## Cơ hội mới
 - E05: cuộc thi Sentry, ba giải 1.000 USD, hạn 28/12 14:59 giờ Việt Nam
 - E06: cuộc thi Speed Demon II, tổng 2.000 USD tiền mặt, 29/01-01/02/2027
+- Adobe Stock: vector chủ đề Việt Nam, $0 vốn; nhu cầu riêng của ngách còn là giả thuyết
 
 ## Kết quả thử nghiệm
 - Phiên xây dựng: một lần chờ duyệt 4 giờ 35 phút, sau đó phải nạp lại 262.183 token
 - Chạy thử tác vụ hằng ngày: tự khởi động được nhưng thiếu repo nên dừng an toàn, chưa làm việc nào
+- Mạng của phiên chặn hầu hết trang gốc; kết luận dựa trên tóm tắt tìm kiếm
 
 ## Việc tiếp theo
 - Hoàn thiện bài E05 khi có tài khoản Sentry và DEV
+- Vẽ 10 vector mẫu cho Adobe Stock
 
 ## Danh mục
 Giá trị kỳ vọng = xác suất × lợi nhuận dự kiến − chi phí. Đây là **giả định**, không phải dự báo.

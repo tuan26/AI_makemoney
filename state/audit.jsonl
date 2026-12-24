@@ -17,3 +17,7 @@
 {"at": "2026-12-24T08:37:17+00:00", "event": "verdict", "id": "apify:workday careers", "text": "Để dành: có thể thêm Workday vào E03; cần kiểm tra điều khoản trước"}
 {"at": "2026-12-24T09:29:01+00:00", "event": "queue", "id": "e05-post", "status": "waiting", "note": "Cần tài khoản Sentry và DEV; Founder đọc và bấm đăng"}
 {"at": "2026-12-24T09:29:01+00:00", "event": "queue", "id": "e03-publish", "status": "waiting", "note": "Cần tài khoản Apify và duyệt giá"}
+{"at": "2026-12-24T09:29:29+00:00", "event": "queue", "id": "channels-verify", "status": "doing", "note": ""}
+{"at": "2026-12-24T09:31:31+00:00", "event": "queue", "id": "channels-verify", "status": "done", "note": "Còn 2 ngách đáng thử với $0: vector chủ đề Việt Nam trên Adobe Stock (thử nhỏ) và nhập Excel vào Jira (thẩm định trước). Chi tiết ở business/CHANNELS.md"}
+{"at": "2026-12-24T09:31:32+00:00", "event": "queue", "id": "pod-or-digital-test", "status": "doing", "note": ""}
+{"at": "2026-12-24T09:31:39+00:00", "event": "queue", "id": "pod-or-digital-test", "status": "doing", "note": "Ngách đã chọn: vector chủ đề Việt Nam trên Adobe Stock (ngách 1 trong business/CHANNELS.md). Vẽ 10 vector mẫu bằng mã, kèm tiêu đề và từ khóa tiếng Anh; đọc lại trang gốc về định dạng, nhãn AI, nhận tiền; rồi park để Founder duyệt và tạo tài khoản"}
