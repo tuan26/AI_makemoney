@@ -1,4 +1,4 @@
-# Báo cáo ngày 2026-12-24 10:28 UTC
+# Báo cáo ngày 2026-12-24 11:01 UTC
 
 ## Tiền
 | Chỉ số | Giá trị | Loại số liệu |
@@ -44,6 +44,7 @@
 - Chạy thử tác vụ hằng ngày: tự khởi động được nhưng thiếu repo nên dừng an toàn, chưa làm việc nào
 - Mạng của phiên chặn hầu hết trang gốc; kết luận dựa trên tóm tắt tìm kiếm
 - Quy trình có hàng đợi: phiên mới bỏ qua 2 việc bị chặn, hoàn thành việc khác và push được
+- E05: chờ duyệt tới 55 phút gần như miễn phí; từ 65 phút phải nạp lại 86% ngữ cảnh, 3/3 lần giống nhau
 
 ## Việc tiếp theo
 - Hoàn thiện bài E05 khi có tài khoản Sentry và DEV

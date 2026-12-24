@@ -33,9 +33,9 @@
 
 - [x] Thể lệ, điều kiện, mẫu bài
 - [x] Bộ gửi trace, thử với Sentry giả lập: 310 span đúng thời gian gốc
-- [ ] Kết quả thí nghiệm 18 phiên
+- [x] Thí nghiệm 18 phiên: chờ 55 phút nạp lại 14 token, chờ 65 phút nạp lại khoảng 11.700 token, 3/3 lần giống nhau
 - [ ] Gửi trace thật vào Sentry và chụp màn hình
-- [ ] Điền mọi chỗ `[[...]]`, dựng video cuối
+- [ ] Điền mọi chỗ `[[...]]`, ảnh Sentry (video đã xong)
 - [ ] Founder đọc lại, xác nhận đúng sự thật, đăng trước hạn. Sau khi đăng không nộp bài thứ hai
 
 Bản nháp: [E05-draft.md](E05-draft.md).

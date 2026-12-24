@@ -83,9 +83,21 @@ My first explanation was that the cache had expired while the agent sat idle. Th
 
 I ran 18 small sessions with the same shape: send about 11,000 tokens of notes, wait, ask a second question. Only the wait changed.
 
-[[table: minutes waited / tokens written again / share of prompt, three sessions each]]
+| Minutes waited | Tokens written again (three sessions) | Share of the prompt | List price of the second call |
+|---:|---:|---:|---:|
+| 5 | 14, 14, 14 | 0.1% | $0.003 |
+| 30 | 14, 14, 14 | 0.1% | $0.003 |
+| 55 | 14, 14, 14 | 0.1% | $0.003 |
+| 65 | 11,700, 11,718, 11,763 | 86% | $0.094 |
+| 90 | 11,662, 11,659, 11,649 | 86% | $0.094 |
 
-[[one paragraph on what the result says, including if it contradicts the guess]]
+![Share of the prompt written to cache again, by minutes waited](https://raw.githubusercontent.com/tuan26/AI_makemoney/claude/gracious-knuth-a3ac5z/demo/e05/experiment.png)
+
+It is a cliff, not a slope. At 55 minutes the cache was intact. At 65 it was gone, and the same short question cost about 32 times as much. That fits the one-hour cache lifetime these sessions use: the usage data labels every write as a one-hour write. The 14% that survived is the part of the prompt that all sessions share.
+
+The big session agrees. It also waited 21 minutes for another approval, and the call after that wrote only 3,801 tokens.
+
+So the guess held. My agent could have waited 55 minutes for me almost for free. I took 4 hours and 35.
 
 [[Sentry screenshot: a 55-minute and a 65-minute session side by side]]
 
@@ -129,7 +141,7 @@ These runs did different work, so this is not a benchmark of speed or total cost
 
 **Wasted tokens.** The rewrite above is the clearest case: a quarter of all cache writes, almost all of it text the model had already read.
 
-**The cheap fix I did not choose.** You can keep a cache warm by sending a tiny request before it expires. [[result of the 90-minute cells with one ping]] That is fine for a wait of an hour or two. It keeps a session alive that has nothing to do, so for a person who may be asleep, I prefer to end the session.
+**The cheap fix I did not choose.** You can keep a cache warm by sending a tiny request before it expires. I tested that too: three sessions waited 90 minutes with one tiny request at minute 50, and rewrote 16 tokens instead of about 11,700. For my long wait, five pings would have cost about $0.32 at list price instead of $2.05. But it keeps a session alive that has nothing to do, so for a person who may be asleep, I prefer to end the session.
 
 ## What I would tell you to check
 
