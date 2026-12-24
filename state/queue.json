@@ -35,9 +35,9 @@
   "rank": 10,
   "due": null,
   "after": null,
-  "status": "ready",
-  "note": "",
-  "at": "2026-12-24T09:29:01+00:00"
+  "status": "done",
+  "note": "Còn 2 ngách đáng thử với $0: vector chủ đề Việt Nam trên Adobe Stock (thử nhỏ) và nhập Excel vào Jira (thẩm định trước). Chi tiết ở business/CHANNELS.md",
+  "at": "2026-12-24T09:31:31+00:00"
  },
  {
   "id": "pod-or-digital-test",
@@ -45,9 +45,9 @@
   "rank": 11,
   "due": null,
   "after": "channels-verify",
-  "status": "ready",
-  "note": "",
-  "at": "2026-12-24T09:29:01+00:00"
+  "status": "doing",
+  "note": "Ngách đã chọn: vector chủ đề Việt Nam trên Adobe Stock (ngách 1 trong business/CHANNELS.md). Vẽ 10 vector mẫu bằng mã, kèm tiêu đề và từ khóa tiếng Anh; đọc lại trang gốc về định dạng, nhãn AI, nhận tiền; rồi park để Founder duyệt và tạo tài khoản",
+  "at": "2026-12-24T09:31:39+00:00"
  },
  {
   "id": "callin-rules",
@@ -68,5 +68,15 @@
   "status": "ready",
   "note": "",
   "at": "2026-12-24T09:29:01+00:00"
+ },
+ {
+  "id": "atlassian-verify",
+  "title": "Atlassian: xác nhận trả tiền về Việt Nam, phí đăng, số lượt cài của ứng dụng nhập Excel vào Jira ra mắt trong 24 tháng qua. Kết luận xây hay loại; chưa viết mã",
+  "rank": 30,
+  "due": null,
+  "after": null,
+  "status": "ready",
+  "note": "",
+  "at": "2026-12-24T09:31:31+00:00"
  }
 ]
