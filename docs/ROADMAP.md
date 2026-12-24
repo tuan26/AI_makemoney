@@ -14,10 +14,12 @@ Ngày là mục tiêu, không phải cam kết. Đa số Actor gần như không
 
 | Ưu tiên | Việc | Người làm |
 |---:|---|---|
-| 1 | Tạo tài khoản Apify, bật 2FA | Founder |
-| 2 | Duyệt lịch chạy phiên Claude | Founder |
+| 1 | Tạo tài khoản DEV và Sentry, đăng bài E05 trước 28/12 14:59 | Founder |
+| 1 | Hoàn thiện bài, trace và video E05 | AI |
+| 2 | Tạo tài khoản Apify, bật 2FA | Founder |
 | 3 | Tải mã, build, chạy thử trên Apify | AI, sau mục 1 |
 | 4 | Duyệt giá và cho phép đăng công khai | Founder |
-| 5 | Thẩm định 15 ngách đầu, chọn E04 | AI |
+| 5 | Tìm E04 ngoài Apify, theo [CHANNELS](../business/CHANNELS.md) | AI |
+| 5 | Quyết định E06 khoảng 20/01/2027 | AI |
 | 6 | Thêm nhà cung cấp cho E03 (Workable, Recruitee, Personio) | AI, khi có người dùng hỏi hoặc trả tiền |
 | 7 | Chuyển repo sang private | Founder |

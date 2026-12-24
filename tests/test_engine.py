@@ -81,6 +81,8 @@ class EngineTest(unittest.TestCase):
         self.assertEqual(self.status(), "scale")
         self.experiment(30)
         self.engine.company.record("refund", "1", "E9", "t3")
+        self.assertEqual(self.status(), "running")  # vẫn còn một khoản đã nhận
+        self.engine.company.record("refund", "1", "E9", "t4")
         self.assertEqual(self.status(), "stopped")
 
     def test_merge_keeps_verdict(self):
@@ -101,6 +103,23 @@ class EngineTest(unittest.TestCase):
         report = self.engine.tick()
         self.assertIn("| Doanh thu / chi phí AI | chưa có dữ liệu |", report)
         self.assertIn("| Tiền hiện có | $10.00 |", report)
+
+    def test_unpaid_platform_revenue_waits_instead_of_stopping(self):
+        self.engine.state.save("earnings", [{"business": "E9", "period": "2027-01", "stage": "accrued", "cents": 900,
+                                             "source": "t"}])
+        self.experiment(31)
+        self.assertEqual(self.status(), "running")
+        report = self.engine.tick()
+        self.assertIn("| Doanh thu phát sinh, chờ xác nhận | $9.00 |", report)
+        self.assertIn("| Tiền đã nhận tháng này | $0.00 |", report)
+
+    def test_portfolio_sorted_by_expected_value(self):
+        case = {"probability": 0.1, "net_cents": 1000, "initial_cents": 0, "operating_cents": 0, "days_to_payout": 5}
+        self.engine.state.save("experiments", {
+            "A": {"name": "thap", "status": "parked"}, "B": {"name": "cao", "status": "parked", "case": case}})
+        report = self.engine.tick()
+        self.assertLess(report.index("| B | cao"), report.index("| A | thap"))
+        self.assertIn("| 10% | $1.00 | 5 |", report)
 
 
 class DiscoverTest(unittest.TestCase):
@@ -128,7 +147,6 @@ class DiscoverTest(unittest.TestCase):
         got = discover.probe("t", get=lambda url: {"data": {"items": items}})
         self.assertEqual((got["found"], got["rank10"], got["rank25"], got["median"]), (30, 20, 5, 14.5))
         self.assertEqual(discover.probe("t", get=lambda url: {"data": {"items": []}})["median"], 0)
-
 
 if __name__ == "__main__":
     unittest.main()

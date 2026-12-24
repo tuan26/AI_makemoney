@@ -57,4 +57,10 @@ Ba thứ khác nhau:
 | AD-03 | Trạng thái là JSON trong Git | Sống qua mọi phiên, xem được lịch sử |
 | AD-04 | Engine không thể tiêu tiền, đăng bài hay nhắn khách | Các việc đó cần Founder |
 | AD-05 | Bỏ quét HN và bounty tự động | Chạy thử 120 kết quả, gần như không có kết quả dùng được |
-| AD-06 | Sản phẩm chỉ dùng API công khai, không đăng nhập, không proxy | Giảm rủi ro điều khoản và chi phí chạy; riêng Ashby chưa rõ quyền dùng |
+| AD-06 | Sản phẩm chỉ dùng API công khai, không đăng nhập, không proxy | Giảm rủi ro điều khoản và chi phí chạy |
+| AD-07 | Bỏ Ashby (24/12/2026) | Tài liệu và điều khoản không có câu nào cho bên thứ ba dùng lại |
+| AD-08 | Mỗi ngày một phiên mới, đọc trạng thái từ Git | Không mang theo ngữ cảnh cũ nên ít tốn quota |
+| AD-09 | Không chờ phê duyệt trong phiên | Một lần chờ 4 giờ 35 phút khiến phiên phải nạp lại 262.183 token |
+| AD-10 | Tải dữ liệu dạng nén | Giảm khoảng 3 đến 18 lần dung lượng phải trả tiền |
+
+Quay lui: mỗi thay đổi là một commit; dùng `git revert`.

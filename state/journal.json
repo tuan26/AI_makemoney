@@ -1,0 +1,37 @@
+[
+ {
+  "at": "2026-12-24T09:16:12+00:00",
+  "kind": "done",
+  "text": "Bỏ nguồn Ashby khỏi E03, nén dữ liệu tải, thêm kiểm thử tính tiền với 17 mức hạn chi"
+ },
+ {
+  "at": "2026-12-24T09:16:12+00:00",
+  "kind": "done",
+  "text": "Tách doanh thu phát sinh, đã xác nhận và đã nhận; lập danh mục theo giá trị kỳ vọng"
+ },
+ {
+  "at": "2026-12-24T09:16:12+00:00",
+  "kind": "done",
+  "text": "Soạn bản nháp dự thi E05 và công cụ đo quota"
+ },
+ {
+  "at": "2026-12-24T09:16:12+00:00",
+  "kind": "found",
+  "text": "E05: cuộc thi Sentry, ba giải 1.000 USD, hạn 28/12 14:59 giờ Việt Nam"
+ },
+ {
+  "at": "2026-12-24T09:16:12+00:00",
+  "kind": "found",
+  "text": "E06: cuộc thi Speed Demon II, tổng 2.000 USD tiền mặt, 29/01-01/02/2027"
+ },
+ {
+  "at": "2026-12-24T09:16:12+00:00",
+  "kind": "result",
+  "text": "Phiên xây dựng: một lần chờ duyệt 4 giờ 35 phút, sau đó phải nạp lại 262.183 token"
+ },
+ {
+  "at": "2026-12-24T09:16:12+00:00",
+  "kind": "next",
+  "text": "Hoàn thiện bài E05 khi có tài khoản Sentry và DEV"
+ }
+]

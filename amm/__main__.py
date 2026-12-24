@@ -4,7 +4,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import discover
+from . import discover, trace
 from .core import CATEGORIES, KINDS, AMMError, Company, rank, usd
 from .engine import Engine
 from .state import State, iso, now
@@ -35,7 +35,15 @@ def main():
     v.add_argument("text")
     pr = sub.add_parser("probe", help="đo cung cầu một ngách trên Apify Store")
     pr.add_argument("query", nargs="+")
+    er = sub.add_parser("earn", help="doanh thu nền tảng báo, CHƯA phải tiền; tiền về thì dùng record")
+    er.add_argument("business"); er.add_argument("period"); er.add_argument("stage", choices=("accrued", "confirmed", "paid"))
+    er.add_argument("cents", type=int); er.add_argument("source")
+    lg = sub.add_parser("log", help="nhật ký cho báo cáo ngày")
+    lg.add_argument("kind", choices=("done", "found", "result", "next")); lg.add_argument("text")
+    tr = sub.add_parser("trace", help="đo token, thời gian và chỗ lãng phí của một phiên Claude Code")
+    tr.add_argument("transcript"); tr.add_argument("--save"); tr.add_argument("--sentry", action="store_true")
     a = p.parse_args()
+    state = State(ROOT)
     try:
         if a.cmd == "rank":
             eligible, blocked = rank(ROOT / "business/opportunities/opportunities.csv")
@@ -50,17 +58,33 @@ def main():
         elif a.cmd == "tick":
             print(Engine(ROOT).tick())
         elif a.cmd == "founder-time":
-            state = State(ROOT)
             log = state.load("founder_time", [])
             state.save("founder_time", log + [{"at": iso(now()), "minutes": a.minutes, "what": a.what}])
         elif a.cmd == "verdict":
-            state = State(ROOT)
             found = state.load("discover_apify", {})
             if a.id not in found:
                 raise AMMError(f"Không có cơ hội {a.id}")
             found[a.id]["verdict"] = a.text
             state.save("discover_apify", found)
             state.audit("verdict", id=a.id, text=a.text)
+        elif a.cmd == "earn":
+            if a.cents < 0:
+                raise AMMError("Số tiền không được âm")
+            rows = [x for x in state.load("earnings", []) if (x["business"], x["period"]) != (a.business, a.period)]
+            rows.append({"business": a.business, "period": a.period, "stage": a.stage, "cents": a.cents,
+                         "source": a.source, "at": iso(now())})
+            state.save("earnings", rows)
+            state.audit("earning", business=a.business, period=a.period, stage=a.stage, cents=a.cents)
+        elif a.cmd == "log":
+            state.save("journal", (state.load("journal", []) + [{"at": iso(now()), "kind": a.kind, "text": a.text}])[-300:])
+        elif a.cmd == "trace":
+            session = trace.parse(a.transcript)
+            result = trace.summarize(session)
+            if a.save:
+                state.save(f"traces/{a.save}", result)
+            if a.sentry:
+                print("Đã gửi", trace.send(session), "lượt tới Sentry")
+            print(json.dumps(result, ensure_ascii=False, indent=1))
         elif a.cmd == "probe":
             for query in a.query:
                 print(json.dumps(discover.probe(query), ensure_ascii=False, indent=1))

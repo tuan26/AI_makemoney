@@ -6,13 +6,15 @@ Xây một cỗ máy tự kiếm tiền: tự vận hành, tự trang trải và
 
 Founder chỉ mở tài khoản, KYC, thiết lập nhận tiền, cấp quyền và phê duyệt. Mô hình cần Founder bán hàng hoặc giao hàng thường xuyên bị tạm dừng.
 
+Apify chỉ là một kênh. Không giới hạn thị trường, ngành hay nền tảng, miễn là hợp pháp và đúng điều khoản.
+
 Ưu tiên sản phẩm làm một lần, bán nhiều lần, hoặc có doanh thu định kỳ, ở mọi thị trường. Thước đo duy nhất của thành công là tiền đã nhận và lợi nhuận, không phải số agent hay dòng mã.
 
 ## Đánh giá khả thi
 
 | Câu hỏi | Trả lời |
 |---|---|
-| Có thể có giao dịch đầu tiên với 10 USD? | Có thể. E03 không cần vốn và đã xây xong. Tiền về sớm nhất 21–25/02/2027 nếu có khách trả tiền trong tháng 1 |
+| Có thể có giao dịch đầu tiên với 10 USD? | Có thể. E05 (cuộc thi) có thể trả tiền từ cuối tháng 1/2027 nhưng xác suất thấp. E03 không cần vốn và đã xây xong. Tiền về sớm nhất 21–25/02/2027 nếu có khách trả tiền trong tháng 1 |
 | Tự vận hành 24/7 ngay? | Sản phẩm trên Apify thì có: nền tảng tự chạy, giao hàng và thu tiền. Phần nghiên cứu chạy theo lịch, không liên tục |
 | Tự trả chi phí AI? | Cần khoảng $20/tháng cho Claude Pro, tương đương $25 doanh thu Apify trước chi phí chạy |
 | Đạt $1.000+/tháng? | Chưa có dữ liệu để kết luận |

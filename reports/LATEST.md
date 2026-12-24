@@ -1,15 +1,46 @@
-# Báo cáo vận hành 2026-12-24 08:37 UTC
+# Báo cáo ngày 2026-12-24 09:16 UTC
+
+## Tiền
+| Chỉ số | Giá trị | Loại số liệu |
+|---|---:|---|
+| Số dư | $10.00 | Đã xác minh từ sổ cái |
+| Tiền đã nhận tháng này | $0.00 | Đã xác minh từ sổ cái |
+| Chi phí tháng này | $0.00 | Đã xác minh từ sổ cái |
+| Lợi nhuận tháng này | $0.00 | Đã xác minh từ sổ cái |
+| Doanh thu phát sinh, chờ xác nhận | $0.00 | Nền tảng báo, chưa phải tiền |
+| Doanh thu đã xác nhận, chờ trả | $0.00 | Nền tảng xác nhận, chưa phải tiền |
 
 ## Cần Founder
 - Apify: Tạo tài khoản, bật 2FA, kiểm tra Việt Nam có trong mục Payouts
+- DEV: Tạo tài khoản; đọc lại và đăng bài trước 28/12 14:59 giờ Việt Nam
+- Sentry: Tạo tài khoản, tạo project Python, chụp 3-4 màn hình theo hướng dẫn
 
-## Thử nghiệm
-| ID | Tên | Trạng thái |
-|---|---|---|
-| E01 | Kiểm tra bảo mật app (Fiverr) | parked |
-| E02 | Website cửa hàng VN | parked |
-| E03 | Company Hiring Monitor (Apify) | waiting_founder |
-| E04 | Actor thứ hai, chọn từ dữ liệu | research |
+## Đã làm hôm nay
+- Bỏ nguồn Ashby khỏi E03, nén dữ liệu tải, thêm kiểm thử tính tiền với 17 mức hạn chi
+- Tách doanh thu phát sinh, đã xác nhận và đã nhận; lập danh mục theo giá trị kỳ vọng
+- Soạn bản nháp dự thi E05 và công cụ đo quota
+
+## Cơ hội mới
+- E05: cuộc thi Sentry, ba giải 1.000 USD, hạn 28/12 14:59 giờ Việt Nam
+- E06: cuộc thi Speed Demon II, tổng 2.000 USD tiền mặt, 29/01-01/02/2027
+
+## Kết quả thử nghiệm
+- Phiên xây dựng: một lần chờ duyệt 4 giờ 35 phút, sau đó phải nạp lại 262.183 token
+
+## Việc tiếp theo
+- Hoàn thiện bài E05 khi có tài khoản Sentry và DEV
+
+## Danh mục
+Giá trị kỳ vọng = xác suất × lợi nhuận dự kiến − chi phí. Đây là **giả định**, không phải dự báo.
+
+| ID | Tên | Trạng thái | Xác suất | Kỳ vọng | Ngày tới tiền về |
+|---|---|---|---:|---:|---:|
+| E05 | Cuộc thi Sentry Agent Tracing (3 giải x $1.000) | waiting_founder | 2% | $20.00 | 35 |
+| E06 | Cuộc thi Speed Demon II (tổng $2.000) | research | 8% | $4.80 | 60 |
+| E03 | Company Hiring Monitor (Apify) | waiting_founder | 15% | $3.75 | 60 |
+| E01 | Kiểm tra bảo mật app (Fiverr) | parked | | | |
+| E02 | Website cửa hàng VN | parked | | | |
+| E04 | Sản phẩm thứ hai | research | | | |
 
 ## KPI
 | Chỉ số | Giá trị |
@@ -25,25 +56,6 @@
 | Doanh thu / giờ Founder | chưa có dữ liệu |
 | Mô hình đã kiểm chứng (từ 2 giao dịch) | 0 |
 | Số tháng còn đủ tiền | chưa có dữ liệu |
-
-## Ngách chờ AI thẩm định
-| Ngách | Actor | Người dùng 30 ngày | Người mới điển hình | Điểm |
-|---|---:|---:|---:|---:|
-| nano banana | 7 | 634 | 44.5 | 30.81 |
-| backlinks referring | 5 | 286 | 46 | 30.08 |
-| image visual | 4 | 716 | 56 | 29.25 |
-| reels keyword | 14 | 789 | 44 | 29.05 |
-| hirist jobs | 4 | 212 | 54 | 29.04 |
-| jobs workday | 7 | 595 | 50 | 27.9 |
-| companies profiles | 3 | 203 | 48.5 | 23.17 |
-| videos keyword | 14 | 493 | 28 | 23.06 |
-| http request | 7 | 557 | 38.5 | 22.88 |
-| reels plays | 7 | 261 | 32 | 22.44 |
-| india gulf | 4 | 978 | 53 | 21.68 |
-| cloudflare bypass | 5 | 138 | 29.5 | 21.59 |
-| citations sources | 6 | 229 | 35 | 21.4 |
-| taobao product | 6 | 2245 | 37 | 20.01 |
-| request runner | 3 | 149 | 38.5 | 19.9 |
 
 ## Việc bị kẹt
 - Không có

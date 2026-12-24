@@ -1,4 +1,4 @@
-"""Read public job boards (Greenhouse, Lever, Ashby) and compare them with the previous run. Stdlib only."""
+"""Read public job boards (Greenhouse, Lever) and compare them with the previous run. Stdlib only."""
 import hashlib
 import html
 import json
@@ -6,6 +6,7 @@ import re
 import urllib.error
 import urllib.parse
 import urllib.request
+import zlib
 from collections import Counter
 from datetime import datetime, timezone
 
@@ -15,9 +16,8 @@ API = {
     "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{}/jobs?content=true",
     "lever": "https://api.lever.co/v0/postings/{}?mode=json",
     "lever-eu": "https://api.eu.lever.co/v0/postings/{}?mode=json",
-    "ashby": "https://api.ashbyhq.com/posting-api/job-board/{}?includeCompensation=true",
 }
-HOSTS = {"jobs.lever.co": "lever", "jobs.eu.lever.co": "lever-eu", "jobs.ashbyhq.com": "ashby",
+HOSTS = {"jobs.lever.co": "lever", "jobs.eu.lever.co": "lever-eu",
          "boards.greenhouse.io": "greenhouse", "job-boards.greenhouse.io": "greenhouse",
          "boards.eu.greenhouse.io": "greenhouse", "job-boards.eu.greenhouse.io": "greenhouse"}
 
@@ -42,21 +42,24 @@ def parse_company(text):
     else:
         slug, candidates = text, list(API)
     if not candidates or not SLUG.match(slug) or not slug.strip(". "):
-        raise BoardError("Not a Greenhouse, Lever or Ashby board. Use a board URL, or for example greenhouse:acme")
+        raise BoardError("Not a Greenhouse or Lever board. Use a board URL, or for example greenhouse:acme")
     return [(ats, slug) for ats in candidates]
 
 
 def http_json(url):
     """Return parsed JSON, or None when the board does not exist."""
-    req = urllib.request.Request(url, headers={"User-Agent": "hiring-monitor/1.0", "Accept": "application/json"})
+    req = urllib.request.Request(url, headers={"User-Agent": "hiring-monitor/1.0", "Accept": "application/json",
+                                               "Accept-Encoding": "gzip"})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             body = r.read(MAX_BYTES + 1)
+            if r.headers.get("Content-Encoding") == "gzip":  # about 5x less paid traffic
+                body = zlib.decompressobj(31).decompress(body, MAX_BYTES + 1)
     except urllib.error.HTTPError as err:
         if err.code == 404:
             return None
         raise BoardError(f"Job board returned HTTP {err.code}") from err
-    except (OSError, ValueError) as err:
+    except (OSError, ValueError, zlib.error) as err:
         raise BoardError("Job board could not be reached") from err
     if len(body) > MAX_BYTES:
         raise BoardError("Job board response is too large")
@@ -102,25 +105,13 @@ def _lever(data):
                    salary=salary, description=(j.get("descriptionPlain") or "").strip())
 
 
-def _ashby(data):
-    for j in data["jobs"]:
-        if j.get("isListed") is False:
-            continue
-        pay = (j.get("compensation") or {}).get("compensationTierSummary")
-        places = [j.get("location"), *[s.get("location") for s in j.get("secondaryLocations") or []]]
-        yield _job(j["id"], j.get("title"), j.get("jobUrl"), places, j.get("department"), j.get("publishedAt"),
-                   team=j.get("team"), workplaceType=j.get("workplaceType") or ("Remote" if j.get("isRemote") else None),
-                   employmentType=j.get("employmentType"), salary={"summary": pay} if pay else None,
-                   description=(j.get("descriptionPlain") or "").strip())
-
-
 def fetch_company(text, get=http_json):
     """Return (ats, slug, jobs). A bare slug tries each provider until one has the board."""
     for ats, slug in parse_company(text):
         data = get(API[ats].format(urllib.parse.quote(slug, safe="")))
         if data is None:
             continue
-        reader = {"greenhouse": _greenhouse, "ashby": _ashby}.get(ats, _lever)
+        reader = _greenhouse if ats == "greenhouse" else _lever
         try:
             jobs = list(reader(data))
         except (KeyError, TypeError, AttributeError) as err:

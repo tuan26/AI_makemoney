@@ -15,7 +15,8 @@
   "access": "Khóa API giới hạn, nhập qua biểu mẫu bảo mật của phiên Claude",
   "automation": "Rất cao: build, chạy, giao hàng và thu tiền đều do nền tảng xử lý",
   "founder_task": "Tạo tài khoản, bật 2FA, kiểm tra Việt Nam có trong mục Payouts",
-  "ai_task": "Tải mã, build, chạy thử, soạn trang bán, theo dõi lỗi và doanh thu"
+  "ai_task": "Tải mã, build, chạy thử, soạn trang bán, theo dõi lỗi và doanh thu",
+  "potential": "$0-25/tháng trong 3 tháng đầu; độ tin cậy thấp vì đa số sản phẩm gần như không có người dùng"
  },
  "PayPal": {
   "status": "later",
@@ -23,5 +24,39 @@
   "purpose": "Nhận tiền từ Apify từ $20",
   "cost": "60.000 VND mỗi lần rút về ngân hàng VN, cộng phí đổi tiền nếu có",
   "founder_task": "Chỉ nối khi Apify đã có doanh thu"
+ },
+ "DEV": {
+  "status": "requested",
+  "url": "https://dev.to/enter",
+  "purpose": "Nộp bài E05, cuộc thi Sentry Agent Tracing",
+  "cost": "$0",
+  "earning": "Ba bài thắng, mỗi bài $1.000. Đủ 18 tuổi, bài viết tiếng Anh, được dùng AI nhưng phải ghi rõ",
+  "payout_vietnam": "Thể lệ riêng không liệt kê nước bị loại. Cách trả tiền được báo sau khi thắng, trong tối đa 10 ngày làm việc",
+  "access": "Không cần khóa: Founder tự bấm đăng bài đã soạn",
+  "automation": "Trung bình",
+  "founder_task": "Tạo tài khoản; đọc lại và đăng bài trước 28/12 14:59 giờ Việt Nam",
+  "ai_task": "Viết bài, tạo trace, dựng video demo",
+  "potential": "Khoảng 2% cơ hội nhận $1.000; giả định, đã có hơn 100 bài dự thi"
+ },
+ "Sentry": {
+  "status": "requested",
+  "url": "https://sentry.io/signup/",
+  "purpose": "Điều kiện bắt buộc của E05; sau đó dùng để theo dõi lỗi sản phẩm",
+  "cost": "$0, gói Developer miễn phí",
+  "earning": "Không trực tiếp",
+  "payout_vietnam": "Không áp dụng",
+  "access": "DSN: địa chỉ chỉ cho phép gửi dữ liệu vào, không đọc được gì",
+  "automation": "Cao",
+  "founder_task": "Tạo tài khoản, tạo project Python, chụp 3-4 màn hình theo hướng dẫn",
+  "ai_task": "Gửi trace, phân tích, viết phần giải thích",
+  "potential": "Phục vụ E05"
+ },
+ "Speed Demon": {
+  "status": "later",
+  "url": "https://speeddemon.dev/2027/",
+  "purpose": "E06",
+  "cost": "$0",
+  "payout_vietnam": "Wise, Payoneer hoặc chuyển khoản; chưa thấy Việt Nam bị loại",
+  "founder_task": "Chưa cần. Quyết định khoảng 20/01/2027"
  }
 }

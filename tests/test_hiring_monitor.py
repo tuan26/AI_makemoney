@@ -18,18 +18,16 @@ class BoardsTest(unittest.TestCase):
     def test_parse(self):
         self.assertEqual(parse_company("https://jobs.lever.co/acme/123?x=1"), [("lever", "acme")])
         self.assertEqual(parse_company("https://boards.greenhouse.io/embed/job_board?for=acme"), [("greenhouse", "acme")])
-        self.assertEqual(parse_company("jobs.ashbyhq.com/My%20Co"), [("ashby", "My Co")])
-        self.assertEqual(len(parse_company("acme")), 4)
-        for bad in ("https://evil.com/acme", "https://jobs.lever.co.evil.com/a", "workday:acme", "", "..", "https://jobs.lever.co/"):
+        self.assertEqual(len(parse_company("acme")), 3)
+        for bad in ("https://evil.com/acme", "https://jobs.lever.co.evil.com/a", "workday:acme", "ashby:acme", "https://jobs.ashbyhq.com/acme", "", "..", "https://jobs.lever.co/"):
             with self.subTest(bad), self.assertRaises(BoardError):
                 parse_company(bad)
 
     def test_bare_name_tries_providers_and_skips_empty_match(self):
         def get(url):
-            return {"jobs": []} if "greenhouse" in url else None if "lever" in url else {
-                "jobs": [{"id": "a", "title": "T", "isListed": True}, {"id": "b", "title": "Hidden", "isListed": False}]}
+            return {"jobs": []} if "greenhouse" in url else None if "api.lever" in url else [{"id": "a", "text": "T"}]
         ats, _, jobs = fetch_company("acme", get)
-        self.assertEqual((ats, [j["jobId"] for j in jobs]), ("ashby", ["a"]))
+        self.assertEqual((ats, [j["jobId"] for j in jobs]), ("lever-eu", ["a"]))
 
     def test_lever_fields(self):
         data = [{"id": "1", "text": "Dev", "createdAt": 0, "categories": {"location": "Oslo", "department": "Eng"},

@@ -2,7 +2,7 @@
 
 Cỗ máy tự kiếm tiền bằng AI, vốn tối đa 10 USD. Founder chỉ lo tài khoản, KYC và phê duyệt.
 
-**Trạng thái (24/12/2026):** sản phẩm đầu tiên đã xây, chờ tài khoản để đăng bán. Doanh thu: $0.
+**Trạng thái (24/12/2026):** sản phẩm đầu tiên và một bài dự thi đang chờ tài khoản. Doanh thu: $0.
 
 | Cần gì | Xem ở đâu |
 |---|---|
@@ -10,7 +10,8 @@ Cỗ máy tự kiếm tiền bằng AI, vốn tối đa 10 USD. Founder chỉ lo
 | Báo cáo mới nhất | [reports/LATEST.md](reports/LATEST.md) |
 | Nghiên cứu và lựa chọn | [business/PHASE0.md](business/PHASE0.md) |
 | Sản phẩm | [products/hiring-monitor](products/hiring-monitor) |
-| Quy trình tự chạy | [docs/PLAYBOOK.md](docs/PLAYBOOK.md) |
+| Các kênh kiếm tiền đã xét | [business/CHANNELS.md](business/CHANNELS.md) |
+| Quy trình hằng ngày | [docs/PLAYBOOK.md](docs/PLAYBOOK.md) |
 
 Cần Python 3.10 trở lên, không cài thêm gì:
 

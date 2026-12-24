@@ -28,6 +28,9 @@ Trạng thái: **Xong** (có mã và test) · **Thủ công** (AI + Founder làm
 | FR-028 | Tự phục hồi | Xong | Tiếp tục từ đĩa; thử lại 3 lần; một nguồn hỏng không dừng cả vòng |
 | FR-031 | Hàng đợi và lịch | Xong | Chỉ chạy việc đến hạn, không chạy lặp |
 | FR-032 | Theo dõi thử nghiệm | Xong | `state/experiments.json` |
+| FR-035 | Báo cáo ngày | Xong | Tách số xác minh, số nền tảng báo và giả định |
+| FR-036 | Danh mục đầu tư | Xong | Xếp theo giá trị kỳ vọng |
+| FR-037 | Đo quota | Xong | `amm trace` tính token, thời gian chờ, lỗi từ nhật ký phiên; không lưu nội dung |
 | FR-033 | Nhật ký kiểm toán | Xong | `state/audit.jsonl` |
 | FR-034 | Thông báo | Xong báo cáo; Telegram tùy chọn, chưa thử thật | Chỉ gửi khi danh sách việc thay đổi |
 | FR-029 | Chọn model | Hoãn | Chưa dùng API trả phí |

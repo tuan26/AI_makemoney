@@ -1,0 +1,81 @@
+{
+ "turns": 6,
+ "model_calls": 51,
+ "model_seconds": 1293,
+ "tokens": {
+  "fresh": 95,
+  "cached": 11096455,
+  "written": 840434,
+  "output": 149712
+ },
+ "largest_cache_write": 262183,
+ "waits_for_human": [
+  {
+   "tool": "mcp__claude-code-remote__update_environment",
+   "seconds": 16500,
+   "tokens_rewritten_after": 262183
+  }
+ ],
+ "tools": {
+  "Bash": {
+   "calls": 51,
+   "seconds": 688.7,
+   "chars": 406823,
+   "errors": 3
+  },
+  "ToolSearch": {
+   "calls": 2,
+   "seconds": 0.3,
+   "chars": 108,
+   "errors": 0
+  },
+  "mcp__claude-code-remote__list_repos": {
+   "calls": 1,
+   "seconds": 0.7,
+   "chars": 7977,
+   "errors": 0
+  },
+  "WebSearch": {
+   "calls": 77,
+   "seconds": 862.2,
+   "chars": 316101,
+   "errors": 0
+  },
+  "Agent": {
+   "calls": 6,
+   "seconds": 146.9,
+   "chars": 4872,
+   "errors": 0
+  },
+  "WrapUp": {
+   "calls": 2,
+   "seconds": 0.0,
+   "chars": 346,
+   "errors": 0
+  },
+  "mcp__claude-code-remote__get_environment": {
+   "calls": 2,
+   "seconds": 6.0,
+   "chars": 4556,
+   "errors": 0
+  },
+  "mcp__claude-code-remote__update_environment": {
+   "calls": 4,
+   "seconds": 16998.9,
+   "chars": 6419,
+   "errors": 0
+  },
+  "mcp__claude-code-remote__list_triggers": {
+   "calls": 1,
+   "seconds": 0.1,
+   "chars": 63,
+   "errors": 0
+  },
+  "mcp__claude-code-remote__get_session": {
+   "calls": 1,
+   "seconds": 0.1,
+   "chars": 3055,
+   "errors": 0
+  }
+ }
+}

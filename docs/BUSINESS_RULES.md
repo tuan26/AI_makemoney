@@ -12,7 +12,12 @@
 | BR-08 | Đề xuất chia lợi nhuận 50/20/30, chỉ khi có lãi và có tiền | Mã + test |
 | BR-09 | AI không tự sửa hạn mức hoặc phê duyệt | Quy trình, xem giới hạn bên dưới |
 | BR-11 | Tạm dừng mô hình cần Founder vận hành thường xuyên | Cột `gate` |
-| BR-12 | Dừng hoặc mở rộng thử nghiệm chỉ theo tiền đã nhận và ngưỡng đặt trước | Mã + test |
+| BR-12 | Mở rộng cần tiền đã nhận. Dừng khi hết hạn mà không phát sinh doanh thu; đang chờ nền tảng trả tiền thì không dừng | Mã + test |
+| BR-16 | Tách ba loại: phát sinh, đã xác nhận, đã nhận. Chỉ loại cuối vào sổ cái | `amm earn`, `amm record` |
+| BR-17 | Mỗi thử nghiệm có đủ 12 mục hồ sơ; xác suất phải ghi là giả định | `state/experiments.json` |
+| BR-18 | Loại nguồn dữ liệu không có căn cứ cho phép dùng lại | Đã bỏ Ashby |
+| BR-19 | Phiên theo lịch không dừng chờ phê duyệt: ghi yêu cầu vào danh sách rồi làm việc khác | PLAYBOOK |
+| BR-20 | Dừng ngay nếu phiên đang dùng quota trả thêm tiền | PLAYBOOK |
 | BR-13 | Sổ tài khoản không chứa trường mật khẩu, token, khóa | Mã + test |
 | BR-14 | Trước khi xây sản phẩm phải đo đối thủ; loại nếu người bán hạng 10 dưới 10 người dùng/30 ngày | `amm probe` + PLAYBOOK |
 | BR-15 | Doanh thu chưa nhận, tiền thưởng chưa xác nhận không phải vốn | Chỉ ghi sổ khi tiền đã về |

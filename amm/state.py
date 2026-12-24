@@ -25,6 +25,7 @@ class State:
 
     def save(self, name, data):
         path = self.dir / f"{name}.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
         tmp = path.with_suffix(".tmp")
         tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", "utf-8")
         os.replace(tmp, path)
