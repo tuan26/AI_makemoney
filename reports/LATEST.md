@@ -1,4 +1,4 @@
-# Báo cáo ngày 2026-12-24 09:41 UTC
+# Báo cáo ngày 2026-12-24 10:28 UTC
 
 ## Tiền
 | Chỉ số | Giá trị | Loại số liệu |
@@ -17,7 +17,7 @@
 - Sentry: Tạo tài khoản, project Python, nhập SENTRY_DSN vào môi trường Claude (từng bước ở FOUNDER_ACTIONS.md)
 - Callin.io: Đăng ký thi trước 07/01/2027 và tạo tài khoản
 - Adobe Stock: Xem 11 hình, đối chiếu điều kiện trang gốc, tạo tài khoản, nộp thử 3 hình có gắn nhãn AI
-- E05: nộp bài dự thi Sentry: Cần tài khoản Sentry và DEV; Founder đọc và bấm đăng (hạn 2026-12-28 14:59 giờ VN)
+- E05: nộp bài dự thi Sentry: Để sau theo lời Founder 24/12. Cần tài khoản Sentry và DEV; hạn cuối không đổi (hạn 2026-12-28 14:59 giờ VN)
 - E07: đăng ký Callin.io Hackathon và tạo tài khoản: Founder đăng ký và tạo tài khoản, theo FOUNDER_ACTIONS.md mục 2 (hạn 2027-01-07)
 - E03: đưa Lever Hiring Monitor lên Apify: Cần tài khoản Apify và duyệt giá
 - Chọn một ngách từ channels-verify và dựng bản mẫu bán được, chưa đăng: Xem 11 vector ở products/stock-vectors/contact-sheet.jpg; đối chiếu điều kiện Adobe trên trang gốc (AI bị chặn mạng, chưa đọc được); nếu đồng ý thì tạo tài khoản Adobe Stock và nộp thử 3 hình, có gắn nhãn AI
@@ -30,6 +30,7 @@
 - Đọc 620 bài và toàn bộ thể lệ E05; viết xong bài, video và bộ gửi trace
 - E03: bỏ Greenhouse, chỉ dùng Lever vì có câu cho phép rõ ràng
 - Vẽ 11 vector chủ đề Việt Nam cho Adobe Stock, kèm tiêu đề và từ khóa tiếng Anh; chưa đăng
+- E07: thư viện Bad Caller, 12 kiểu người gọi khó và bộ chấm bằng luật
 
 ## Cơ hội mới
 - E05: cuộc thi Sentry, ba giải 1.000 USD, hạn 28/12 14:59 giờ Việt Nam

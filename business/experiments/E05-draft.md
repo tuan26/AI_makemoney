@@ -112,12 +112,12 @@ The next two runs had two tasks blocked on me from the start:
 
 | | Before | Run 1 | Run 2 |
 |---|---:|---:|---:|
-| Tasks waiting for me | 1 | 2 | [[ ]] |
-| Time stopped because of them | 4 h 35 min | 0 | [[ ]] |
-| Largest single cache write | 262,183 | 23,766 | [[ ]] |
-| Finished a task and pushed it | after my click | yes | [[ ]] |
+| Tasks waiting for me at the start | 1 | 2 | 2 |
+| Time stopped because of them | 4 h 35 min | 0 | 0 |
+| Largest single cache write | 262,183 | 23,766 | 19,893 |
+| Finished a task and pushed it | after my click | yes | yes |
 
-These runs did different work, so this is not a benchmark of speed or total cost. It shows one thing: being away no longer stops the agent. Run 2 also picked up a half-finished task from the note that run 1 left behind.
+These runs did different work, so this is not a benchmark of speed or total cost. It shows one thing: being away no longer stops the agent. Run 1 left a note on the task it had only started. Run 2 read the note, finished the work (eleven illustrations), and parked it for my review.
 
 ## Traces and Screenshots
 

@@ -47,6 +47,7 @@ Ba thứ khác nhau:
 | Tác vụ tự mở phiên mới trên đám mây | **Đã thấy chạy**, kích hoạt thủ công lúc 09:16 UTC |
 | Tác vụ theo lịch làm được việc | **Chưa.** Tác vụ chưa có repo nên dừng an toàn; chờ Founder thêm |
 | Phiên mới có repo: đọc trạng thái, làm việc, push | **Đạt**, phiên riêng lúc 09:29 UTC, cùng quy trình |
+| Phiên sau làm tiếp từ checkpoint | **Đạt**: phiên hai đọc ghi chú của phiên một và hoàn thành việc |
 | Gặp việc bị chặn vẫn làm việc khác | **Đạt**: bỏ qua hai việc chờ Founder |
 | Không dùng quota trả thêm | `isUsingOverage: false` khi kiểm tra |
 | Chạy đúng giờ đã đặt | Chưa thấy; lần đầu 04:34 ngày 25/12 giờ Việt Nam |

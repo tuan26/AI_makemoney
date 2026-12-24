@@ -24,3 +24,6 @@
 {"at": "2026-12-24T09:35:39+00:00", "event": "queue", "id": "callin-rules", "status": "done", "note": "Nên dự thi: $1.000 tiền mặt, kỳ đầu tiên, Việt Nam đăng ký được. Hồ sơ business/experiments/E07-callin-hackathon.md"}
 {"at": "2026-12-24T09:35:39+00:00", "event": "queue", "id": "e07-register", "status": "waiting", "note": "Founder đăng ký và tạo tài khoản, theo FOUNDER_ACTIONS.md mục 2"}
 {"at": "2026-12-24T09:40:49+00:00", "event": "queue", "id": "pod-or-digital-test", "status": "waiting", "note": "Xem 11 vector ở products/stock-vectors/contact-sheet.jpg; đối chiếu điều kiện Adobe trên trang gốc (AI bị chặn mạng, chưa đọc được); nếu đồng ý thì tạo tài khoản Adobe Stock và nộp thử 3 hình, có gắn nhãn AI"}
+{"at": "2026-12-24T10:28:17+00:00", "event": "queue", "id": "e05-post", "status": "doing", "note": "AI đã xong phần không cần tài khoản"}
+{"at": "2026-12-24T10:28:17+00:00", "event": "queue", "id": "e05-post", "status": "waiting", "note": "Để sau theo lời Founder 24/12. Cần tài khoản Sentry và DEV; hạn cuối không đổi"}
+{"at": "2026-12-24T10:28:17+00:00", "event": "queue", "id": "e07-library", "status": "done", "note": "12 người gọi, bộ chấm bằng luật, có test. Chưa viết phần gọi điện vì cần tài khoản"}

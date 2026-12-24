@@ -6,8 +6,8 @@
   "due": "2026-12-28 14:59 giờ VN",
   "after": null,
   "status": "waiting",
-  "note": "Cần tài khoản Sentry và DEV; Founder đọc và bấm đăng",
-  "at": "2026-12-24T09:29:01+00:00"
+  "note": "Để sau theo lời Founder 24/12. Cần tài khoản Sentry và DEV; hạn cuối không đổi",
+  "at": "2026-12-24T10:28:17+00:00"
  },
  {
   "id": "e03-publish",
@@ -95,9 +95,9 @@
   "rank": 5,
   "due": "2027-01-07",
   "after": null,
-  "status": "ready",
-  "note": "",
-  "at": "2026-12-24T09:35:39+00:00"
+  "status": "done",
+  "note": "12 người gọi, bộ chấm bằng luật, có test. Chưa viết phần gọi điện vì cần tài khoản",
+  "at": "2026-12-24T10:28:17+00:00"
  },
  {
   "id": "e07-build",
