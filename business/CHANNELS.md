@@ -28,9 +28,9 @@ Cập nhật 24/12/2026. Đọc trước khi nghiên cứu để không lặp l�
 | Amazon KDP | Chưa xác nhận cho Việt Nam | Để dành: phải khai báo nội dung do AI tạo | [KDP](https://kdp.amazon.com/en_US/help/topic/G200672390) |
 | Plugin VietQR cho WooCommerce | Bán khóa bản quyền | Loại: đã có nhiều plugin, gồm SePay, payOS, MONA Pay, Tingee | [WordPress.org](https://ja.wordpress.org/plugins/tags/vietqr/) |
 | Adobe Stock | PayPal, từ $25, sau 45 ngày kể từ lần bán đầu | **Thử nhỏ: ngách 1** | Xem dưới |
-| Atlassian Marketplace | Chưa xác nhận cho Việt Nam | **Thẩm định trước, chưa xây: ngách 2** | Xem dưới |
+| Atlassian Marketplace | Chưa xác nhận cho Việt Nam | **Không xây (thẩm định 24/12): ngách 2** | Xem dưới |
 
-## Kết luận kiểm chứng 24/12/2026: hai ngách đáng thử với $0
+## Kết luận kiểm chứng 24/12/2026: hai ngách đã xem xét với $0
 
 Căn cứ là phần tóm tắt của công cụ tìm kiếm. Mạng của phiên chặn hầu hết trang gốc, nên cần mở lại trang gốc trước khi Founder tạo tài khoản. Không có ngách thứ ba đủ bằng chứng.
 
@@ -55,4 +55,5 @@ Ví dụ: Tết, món ăn, trang phục, cảnh làm việc và bán hàng ở V
 - **Chi phí:** Forge có hạn mức miễn phí hằng tháng ([bảng giá](https://developer.atlassian.com/platform/forge/forge-platform-pricing/)); Atlassian không thu phần chia trên $1 triệu doanh thu Forge đầu tiên, chính sách tạm thời ([thông báo](https://www.atlassian.com/blog/developer/updates-to-marketplace-revenue-share-2026)). Phí đăng ứng dụng chưa xác nhận.
 - **Nhận tiền:** **chưa xác nhận.** Người hỏi về Việt Nam trên diễn đàn chưa thấy có câu trả lời ([bài hỏi](https://community.developer.atlassian.com/t/is-vietnam-a-supported-payout-country-for-marketplace-partners-individual-developer/104046)).
 - **Có thể thất bại vì:** đã có nhiều đối thủ; ứng dụng mới khó có khách. Ở ngách OpenAPI cho Confluence, ứng dụng dẫn đầu có [2.801 lượt cài](https://marketplace.atlassian.com/apps/1219386/open-api-swagger-integration), còn hai ứng dụng trả phí khác chỉ có [0](https://marketplace.atlassian.com/apps/1013899381/openapi-swagger-viewer-by-bitwerf) và [1](https://marketplace.atlassian.com/apps/780642737/swagger-ui-openapi-docs-api-catalog-for-confluence). Còn phải qua xác minh đối tác và có kênh hỗ trợ khách.
-- **Chỉ xây khi:** xác nhận trả tiền được về Việt Nam, và có ít nhất 2 ứng dụng cùng loại ra mắt trong 24 tháng qua đạt trên 50 lượt cài.
+- **Thẩm định tiếp, cùng ngày: không xây.** Đã có ít nhất hai ứng dụng Forge nhập Excel, có xem trước và đang cập nhật đều ([Mederak](https://marketplace.atlassian.com/apps/3429713184/excel-to-jira-importer-and-updater), [Cody Labs](https://marketplace.atlassian.com/apps/163044861/excel-import-export-for-jira)), nên lợi thế chỉ còn ngôn ngữ. Không lấy được số lượt cài. Một bài trên diễn đàn thuật lại rằng cá nhân nhận USD qua SWIFT, cần giấy tờ và W-8BEN ([bài về Chile](https://community.developer.atlassian.com/t/payouts-to-chile-for-an-individual-developer-paid-via-atlassian-forge-app/104756)); chưa có câu trả lời cho Việt Nam.
+- **Chỉ xem lại khi:** xác nhận trả tiền được về Việt Nam, và có ít nhất 2 ứng dụng cùng loại ra mắt trong 24 tháng qua đạt trên 50 lượt cài.

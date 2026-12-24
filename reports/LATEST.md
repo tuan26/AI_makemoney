@@ -31,6 +31,7 @@
 - E03: bỏ Greenhouse, chỉ dùng Lever vì có câu cho phép rõ ràng
 - Vẽ 11 vector chủ đề Việt Nam cho Adobe Stock, kèm tiêu đề và từ khóa tiếng Anh; chưa đăng
 - E07: thư viện Bad Caller, 12 kiểu người gọi khó và bộ chấm bằng luật
+- Atlassian: thẩm định xong, không xây. Kiểm tra lại 3 vector nộp thử, không thấy lỗi
 
 ## Cơ hội mới
 - E05: cuộc thi Sentry, ba giải 1.000 USD, hạn 28/12 14:59 giờ Việt Nam

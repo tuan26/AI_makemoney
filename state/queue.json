@@ -75,9 +75,9 @@
   "rank": 30,
   "due": null,
   "after": null,
-  "status": "ready",
-  "note": "",
-  "at": "2026-12-24T09:31:31+00:00"
+  "status": "done",
+  "note": "Không xây: đã có ít nhất 2 ứng dụng Forge cùng chức năng, không chứng minh được ứng dụng mới có khách, trả tiền về Việt Nam chưa xác nhận",
+  "at": "2026-12-24T15:44:51+00:00"
  },
  {
   "id": "e07-register",
