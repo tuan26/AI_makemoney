@@ -59,9 +59,9 @@ Chi tiết: [E07](business/experiments/E07-callin-hackathon.md).
 
 11 hình vector chủ đề Việt Nam đã vẽ xong: [xem ảnh tổng hợp](products/stock-vectors/contact-sheet.jpg).
 
-**Anh làm:** xem hình và quyết định có bán không; mở các trang trong [hướng dẫn](products/stock-vectors/README.md) để đối chiếu, vì AI chưa đọc được trang gốc của Adobe; kiểm tra Việt Nam nhận tiền được; tạo tài khoản tại https://contributor.stock.adobe.com; nộp thử 3 hình, có tích nhãn AI.
+**Đã đồng ý bán thử 3 hình (24/12).** Anh làm: tạo tài khoản tại https://contributor.stock.adobe.com; kiểm tra Việt Nam nhận tiền được; đối chiếu điều kiện trong [hướng dẫn](products/stock-vectors/README.md); nộp theo [gói nộp](products/stock-vectors/SUBMIT.md), có tích nhãn AI.
 
-**Lưu ý:** repo giữ public tới 07/01/2027 vì E05, nên ai cũng tải được các file này. Chưa rõ điều đó có ảnh hưởng việc bán không; an toàn nhất là chờ quyết định trước khi vẽ thêm.
+**Lưu ý:** repo giữ public tới 07/01/2027 vì E05, nên ai cũng tải được các file này. Chưa rõ điều đó có ảnh hưởng việc bán không.
 
 ## 5. Repo
 
