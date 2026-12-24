@@ -1,0 +1,5 @@
+{
+  "initial_capital_cents": 1000,
+  "auto_spend_limit_cents": 0,
+  "allocation_percent": {"reinvest": 50, "reserve": 20, "founder": 30}
+}

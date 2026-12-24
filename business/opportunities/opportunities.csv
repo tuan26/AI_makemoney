@@ -1,0 +1,38 @@
+id,name,gate,profit,speed,demand,automation,scale,capital,evidence,note
+O01,Kiểm tra và sửa bảo mật app Lovable/Supabase (Fiverr + Upwork catalog),ok,7,6,8,7,6,10,B,"Upwork: việc sửa sản phẩm AI +70%/năm; đối thủ báo giá $199-$1500; cạnh tranh đông [S1-S5]"
+O02,Website/landing page trọn gói cho cửa hàng VN (bán trực tiếp),ok,6,8,6,6,5,10,B,"Sapo ghi giá thị trường 3-10 triệu đồng; nhận chuyển khoản ngay [S6]"
+O03,Bản địa hóa và kiểm thử tiếng Việt cho app/game,ok,5,6,5,7,4,10,B,"Giá dịch giả tự báo $0.05-0.08/từ; công cụ AI ép giá [S7]"
+O04,Chatbot AI Zalo/Facebook cho cửa hàng,ok,5,5,6,6,6,8,B,"Meta Business AI miễn phí và MISA từ 500k ép giá [S8]"
+O05,Hackathon Twilio Voice AI ($30k; hạn 25/01/2027),ok,6,3,5,5,2,9,B,"Kết quả 19/02/2027; xác suất thắng thấp; quyền tham gia từ VN chưa xác nhận [S9]"
+O06,Hackathon Nebius x NVIDIA ($50k),ok,5,2,5,5,2,9,B,"Gần 30000 người đăng ký [S10]"
+O07,Hackathon QNX ($50k),ok,5,2,4,4,2,8,B,"Hơn 5400 người đăng ký [S10]"
+O08,Cognizant Open Agentic Web ($10k; hạn 11/01/2027),ok,4,3,4,6,2,9,B,"Hạn gần; giải nhất $5k [S10]"
+O09,Apify Actor trả tiền theo sự kiện,ok,6,4,6,9,8,9,B,"Phí nền tảng 20%; không có số liệu thu nhập đáng tin [S11]"
+O10,Template Notion/Excel bán trên Gumroad,ok,4,3,4,9,6,10,B,"Rút tối thiểu $100; thị trường chung bão hòa [S12][S13]"
+O11,File Excel sổ kế toán hộ kinh doanh TT152,ok,2,4,6,9,4,10,B,"MISA và Thư Viện Pháp Luật phát miễn phí [S14]"
+O12,Công cụ gộp doanh thu đa kênh cho người bán online,ok,5,5,6,8,6,9,B,"Có nhu cầu theo hạn thông báo 31/01/2027; phần mềm lớn miễn phí [S14][S15]"
+O13,Shopify app ngách,Phí đăng ký $19 vượt vốn 10 USD,7,2,6,8,8,5,B,"Phí $19 vượt vốn; 0% trên $1M đầu [S16]"
+O14,Affiliate Shopee qua nội dung,ok,4,3,6,7,6,10,B,"Hoa hồng nguồn báo 3-20%; cần lưu lượng [S17]"
+O15,TikTok Shop Affiliate,ok,5,3,7,6,7,10,B,"Cần khoảng 1000 follower để gắn sản phẩm [S17]"
+O16,YouTube có biên tập thật,ok,5,1,6,5,7,10,B,"Nội dung hàng loạt bị tắt kiếm tiền [S18]"
+O17,Website quảng cáo/SEO,ok,3,1,3,8,5,9,B,"Lưu lượng Google của site nhỏ giảm khoảng 60% [S19]"
+O18,Bounty mã nguồn mở (Algora),ok,4,4,4,6,3,10,B,"10-158 PR cạnh tranh mỗi bounty [S20]"
+O19,Bug bounty HackerOne/Bugcrowd,ok,5,2,5,3,3,10,B,"Siết báo cáo AI; yêu cầu xác minh danh tính [S21]"
+O20,Etsy: tranh số/planner,ok,4,3,5,7,5,7,B,"Phí $0.20/sản phẩm + 6.5% + 1.24% cho VN [S22]"
+O21,Tự động hóa quy trình n8n/Google Sheets cho SME,ok,6,5,6,6,6,9,C,"Chưa có dữ liệu giá"
+O22,Chrome extension trả phí,ok,5,2,5,8,7,8,C,"Chưa có dữ liệu"
+O23,Plugin WordPress freemium,ok,5,2,5,8,7,10,C,"Chưa có dữ liệu"
+O24,API nhỏ trên RapidAPI,ok,4,3,4,9,6,9,C,"Chưa có dữ liệu"
+O25,Tài liệu song ngữ Việt-Nhật cho BrSE/IT BA,ok,4,4,4,8,4,10,C,"Có mẫu miễn phí; không tìm thấy bằng chứng trả tiền"
+O26,Dịch và soát tài liệu IT Nhật-Việt,ok,6,5,5,7,4,10,C,"Cần Founder xác nhận năng lực tiếng Nhật"
+O27,Lồng tiếng/phụ đề Việt cho video có bản quyền,ok,4,5,5,8,5,8,B,"Công cụ AI chỉ $0.10-0.24/phút [S7]"
+O28,Print on Demand,ok,4,2,5,7,6,7,C,"Cần lưu lượng; hậu mãi thủ công"
+O29,Sách KDP ngách có biên tập,ok,3,2,4,7,5,10,C,"Chưa có dữ liệu"
+O30,Khóa học/workshop AI cho người đi làm,ok,5,4,5,4,5,10,C,"Cần uy tín và thời gian Founder"
+O31,Bản tin ngách có tài trợ,ok,4,1,4,8,6,10,C,"Cần tệp độc giả"
+O32,CV và hồ sơ LinkedIn song ngữ,ok,3,6,5,8,4,10,C,"Giá trị đơn thấp"
+O33,Dropshipping,Vượt vốn (hàng mẫu và quảng cáo) và rủi ro hoàn hàng,1,1,1,1,1,1,C,
+O34,Bán hàng TMĐT có nhập kho,Vượt vốn 10 USD,1,1,1,1,1,1,C,
+O35,Khai thuế thay hộ kinh doanh,Dịch vụ thuế có điều kiện hành nghề; chưa đủ căn cứ pháp lý,1,1,1,1,1,1,C,
+O36,Bot tự gửi proposal/DM hàng loạt,Vi phạm điều khoản Upwork/Fiverr và là spam [S23],1,1,1,1,1,1,B,
+O37,Bot trading/crypto,Rủi ro mất vốn; không phải doanh thu từ khách hàng,1,1,1,1,1,1,C,
