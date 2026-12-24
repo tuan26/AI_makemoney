@@ -1,4 +1,4 @@
-# Báo cáo ngày 2026-12-24 09:40 UTC
+# Báo cáo ngày 2026-12-24 09:41 UTC
 
 ## Tiền
 | Chỉ số | Giá trị | Loại số liệu |
@@ -13,10 +13,12 @@
 ## Cần Founder
 - Claude: Thêm repo AI_makemoney vào tác vụ hằng ngày; xác nhận usage credits đang tắt
 - Apify: Tạo tài khoản, bật 2FA, kiểm tra Việt Nam có trong mục Payouts
-- DEV: Tạo tài khoản; đọc lại và đăng bài trước 28/12 14:59 giờ Việt Nam
-- Sentry: Tạo tài khoản, tạo project Python, chụp 3-4 màn hình theo hướng dẫn
+- DEV: Tạo tài khoản; đọc lại và đăng bài E05
+- Sentry: Tạo tài khoản, project Python, nhập SENTRY_DSN vào môi trường Claude (từng bước ở FOUNDER_ACTIONS.md)
+- Callin.io: Đăng ký thi trước 07/01/2027 và tạo tài khoản
 - Adobe Stock: Xem 11 hình, đối chiếu điều kiện trang gốc, tạo tài khoản, nộp thử 3 hình có gắn nhãn AI
 - E05: nộp bài dự thi Sentry: Cần tài khoản Sentry và DEV; Founder đọc và bấm đăng (hạn 2026-12-28 14:59 giờ VN)
+- E07: đăng ký Callin.io Hackathon và tạo tài khoản: Founder đăng ký và tạo tài khoản, theo FOUNDER_ACTIONS.md mục 2 (hạn 2027-01-07)
 - E03: đưa Lever Hiring Monitor lên Apify: Cần tài khoản Apify và duyệt giá
 - Chọn một ngách từ channels-verify và dựng bản mẫu bán được, chưa đăng: Xem 11 vector ở products/stock-vectors/contact-sheet.jpg; đối chiếu điều kiện Adobe trên trang gốc (AI bị chặn mạng, chưa đọc được); nếu đồng ý thì tạo tài khoản Adobe Stock và nộp thử 3 hình, có gắn nhãn AI
 
@@ -25,18 +27,22 @@
 - Tách doanh thu phát sinh, đã xác nhận và đã nhận; lập danh mục theo giá trị kỳ vọng
 - Soạn bản nháp dự thi E05 và công cụ đo quota
 - Kiểm chứng 10 kênh trong CHANNELS.md và rút ra 2 ngách
+- Đọc 620 bài và toàn bộ thể lệ E05; viết xong bài, video và bộ gửi trace
+- E03: bỏ Greenhouse, chỉ dùng Lever vì có câu cho phép rõ ràng
 - Vẽ 11 vector chủ đề Việt Nam cho Adobe Stock, kèm tiêu đề và từ khóa tiếng Anh; chưa đăng
 
 ## Cơ hội mới
 - E05: cuộc thi Sentry, ba giải 1.000 USD, hạn 28/12 14:59 giờ Việt Nam
 - E06: cuộc thi Speed Demon II, tổng 2.000 USD tiền mặt, 29/01-01/02/2027
 - Adobe Stock: vector chủ đề Việt Nam, $0 vốn; nhu cầu riêng của ngách còn là giả thuyết
+- E07: Callin.io Hackathon, giải nhất 1.000 USD, kỳ đầu tiên, đăng ký trước 07/01/2027
 - Chưa đọc được trang gốc nào của Adobe vì mạng chặn helpx.adobe.com; quy định đang dùng lấy từ bản tóm tắt tìm kiếm
 
 ## Kết quả thử nghiệm
 - Phiên xây dựng: một lần chờ duyệt 4 giờ 35 phút, sau đó phải nạp lại 262.183 token
 - Chạy thử tác vụ hằng ngày: tự khởi động được nhưng thiếu repo nên dừng an toàn, chưa làm việc nào
 - Mạng của phiên chặn hầu hết trang gốc; kết luận dựa trên tóm tắt tìm kiếm
+- Quy trình có hàng đợi: phiên mới bỏ qua 2 việc bị chặn, hoàn thành việc khác và push được
 
 ## Việc tiếp theo
 - Hoàn thiện bài E05 khi có tài khoản Sentry và DEV
@@ -48,6 +54,7 @@ Giá trị kỳ vọng = xác suất × lợi nhuận dự kiến − chi phí. 
 
 | ID | Tên | Trạng thái | Xác suất | Kỳ vọng | Ngày tới tiền về |
 |---|---|---|---:|---:|---:|
+| E07 | Callin.io Hackathon (giải nhất $1.000) | waiting_founder | 5% | $50.00 | 48 |
 | E05 | Cuộc thi Sentry Agent Tracing (3 giải x $1.000) | waiting_founder | 1% | $10.00 | 35 |
 | E06 | Cuộc thi Speed Demon II (tổng $2.000) | research | 8% | $4.80 | 60 |
 | E03 | Lever Hiring Monitor (Apify) | waiting_founder | 5% | $1.25 | 60 |

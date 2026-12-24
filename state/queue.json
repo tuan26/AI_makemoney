@@ -55,9 +55,9 @@
   "rank": 20,
   "due": "2027-01-07",
   "after": null,
-  "status": "ready",
-  "note": "",
-  "at": "2026-12-24T09:29:01+00:00"
+  "status": "done",
+  "note": "Nên dự thi: $1.000 tiền mặt, kỳ đầu tiên, Việt Nam đăng ký được. Hồ sơ business/experiments/E07-callin-hackathon.md",
+  "at": "2026-12-24T09:35:39+00:00"
  },
  {
   "id": "e06-decide",
@@ -78,5 +78,35 @@
   "status": "ready",
   "note": "",
   "at": "2026-12-24T09:31:31+00:00"
+ },
+ {
+  "id": "e07-register",
+  "title": "E07: đăng ký Callin.io Hackathon và tạo tài khoản",
+  "rank": 4,
+  "due": "2027-01-07",
+  "after": null,
+  "status": "waiting",
+  "note": "Founder đăng ký và tạo tài khoản, theo FOUNDER_ACTIONS.md mục 2",
+  "at": "2026-12-24T09:35:39+00:00"
+ },
+ {
+  "id": "e07-library",
+  "title": "E07: viết thư viện dùng chung (định dạng tình huống gọi, bộ chấm bản ghi bằng luật, 12 kiểu người gọi) trong products/bad-caller/, có test. Sẽ khai báo là mã có sẵn",
+  "rank": 5,
+  "due": "2027-01-07",
+  "after": null,
+  "status": "ready",
+  "note": "",
+  "at": "2026-12-24T09:35:39+00:00"
+ },
+ {
+  "id": "e07-build",
+  "title": "E07: làm bài trong 48 giờ thi, từ 00:00 09/01 đến 00:00 11/01 giờ VN",
+  "rank": 1,
+  "due": "2027-01-10",
+  "after": "e07-register",
+  "status": "ready",
+  "note": "",
+  "at": "2026-12-24T09:35:39+00:00"
  }
 ]

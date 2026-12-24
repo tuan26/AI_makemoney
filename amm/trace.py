@@ -87,12 +87,15 @@ def summarize(turns):
     }
 
 
-def send(turns, dsn=None, transport=None):
+def send(turns, dsn=None, transport=None, environment="build", conversation=None):
     """Gửi trace tới Sentry với thời gian gốc. Cần `pip install sentry-sdk>=3` và biến SENTRY_DSN."""
     import sentry_sdk
     sentry_sdk.init(dsn=dsn or os.environ["SENTRY_DSN"], traces_sample_rate=1.0, default_integrations=False,
-                    transport=transport, server_name="amm")
+                    environment=environment, transport=transport, server_name="amm")
     agent = {"gen_ai.agent.name": "ai-money-machine", "gen_ai.provider.name": "anthropic"}
+    if conversation:
+        agent["gen_ai.conversation.id"] = conversation
+    everything = [c for t in turns for c in t["calls"]]
 
     def child(parent, op, name, start, end, extra, error=False):
         span = sentry_sdk.traces.start_span(
@@ -114,8 +117,13 @@ def send(turns, dsn=None, transport=None):
                 "gen_ai.usage.cache_read.input_tokens": c["cached"], "gen_ai.usage.cache_creation.input_tokens": c["written"],
                 "gen_ai.usage.output_tokens": c["output"], "gen_ai.usage.total_tokens": total + c["output"]})
         for x in t["tools"]:
+            seconds, wait = (x["end"] - x["start"]).total_seconds(), {}
+            if seconds > WAIT:  # dấu hiệu trung tâm: chờ bao lâu, và lời gọi model kế tiếp phải nạp lại bao nhiêu
+                after = next((c for c in everything if c["start"] >= x["end"]), None)
+                wait = {"agent.waited_for_human": True, "agent.wait_seconds": seconds,
+                        "agent.tokens_rewritten_after": after["written"] if after else 0}
             child(root, "execute_tool", f"execute_tool {x['name']}", x["start"], x["end"],
-                  {"gen_ai.tool.name": x["name"], "tool.output_chars": x["chars"]}, x["error"])
+                  {"gen_ai.tool.name": x["name"], "tool.output_chars": x["chars"], **wait}, x["error"])
         root.end(max(x["end"] for x in t["calls"] + t["tools"]))
     sentry_sdk.flush(timeout=20)
     return len(turns)
