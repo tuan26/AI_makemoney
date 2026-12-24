@@ -46,8 +46,8 @@
   "due": null,
   "after": "channels-verify",
   "status": "waiting",
-  "note": "Xem 11 vector ở products/stock-vectors/contact-sheet.jpg; đối chiếu điều kiện Adobe trên trang gốc (AI bị chặn mạng, chưa đọc được); nếu đồng ý thì tạo tài khoản Adobe Stock và nộp thử 3 hình, có gắn nhãn AI",
-  "at": "2026-12-24T09:40:49+00:00"
+  "note": "Founder đã đồng ý bán thử 3 hình (pho, bicycle, halong). Cần Founder tạo tài khoản Adobe Stock và nộp theo products/stock-vectors/SUBMIT.md, rồi báo kết quả duyệt",
+  "at": "2026-12-24T10:28:19+00:00"
  },
  {
   "id": "callin-rules",

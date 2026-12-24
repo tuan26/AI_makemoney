@@ -27,3 +27,4 @@
 {"at": "2026-12-24T10:28:17+00:00", "event": "queue", "id": "e05-post", "status": "doing", "note": "AI đã xong phần không cần tài khoản"}
 {"at": "2026-12-24T10:28:17+00:00", "event": "queue", "id": "e05-post", "status": "waiting", "note": "Để sau theo lời Founder 24/12. Cần tài khoản Sentry và DEV; hạn cuối không đổi"}
 {"at": "2026-12-24T10:28:17+00:00", "event": "queue", "id": "e07-library", "status": "done", "note": "12 người gọi, bộ chấm bằng luật, có test. Chưa viết phần gọi điện vì cần tài khoản"}
+{"at": "2026-12-24T10:28:19+00:00", "event": "queue", "id": "pod-or-digital-test", "status": "waiting", "note": "Founder đã đồng ý bán thử 3 hình (pho, bicycle, halong). Cần Founder tạo tài khoản Adobe Stock và nộp theo products/stock-vectors/SUBMIT.md, rồi báo kết quả duyệt"}

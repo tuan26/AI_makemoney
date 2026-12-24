@@ -20,7 +20,7 @@
 - E05: nộp bài dự thi Sentry: Để sau theo lời Founder 24/12. Cần tài khoản Sentry và DEV; hạn cuối không đổi (hạn 2026-12-28 14:59 giờ VN)
 - E07: đăng ký Callin.io Hackathon và tạo tài khoản: Founder đăng ký và tạo tài khoản, theo FOUNDER_ACTIONS.md mục 2 (hạn 2027-01-07)
 - E03: đưa Lever Hiring Monitor lên Apify: Cần tài khoản Apify và duyệt giá
-- Chọn một ngách từ channels-verify và dựng bản mẫu bán được, chưa đăng: Xem 11 vector ở products/stock-vectors/contact-sheet.jpg; đối chiếu điều kiện Adobe trên trang gốc (AI bị chặn mạng, chưa đọc được); nếu đồng ý thì tạo tài khoản Adobe Stock và nộp thử 3 hình, có gắn nhãn AI
+- Chọn một ngách từ channels-verify và dựng bản mẫu bán được, chưa đăng: Founder đã đồng ý bán thử 3 hình (pho, bicycle, halong). Cần Founder tạo tài khoản Adobe Stock và nộp theo products/stock-vectors/SUBMIT.md, rồi báo kết quả duyệt
 
 ## Đã làm hôm nay
 - Bỏ nguồn Ashby khỏi E03, nén dữ liệu tải, thêm kiểm thử tính tiền với 17 mức hạn chi
