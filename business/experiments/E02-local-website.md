@@ -1,5 +1,7 @@
 # E02: Website trọn gói cho cửa hàng Việt Nam
 
+> **Tạm dừng 24/12/2026:** cần Founder vận hành thường xuyên. Tài liệu giữ lại để dùng khi điều kiện thay đổi.
+
 **Giả thuyết:** cửa hàng quen biết sẽ đặt cọc cho website một trang giá 1.500.000 đồng, thấp hơn mức 3–10 triệu mà Sapo nêu [S6].
 
 | Quyết định | Điều kiện |

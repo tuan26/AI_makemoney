@@ -1,0 +1,5702 @@
+{
+ "apify:stock analyzer": {
+  "id": "apify:stock analyzer",
+  "source": "apify",
+  "name": "stock analyzer",
+  "actors": 3,
+  "users30": 911,
+  "typical": 224.5,
+  "top_share": 0.51,
+  "paid_share": 1.0,
+  "score": 110.65,
+  "blocked": null,
+  "examples": [
+   "kawsar/adobe-stock-analyzer",
+   "clearpath/adobe-stock-scraper",
+   "quarra/adobe-stock-analyzer"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:threads keywords": {
+  "id": "apify:threads keywords",
+  "source": "apify",
+  "name": "threads keywords",
+  "actors": 3,
+  "users30": 1150,
+  "typical": 243.5,
+  "top_share": 0.58,
+  "paid_share": 1.0,
+  "score": 103.12,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "lergassy/threads-search-scraper",
+   "watcher.data/search-threads-by-keywords",
+   "insights_data/search-threads-by-keywords"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:reels profiles": {
+  "id": "apify:reels profiles",
+  "source": "apify",
+  "name": "reels profiles",
+  "actors": 4,
+  "users30": 861,
+  "typical": 179,
+  "top_share": 0.51,
+  "paid_share": 1.0,
+  "score": 88.36,
+  "blocked": null,
+  "examples": [
+   "apidojo/instagram-scraper-api",
+   "thedoor/facebook-page-scraper",
+   "khadinakbar/instagram-reels-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:zealand job": {
+  "id": "apify:zealand job",
+  "source": "apify",
+  "name": "zealand job",
+  "actors": 3,
+  "users30": 549,
+  "typical": 143.0,
+  "top_share": 0.48,
+  "paid_share": 1.0,
+  "score": 74.5,
+  "blocked": null,
+  "examples": [
+   "blackfalcondata/seek-scraper",
+   "lergassy/seek-jobs-scraper",
+   "abotapi/seek-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:douyin user": {
+  "id": "apify:douyin user",
+  "source": "apify",
+  "name": "douyin user",
+  "actors": 3,
+  "users30": 643,
+  "typical": 149.5,
+  "top_share": 0.53,
+  "paid_share": 1.0,
+  "score": 69.52,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "toolzerhub/douyin-user-search-scraper",
+   "zen-studio/douyin-user-search-scraper",
+   "askcan/douyin-user-post-videos"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:mobile phone": {
+  "id": "apify:mobile phone",
+  "source": "apify",
+  "name": "mobile phone",
+  "actors": 3,
+  "users30": 797,
+  "typical": 166.0,
+  "top_share": 0.58,
+  "paid_share": 1.0,
+  "score": 69.15,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "scalelist/phone-finder",
+   "parvenu/mobile-phone-enrichment",
+   "neuralverge/neuralverge-phone-finder"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:keepa amazon": {
+  "id": "apify:keepa amazon",
+  "source": "apify",
+  "name": "keepa amazon",
+  "actors": 5,
+  "users30": 2419,
+  "typical": 146.0,
+  "top_share": 0.58,
+  "paid_share": 1.0,
+  "score": 61.92,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "memo23/keepa-scraper",
+   "automation-lab/keepa-price-history-scraper",
+   "silentflow/keepa-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:domains anchors": {
+  "id": "apify:domains anchors",
+  "source": "apify",
+  "name": "domains anchors",
+  "actors": 4,
+  "users30": 286,
+  "typical": 92,
+  "top_share": 0.35,
+  "paid_share": 1.0,
+  "score": 60.15,
+  "blocked": null,
+  "examples": [
+   "santhej/backlink-checker",
+   "s-r/backlinks-checker",
+   "cheapapi/backlink-checker"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:products categories": {
+  "id": "apify:products categories",
+  "source": "apify",
+  "name": "products categories",
+  "actors": 3,
+  "users30": 497,
+  "typical": 117.5,
+  "top_share": 0.53,
+  "paid_share": 1.0,
+  "score": 55.56,
+  "blocked": null,
+  "examples": [
+   "omkar-cloud/g2-product-scraper",
+   "hypebridge/temu-scraper",
+   "automation-lab/trendyol-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:editor nano": {
+  "id": "apify:editor nano",
+  "source": "apify",
+  "name": "editor nano",
+  "actors": 3,
+  "users30": 401,
+  "typical": 103.0,
+  "top_share": 0.49,
+  "paid_share": 1.0,
+  "score": 52.91,
+  "blocked": null,
+  "examples": [
+   "fayoussef/bulk-ai-image-generator",
+   "gazidev/bulk-ai-image-editor",
+   "pnda/ai-image-generator"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:wildberries prices": {
+  "id": "apify:wildberries prices",
+  "source": "apify",
+  "name": "wildberries prices",
+  "actors": 4,
+  "users30": 216,
+  "typical": 63,
+  "top_share": 0.33,
+  "paid_share": 1.0,
+  "score": 42.0,
+  "blocked": null,
+  "examples": [
+   "zen-studio/wildberries-scraper",
+   "zinin/wildberries-scraper",
+   "blueskyscraper/wildberries-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:holehe osint": {
+  "id": "apify:holehe osint",
+  "source": "apify",
+  "name": "holehe osint",
+  "actors": 5,
+  "users30": 398,
+  "typical": 65.5,
+  "top_share": 0.37,
+  "paid_share": 1.0,
+  "score": 41.31,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "ntriqpro/email-osint-search",
+   "anshumanatrey/holehe-email-osint",
+   "scrapesage/holehe-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:apollo linkedin": {
+  "id": "apify:apollo linkedin",
+  "source": "apify",
+  "name": "apollo linkedin",
+  "actors": 7,
+  "users30": 1726,
+  "typical": 77.0,
+  "top_share": 0.47,
+  "paid_share": 1.0,
+  "score": 40.46,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "peakydev/leads-scraper-ppe",
+   "braveleads/leads-finder-linkedin-apollo-leads-generator",
+   "olympus/b2b-leads-finder"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:seek jobs": {
+  "id": "apify:seek jobs",
+  "source": "apify",
+  "name": "seek jobs",
+  "actors": 7,
+  "users30": 765,
+  "typical": 60.0,
+  "top_share": 0.34,
+  "paid_share": 1.0,
+  "score": 39.37,
+  "blocked": null,
+  "examples": [
+   "blackfalcondata/seek-scraper",
+   "lergassy/seek-jobs-scraper",
+   "bovi/seek-jobs-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:workday careers": {
+  "id": "apify:workday careers",
+  "source": "apify",
+  "name": "workday careers",
+  "actors": 3,
+  "users30": 280,
+  "typical": 73.0,
+  "top_share": 0.48,
+  "paid_share": 1.0,
+  "score": 38.06,
+  "blocked": null,
+  "examples": [
+   "glitchbound/workday-jobs-scraper",
+   "johnvc/workday-careers-api",
+   "gooyer.co/myworkdayjobs"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:alibaba aliexpress": {
+  "id": "apify:alibaba aliexpress",
+  "source": "apify",
+  "name": "alibaba aliexpress",
+  "actors": 3,
+  "users30": 323,
+  "typical": 78.0,
+  "top_share": 0.52,
+  "paid_share": 1.0,
+  "score": 37.67,
+  "blocked": null,
+  "examples": [
+   "devcake/scraper-by-image",
+   "dev00/alibaba-1688-aliexpress-reverse-image-search-api",
+   "zen-studio/product-search-by-image"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:profiles instagram": {
+  "id": "apify:profiles instagram",
+  "source": "apify",
+  "name": "profiles instagram",
+  "actors": 3,
+  "users30": 693,
+  "typical": 111.0,
+  "top_share": 0.68,
+  "paid_share": 1.0,
+  "score": 35.56,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "steadyfetch/instagram-similar-profiles-scraper",
+   "afanasenko/instagram-related-profiles-scraper",
+   "snow_leo_data/instagram-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:australia zealand": {
+  "id": "apify:australia zealand",
+  "source": "apify",
+  "name": "australia zealand",
+  "actors": 4,
+  "users30": 555,
+  "typical": 66,
+  "top_share": 0.47,
+  "paid_share": 1.0,
+  "score": 34.72,
+  "blocked": null,
+  "examples": [
+   "blackfalcondata/seek-scraper",
+   "lergassy/seek-jobs-scraper",
+   "abotapi/seek-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:backlink backlinks": {
+  "id": "apify:backlink backlinks",
+  "source": "apify",
+  "name": "backlink backlinks",
+  "actors": 7,
+  "users30": 392,
+  "typical": 46.0,
+  "top_share": 0.25,
+  "paid_share": 1.0,
+  "score": 34.38,
+  "blocked": null,
+  "examples": [
+   "santhej/backlink-checker",
+   "s-r/backlinks-checker",
+   "cheapapi/backlink-checker"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:jobs work": {
+  "id": "apify:jobs work",
+  "source": "apify",
+  "name": "jobs work",
+  "actors": 4,
+  "users30": 423,
+  "typical": 77,
+  "top_share": 0.57,
+  "paid_share": 1.0,
+  "score": 33.13,
+  "blocked": null,
+  "examples": [
+   "hirebase/remote-jobs",
+   "iettiu/remote-jobs-scraper",
+   "glasswing/remote-jobs-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:work home": {
+  "id": "apify:work home",
+  "source": "apify",
+  "name": "work home",
+  "actors": 4,
+  "users30": 423,
+  "typical": 77,
+  "top_share": 0.57,
+  "paid_share": 1.0,
+  "score": 33.13,
+  "blocked": null,
+  "examples": [
+   "hirebase/remote-jobs",
+   "iettiu/remote-jobs-scraper",
+   "glasswing/remote-jobs-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:linkedin find": {
+  "id": "apify:linkedin find",
+  "source": "apify",
+  "name": "linkedin find",
+  "actors": 3,
+  "users30": 8799,
+  "typical": 370.5,
+  "top_share": 0.92,
+  "paid_share": 1.0,
+  "score": 31.2,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "harvestapi/linkedin-profile-search",
+   "vulnv/linkedin-email-finder",
+   "pequod-labs/linkedin-profile-verified-email"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:estate germany": {
+  "id": "apify:estate germany",
+  "source": "apify",
+  "name": "estate germany",
+  "actors": 4,
+  "users30": 178,
+  "typical": 50,
+  "top_share": 0.38,
+  "paid_share": 1.0,
+  "score": 31.18,
+  "blocked": null,
+  "examples": [
+   "igolaizola/immowelt-scraper",
+   "memo23/immowelt-scraper",
+   "igolaizola/immobilienscout24-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:apollo alternative": {
+  "id": "apify:apollo alternative",
+  "source": "apify",
+  "name": "apollo alternative",
+  "actors": 9,
+  "users30": 2145,
+  "typical": 52.0,
+  "top_share": 0.41,
+  "paid_share": 1.0,
+  "score": 30.91,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "b2bsearch/b2b-leads-finder",
+   "pipelinelabs/leads-finder-with-emails-apollo-lusha-zoominfo",
+   "bulkleads/leads-finder"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:nano banana": {
+  "id": "apify:nano banana",
+  "source": "apify",
+  "name": "nano banana",
+  "actors": 7,
+  "users30": 634,
+  "typical": 44.5,
+  "top_share": 0.31,
+  "paid_share": 1.0,
+  "score": 30.81,
+  "blocked": null,
+  "examples": [
+   "fayoussef/bulk-ai-image-generator",
+   "newpo/ai-image-generator",
+   "gazidev/bulk-ai-image-editor"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:linkedin phone": {
+  "id": "apify:linkedin phone",
+  "source": "apify",
+  "name": "linkedin phone",
+  "actors": 11,
+  "users30": 1097,
+  "typical": 45.0,
+  "top_share": 0.33,
+  "paid_share": 1.0,
+  "score": 30.27,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "b2bsearch/linkedin-to-phone",
+   "x_guru/linkedin-phone-number-finder",
+   "x_guru/linkedin-phone-Scraper-no-cookies"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:backlinks referring": {
+  "id": "apify:backlinks referring",
+  "source": "apify",
+  "name": "backlinks referring",
+  "actors": 5,
+  "users30": 286,
+  "typical": 46.0,
+  "top_share": 0.35,
+  "paid_share": 1.0,
+  "score": 30.08,
+  "blocked": null,
+  "examples": [
+   "santhej/backlink-checker",
+   "s-r/backlinks-checker",
+   "meridianlabs/backlink-checker"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:image visual": {
+  "id": "apify:image visual",
+  "source": "apify",
+  "name": "image visual",
+  "actors": 4,
+  "users30": 716,
+  "typical": 56,
+  "top_share": 0.48,
+  "paid_share": 1.0,
+  "score": 29.25,
+  "blocked": null,
+  "examples": [
+   "s-r/google-lens",
+   "johnvc/google-lens-api",
+   "dev00/taobao-reverse-image-search"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:reels keyword": {
+  "id": "apify:reels keyword",
+  "source": "apify",
+  "name": "reels keyword",
+  "actors": 14,
+  "users30": 789,
+  "typical": 44,
+  "top_share": 0.34,
+  "paid_share": 1.0,
+  "score": 29.05,
+  "blocked": null,
+  "examples": [
+   "patient_discovery/instagram-search-reels",
+   "apimy/instagram-keyword-posts-scraper",
+   "steadyfetch/instagram-keyword-reels-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:hirist jobs": {
+  "id": "apify:hirist jobs",
+  "source": "apify",
+  "name": "hirist jobs",
+  "actors": 4,
+  "users30": 212,
+  "typical": 54,
+  "top_share": 0.46,
+  "paid_share": 1.0,
+  "score": 29.04,
+  "blocked": null,
+  "examples": [
+   "s_actors/hirist-jobs-scraper",
+   "themineworks/hirist-jobs-scraper",
+   "data_daemon/hirist-jobs-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:jobs workday": {
+  "id": "apify:jobs workday",
+  "source": "apify",
+  "name": "jobs workday",
+  "actors": 7,
+  "users30": 595,
+  "typical": 50.0,
+  "top_share": 0.44,
+  "paid_share": 1.0,
+  "score": 27.9,
+  "blocked": null,
+  "examples": [
+   "factpipe/ats-jobs-feed",
+   "glitchbound/workday-jobs-scraper",
+   "johnvc/workday-careers-api"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:sports betting": {
+  "id": "apify:sports betting",
+  "source": "apify",
+  "name": "sports betting",
+  "actors": 9,
+  "users30": 365,
+  "typical": 34.0,
+  "top_share": 0.25,
+  "paid_share": 1.0,
+  "score": 25.34,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "scrapesage/sports-betting-odds-scraper",
+   "seemuapps/sports-odds-scraper",
+   "lergassy/sports-odds-api"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:osint find": {
+  "id": "apify:osint find",
+  "source": "apify",
+  "name": "osint find",
+  "actors": 4,
+  "users30": 218,
+  "typical": 43,
+  "top_share": 0.41,
+  "paid_share": 1.0,
+  "score": 25.25,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "anshumanatrey/holehe-email-osint",
+   "scrapesage/holehe-scraper",
+   "vero-api/phone-osint"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:instagram similar": {
+  "id": "apify:instagram similar",
+  "source": "apify",
+  "name": "instagram similar",
+  "actors": 9,
+  "users30": 1043,
+  "typical": 44.0,
+  "top_share": 0.45,
+  "paid_share": 1.0,
+  "score": 24.13,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "steadyfetch/instagram-similar-profiles-scraper",
+   "afanasenko/instagram-related-profiles-scraper",
+   "memo23/instagram-similar-profiles-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:companies profiles": {
+  "id": "apify:companies profiles",
+  "source": "apify",
+  "name": "companies profiles",
+  "actors": 3,
+  "users30": 203,
+  "typical": 48.5,
+  "top_share": 0.52,
+  "paid_share": 1.0,
+  "score": 23.17,
+  "blocked": null,
+  "examples": [
+   "memo23/xing-scraper",
+   "bebity/linkedin-premium-actor",
+   "lentic_clockss/linkedin-jobs-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:videos keyword": {
+  "id": "apify:videos keyword",
+  "source": "apify",
+  "name": "videos keyword",
+  "actors": 14,
+  "users30": 493,
+  "typical": 28,
+  "top_share": 0.18,
+  "paid_share": 1.0,
+  "score": 23.06,
+  "blocked": null,
+  "examples": [
+   "memo23/tiktok-search-scraper",
+   "toolzerhub/douyin-video-search-scraper",
+   "apimy/tiktok-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:http request": {
+  "id": "apify:http request",
+  "source": "apify",
+  "name": "http request",
+  "actors": 7,
+  "users30": 557,
+  "typical": 38.5,
+  "top_share": 0.41,
+  "paid_share": 1.0,
+  "score": 22.88,
+  "blocked": null,
+  "examples": [
+   "memo23/http-request",
+   "thenetaji/http-request-scraper",
+   "automation-lab/flexible-http-request-runner"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:reels plays": {
+  "id": "apify:reels plays",
+  "source": "apify",
+  "name": "reels plays",
+  "actors": 7,
+  "users30": 261,
+  "typical": 32.0,
+  "top_share": 0.3,
+  "paid_share": 1.0,
+  "score": 22.44,
+  "blocked": null,
+  "examples": [
+   "memo23/instagram-reel-scraper",
+   "zaver.api/instagram-reel-scraper",
+   "rowfinch/instagram-reel-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:b2b apollo": {
+  "id": "apify:b2b apollo",
+  "source": "apify",
+  "name": "b2b apollo",
+  "actors": 3,
+  "users30": 180,
+  "typical": 44.5,
+  "top_share": 0.51,
+  "paid_share": 1.0,
+  "score": 22.0,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "peakydev/leads-scraper",
+   "themineworks/b2b-leads-finder",
+   "atomus/leads-finder"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:india gulf": {
+  "id": "apify:india gulf",
+  "source": "apify",
+  "name": "india gulf",
+  "actors": 4,
+  "users30": 978,
+  "typical": 53,
+  "top_share": 0.59,
+  "paid_share": 1.0,
+  "score": 21.68,
+  "blocked": null,
+  "examples": [
+   "muhammetakkurtt/naukri-job-scraper",
+   "memo23/naukri-scraper",
+   "thirdwatch/naukri-jobs-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:facebook phones": {
+  "id": "apify:facebook phones",
+  "source": "apify",
+  "name": "facebook phones",
+  "actors": 4,
+  "users30": 176,
+  "typical": 41,
+  "top_share": 0.47,
+  "paid_share": 1.0,
+  "score": 21.66,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "memo23/facebook-profile-scraper",
+   "scrapesmith/facebook-pages-scraper-api",
+   "pnda/facebook-pages-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:cloudflare bypass": {
+  "id": "apify:cloudflare bypass",
+  "source": "apify",
+  "name": "cloudflare bypass",
+  "actors": 5,
+  "users30": 138,
+  "typical": 29.5,
+  "top_share": 0.27,
+  "paid_share": 1.0,
+  "score": 21.59,
+  "blocked": null,
+  "examples": [
+   "pamberton/cloudflare-bypass",
+   "scrapers_lat/cloudflare-bypass-scraper",
+   "epctex/web-fetch"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:citations sources": {
+  "id": "apify:citations sources",
+  "source": "apify",
+  "name": "citations sources",
+  "actors": 6,
+  "users30": 229,
+  "typical": 35,
+  "top_share": 0.39,
+  "paid_share": 1.0,
+  "score": 21.4,
+  "blocked": null,
+  "examples": [
+   "plainrows/chatgpt-search-scraper",
+   "blueskyscraper/perplexity-search-scraper",
+   "scrape.badger/chatgpt-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:instagram stories": {
+  "id": "apify:instagram stories",
+  "source": "apify",
+  "name": "instagram stories",
+  "actors": 23,
+  "users30": 3331,
+  "typical": 27.0,
+  "top_share": 0.24,
+  "paid_share": 1.0,
+  "score": 20.4,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "data-slayer/instagram-stories-scraper",
+   "goat255/instagram-stories-highlights-scraper",
+   "memo23/instagram-stories-highlights-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:find linkedin": {
+  "id": "apify:find linkedin",
+  "source": "apify",
+  "name": "find linkedin",
+  "actors": 3,
+  "users30": 874,
+  "typical": 93.5,
+  "top_share": 0.79,
+  "paid_share": 1.0,
+  "score": 20.01,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "vulnv/linkedin-email-finder",
+   "memo23/email-finder",
+   "sbzh/domain-names-or-website-urls-to-linkedin-company-page-urls"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:taobao product": {
+  "id": "apify:taobao product",
+  "source": "apify",
+  "name": "taobao product",
+  "actors": 6,
+  "users30": 2245,
+  "typical": 37,
+  "top_share": 0.46,
+  "paid_share": 1.0,
+  "score": 20.01,
+  "blocked": null,
+  "examples": [
+   "zen-studio/taobao-detail-scraper",
+   "pizani/taobao-product-scraper",
+   "sleepmodesystems/taobao-product-details-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:request runner": {
+  "id": "apify:request runner",
+  "source": "apify",
+  "name": "request runner",
+  "actors": 3,
+  "users30": 149,
+  "typical": 38.5,
+  "top_share": 0.48,
+  "paid_share": 1.0,
+  "score": 19.9,
+  "blocked": null,
+  "examples": [
+   "automation-lab/flexible-http-request-runner",
+   "getascraper/http-request-runner",
+   "vasram/universal-request-runner"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:livre product": {
+  "id": "apify:livre product",
+  "source": "apify",
+  "name": "livre product",
+  "actors": 3,
+  "users30": 147,
+  "typical": 38.0,
+  "top_share": 0.48,
+  "paid_share": 1.0,
+  "score": 19.65,
+  "blocked": null,
+  "examples": [
+   "gio21/mercadolivre-product-detail",
+   "khadinakbar/mercadolibre-all-in-one-scraper",
+   "riseandcode/apify-mercadolivre-product-detail"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:ozon products": {
+  "id": "apify:ozon products",
+  "source": "apify",
+  "name": "ozon products",
+  "actors": 6,
+  "users30": 295,
+  "typical": 31,
+  "top_share": 0.38,
+  "paid_share": 1.0,
+  "score": 19.23,
+  "blocked": null,
+  "examples": [
+   "omkar-cloud/ozon-scraper",
+   "memo23/ozon-scraper",
+   "parseforge/ozon-products-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:finance historical": {
+  "id": "apify:finance historical",
+  "source": "apify",
+  "name": "finance historical",
+  "actors": 5,
+  "users30": 218,
+  "typical": 30.0,
+  "top_share": 0.36,
+  "paid_share": 1.0,
+  "score": 19.13,
+  "blocked": null,
+  "examples": [
+   "memo23/yahoo-finance-scraper",
+   "ponderable_hydrometer/yahoo-finance-scraper",
+   "tagadanar/yahoo-finance-history-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:wechat channels": {
+  "id": "apify:wechat channels",
+  "source": "apify",
+  "name": "wechat channels",
+  "actors": 8,
+  "users30": 904,
+  "typical": 41,
+  "top_share": 0.55,
+  "paid_share": 1.0,
+  "score": 18.5,
+  "blocked": null,
+  "examples": [
+   "vulnv/wechat-channels-scraper",
+   "zen-studio/wechat-channels-scraper",
+   "askcan/wechat-channels-user-videos-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:tiktok watermark": {
+  "id": "apify:tiktok watermark",
+  "source": "apify",
+  "name": "tiktok watermark",
+  "actors": 5,
+  "users30": 395,
+  "typical": 36.0,
+  "top_share": 0.49,
+  "paid_share": 1.0,
+  "score": 18.41,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "novi/advanced-search-tiktok-api",
+   "novi/fast-tiktok-api",
+   "wilcode/fast-tiktok-downloader-without-watermark"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:gpt image": {
+  "id": "apify:gpt image",
+  "source": "apify",
+  "name": "gpt image",
+  "actors": 4,
+  "users30": 398,
+  "typical": 34,
+  "top_share": 0.46,
+  "paid_share": 1.0,
+  "score": 18.37,
+  "blocked": null,
+  "examples": [
+   "newpo/ai-image-generator",
+   "gazidev/bulk-ai-image-editor",
+   "newpo/gpt-image-api"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:like apollo": {
+  "id": "apify:like apollo",
+  "source": "apify",
+  "name": "like apollo",
+  "actors": 7,
+  "users30": 1657,
+  "typical": 47.0,
+  "top_share": 0.61,
+  "paid_share": 1.0,
+  "score": 18.27,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "pipelinelabs/lead-scraper-apollo-zoominfo-lusha-ppe",
+   "olympus/b2b-leads-finder",
+   "pipelinelabs/lead-scraper-apollo-zoominfo-lusha"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:mlb nhl": {
+  "id": "apify:mlb nhl",
+  "source": "apify",
+  "name": "mlb nhl",
+  "actors": 10,
+  "users30": 511,
+  "typical": 28,
+  "top_share": 0.35,
+  "paid_share": 1.0,
+  "score": 18.25,
+  "blocked": null,
+  "examples": [
+   "hgservices/apify-actor-espn",
+   "seemuapps/sports-odds-scraper",
+   "lergassy/sports-injuries-api"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:shopping product": {
+  "id": "apify:shopping product",
+  "source": "apify",
+  "name": "shopping product",
+  "actors": 8,
+  "users30": 717,
+  "typical": 37,
+  "top_share": 0.51,
+  "paid_share": 1.0,
+  "score": 18.06,
+  "blocked": null,
+  "examples": [
+   "automation-lab/google-shopping-scraper",
+   "memo23/google-shopping-scraper",
+   "zen-studio/naver-product-detail-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:xiaohongshu notes": {
+  "id": "apify:xiaohongshu notes",
+  "source": "apify",
+  "name": "xiaohongshu notes",
+  "actors": 10,
+  "users30": 1367,
+  "typical": 46,
+  "top_share": 0.61,
+  "paid_share": 1.0,
+  "score": 17.87,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "zen-studio/rednote-search-scraper",
+   "memo23/xiaohongshu-all-in-one-scraper",
+   "pro100chok/rednote-xiaohongshu-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:getyourguide tours": {
+  "id": "apify:getyourguide tours",
+  "source": "apify",
+  "name": "getyourguide tours",
+  "actors": 4,
+  "users30": 94,
+  "typical": 27,
+  "top_share": 0.35,
+  "paid_share": 1.0,
+  "score": 17.52,
+  "blocked": null,
+  "examples": [
+   "tortuga/getyourguide-scraper",
+   "scrapesage/getyourguide-scraper",
+   "zinin/getyourguide-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:instagram video": {
+  "id": "apify:instagram video",
+  "source": "apify",
+  "name": "instagram video",
+  "actors": 19,
+  "users30": 1707,
+  "typical": 24.0,
+  "top_share": 0.28,
+  "paid_share": 1.0,
+  "score": 17.34,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "memo23/instagram-video-downloader",
+   "afanasenko/instagram-reel-script-extractor",
+   "seemuapps/instagram-video-downloader"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:ratings photos": {
+  "id": "apify:ratings photos",
+  "source": "apify",
+  "name": "ratings photos",
+  "actors": 7,
+  "users30": 273,
+  "typical": 26.0,
+  "top_share": 0.33,
+  "paid_share": 1.0,
+  "score": 17.33,
+  "blocked": null,
+  "examples": [
+   "memo23/shopee-reviews-scraper",
+   "themineworks/shopee-reviews-scraper",
+   "zen-studio/naver-review-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:truepeoplesearch people": {
+  "id": "apify:truepeoplesearch people",
+  "source": "apify",
+  "name": "truepeoplesearch people",
+  "actors": 6,
+  "users30": 275,
+  "typical": 30,
+  "top_share": 0.44,
+  "paid_share": 1.0,
+  "score": 16.91,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "memo23/truepeoplesearch-people-search-scraper",
+   "clearpath/truepeoplesearch-scraper",
+   "jungle_synthesizer/truepeoplesearch-people-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:stats creators": {
+  "id": "apify:stats creators",
+  "source": "apify",
+  "name": "stats creators",
+  "actors": 3,
+  "users30": 151,
+  "typical": 35.5,
+  "top_share": 0.53,
+  "paid_share": 1.0,
+  "score": 16.69,
+  "blocked": null,
+  "examples": [
+   "topapi/pexels-scraper",
+   "memo23/tiktok-hashtag-scraper",
+   "apimy/pexels-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:answers comments": {
+  "id": "apify:answers comments",
+  "source": "apify",
+  "name": "answers comments",
+  "actors": 3,
+  "users30": 192,
+  "typical": 40.0,
+  "top_share": 0.58,
+  "paid_share": 1.0,
+  "score": 16.67,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "zen-studio/zhihu-scraper",
+   "memo23/zhihu-scraper",
+   "vulnv/zhihu-scraper"
+  ],
+  "first_seen": "2026-12-24T08:35:13+00:00",
+  "verdict": null
+ },
+ "apify:brazil company": {
+  "id": "apify:brazil company",
+  "source": "apify",
+  "name": "brazil company",
+  "actors": 3,
+  "users30": 117,
+  "typical": 31.0,
+  "top_share": 0.47,
+  "paid_share": 1.0,
+  "score": 16.43,
+  "blocked": null,
+  "examples": [
+   "rowfinch/brazil-cnpj-leads",
+   "jeffev/leads-empresas-brasil-cnpj",
+   "jungle_synthesizer/brazil-cnpj-receita-federal-crawler"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:availability rdap": {
+  "id": "apify:availability rdap",
+  "source": "apify",
+  "name": "availability rdap",
+  "actors": 3,
+  "users30": 163,
+  "typical": 36.5,
+  "top_share": 0.55,
+  "paid_share": 1.0,
+  "score": 16.35,
+  "blocked": null,
+  "examples": [
+   "automation-lab/domain-availability-checker",
+   "ucchiii/domain-availability-checker",
+   "pink_comic/whois-domain-lookup"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:answers citations": {
+  "id": "apify:answers citations",
+  "source": "apify",
+  "name": "answers citations",
+  "actors": 11,
+  "users30": 325,
+  "typical": 22.5,
+  "top_share": 0.27,
+  "paid_share": 1.0,
+  "score": 16.34,
+  "blocked": null,
+  "examples": [
+   "plainrows/chatgpt-search-scraper",
+   "clearpath/microsoft-copilot-scraper",
+   "blueskyscraper/perplexity-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:transcript instagram": {
+  "id": "apify:transcript instagram",
+  "source": "apify",
+  "name": "transcript instagram",
+  "actors": 3,
+  "users30": 5121,
+  "typical": 203.5,
+  "top_share": 0.92,
+  "paid_share": 1.0,
+  "score": 16.17,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "steadyfetch/instagram-reel-transcript-scraper",
+   "afanasenko/instagram-reel-script-extractor",
+   "fetchmint/tiktok-reels-transcript"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:item specifics": {
+  "id": "apify:item specifics",
+  "source": "apify",
+  "name": "item specifics",
+  "actors": 3,
+  "users30": 123,
+  "typical": 31.5,
+  "top_share": 0.49,
+  "paid_share": 1.0,
+  "score": 16.13,
+  "blocked": null,
+  "examples": [
+   "apimy/ebay-product-scraper",
+   "topapi/ebay-listings-scraper",
+   "scrapeworks/ebay-listing-details"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:shazam song": {
+  "id": "apify:shazam song",
+  "source": "apify",
+  "name": "shazam song",
+  "actors": 3,
+  "users30": 342,
+  "typical": 52.5,
+  "top_share": 0.69,
+  "paid_share": 1.0,
+  "score": 16.12,
+  "blocked": null,
+  "examples": [
+   "omkar-cloud/shazam-song-recognition",
+   "clearpath/shazam-scraper",
+   "vnx0/shazam-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:song recognition": {
+  "id": "apify:song recognition",
+  "source": "apify",
+  "name": "song recognition",
+  "actors": 3,
+  "users30": 342,
+  "typical": 52.5,
+  "top_share": 0.69,
+  "paid_share": 1.0,
+  "score": 16.12,
+  "blocked": null,
+  "examples": [
+   "omkar-cloud/shazam-song-recognition",
+   "clearpath/shazam-scraper",
+   "vnx0/shazam-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:jobs australia": {
+  "id": "apify:jobs australia",
+  "source": "apify",
+  "name": "jobs australia",
+  "actors": 5,
+  "users30": 491,
+  "typical": 34.0,
+  "top_share": 0.54,
+  "paid_share": 1.0,
+  "score": 15.79,
+  "blocked": null,
+  "examples": [
+   "blackfalcondata/seek-scraper",
+   "bovi/seek-jobs-scraper",
+   "abotapi/seek-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:store revenue": {
+  "id": "apify:store revenue",
+  "source": "apify",
+  "name": "store revenue",
+  "actors": 3,
+  "users30": 134,
+  "typical": 32.5,
+  "top_share": 0.51,
+  "paid_share": 1.0,
+  "score": 15.76,
+  "blocked": null,
+  "examples": [
+   "zaver.api/shopify-store-finder",
+   "seibs.co/app-store-revenue-estimator",
+   "gazidev/app-revenue-estimator"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:stock photos": {
+  "id": "apify:stock photos",
+  "source": "apify",
+  "name": "stock photos",
+  "actors": 4,
+  "users30": 386,
+  "typical": 35,
+  "top_share": 0.55,
+  "paid_share": 1.0,
+  "score": 15.69,
+  "blocked": null,
+  "examples": [
+   "automation-lab/pexels-stock-media-scraper",
+   "memo23/pexels-scraper",
+   "apimy/pexels-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:nfl nba": {
+  "id": "apify:nfl nba",
+  "source": "apify",
+  "name": "nfl nba",
+  "actors": 9,
+  "users30": 325,
+  "typical": 21.5,
+  "top_share": 0.27,
+  "paid_share": 1.0,
+  "score": 15.68,
+  "blocked": null,
+  "examples": [
+   "seemuapps/sports-odds-scraper",
+   "lergassy/sports-injuries-api",
+   "ichigowa/sports-injury-reports"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:odds pinnacle": {
+  "id": "apify:odds pinnacle",
+  "source": "apify",
+  "name": "odds pinnacle",
+  "actors": 3,
+  "users30": 119,
+  "typical": 30.5,
+  "top_share": 0.49,
+  "paid_share": 1.0,
+  "score": 15.63,
+  "blocked": null,
+  "examples": [
+   "lergassy/sports-odds-api",
+   "zhorex/sports-odds-aggregator",
+   "sports-odds-lab/player-props-odds"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:google lens": {
+  "id": "apify:google lens",
+  "source": "apify",
+  "name": "google lens",
+  "actors": 15,
+  "users30": 1334,
+  "typical": 21.0,
+  "top_share": 0.26,
+  "paid_share": 1.0,
+  "score": 15.62,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "s-r/google-lens",
+   "johnvc/google-lens-api",
+   "borderline/google-lens"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:instagram related": {
+  "id": "apify:instagram related",
+  "source": "apify",
+  "name": "instagram related",
+  "actors": 14,
+  "users30": 1988,
+  "typical": 24,
+  "top_share": 0.35,
+  "paid_share": 1.0,
+  "score": 15.49,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "publicsignallabs/instagram-related-profiles",
+   "steadyfetch/instagram-similar-profiles-scraper",
+   "deepmine/instagram-related-profiles"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:related profiles": {
+  "id": "apify:related profiles",
+  "source": "apify",
+  "name": "related profiles",
+  "actors": 12,
+  "users30": 1896,
+  "typical": 24,
+  "top_share": 0.37,
+  "paid_share": 1.0,
+  "score": 15.08,
+  "blocked": null,
+  "examples": [
+   "publicsignallabs/instagram-related-profiles",
+   "steadyfetch/instagram-similar-profiles-scraper",
+   "deepmine/instagram-related-profiles"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:breakdown hook": {
+  "id": "apify:breakdown hook",
+  "source": "apify",
+  "name": "breakdown hook",
+  "actors": 3,
+  "users30": 380,
+  "typical": 53.5,
+  "top_share": 0.72,
+  "paid_share": 1.0,
+  "score": 15.06,
+  "blocked": null,
+  "examples": [
+   "tubetext/video-breakdown-ai",
+   "apimy/video-breakdown-ai",
+   "tactful_anvil/tiktok-video-analyzer-ai"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:base64 encoder": {
+  "id": "apify:base64 encoder",
+  "source": "apify",
+  "name": "base64 encoder",
+  "actors": 3,
+  "users30": 204,
+  "typical": 39.0,
+  "top_share": 0.62,
+  "paid_share": 1.0,
+  "score": 14.91,
+  "blocked": null,
+  "examples": [
+   "gazidev/base64-file-converter",
+   "eliai/base64-encoder-decoder",
+   "rixin/base64-encoder-decoder"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:encoder decoder": {
+  "id": "apify:encoder decoder",
+  "source": "apify",
+  "name": "encoder decoder",
+  "actors": 3,
+  "users30": 204,
+  "typical": 39.0,
+  "top_share": 0.62,
+  "paid_share": 1.0,
+  "score": 14.91,
+  "blocked": null,
+  "examples": [
+   "gazidev/base64-file-converter",
+   "eliai/base64-encoder-decoder",
+   "rixin/base64-encoder-decoder"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:wechat articles": {
+  "id": "apify:wechat articles",
+  "source": "apify",
+  "name": "wechat articles",
+  "actors": 5,
+  "users30": 234,
+  "typical": 31.0,
+  "top_share": 0.52,
+  "paid_share": 1.0,
+  "score": 14.84,
+  "blocked": null,
+  "examples": [
+   "dami_studio/wechat-articles-scraper",
+   "topapi/wechat-articles-scraper",
+   "scrapewise/wechat-articles"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:center top": {
+  "id": "apify:center top",
+  "source": "apify",
+  "name": "center top",
+  "actors": 13,
+  "users30": 1170,
+  "typical": 21.0,
+  "top_share": 0.31,
+  "paid_share": 1.0,
+  "score": 14.59,
+  "blocked": null,
+  "examples": [
+   "fetch_cat/tiktok-ads-library-scraper",
+   "datapeak/tiktok-creative-center",
+   "codebyte/tiktok-creative-center-top-ads"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:keyword hashtag": {
+  "id": "apify:keyword hashtag",
+  "source": "apify",
+  "name": "keyword hashtag",
+  "actors": 18,
+  "users30": 646,
+  "typical": 21,
+  "top_share": 0.31,
+  "paid_share": 1.0,
+  "score": 14.53,
+  "blocked": null,
+  "examples": [
+   "fetch_cat/facebook-post-search-scraper",
+   "scrapersdelight/threads-keyword-search-scraper",
+   "scrapersdelight/x-tweet-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:twitter tweets": {
+  "id": "apify:twitter tweets",
+  "source": "apify",
+  "name": "twitter tweets",
+  "actors": 35,
+  "users30": 5374,
+  "typical": 25.5,
+  "top_share": 0.42,
+  "paid_share": 0.97,
+  "score": 14.39,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "altimis/scweet",
+   "memo23/x-twitter-search-scraper",
+   "apidojo/twitter-profile-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:buy rent": {
+  "id": "apify:buy rent",
+  "source": "apify",
+  "name": "buy rent",
+  "actors": 8,
+  "users30": 198,
+  "typical": 21,
+  "top_share": 0.32,
+  "paid_share": 1.0,
+  "score": 14.32,
+  "blocked": null,
+  "examples": [
+   "memo23/rightmove-scraper",
+   "memo23/streeteasy-ppr",
+   "abotapi/housing-com-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:pinterest keyword": {
+  "id": "apify:pinterest keyword",
+  "source": "apify",
+  "name": "pinterest keyword",
+  "actors": 3,
+  "users30": 150,
+  "typical": 32.5,
+  "top_share": 0.57,
+  "paid_share": 1.0,
+  "score": 14.08,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "afanasenko/pinterest-scraper",
+   "memo23/pinterest-scraper",
+   "easyapi/pinterest-keyword-autocomplete-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:keyword ideas": {
+  "id": "apify:keyword ideas",
+  "source": "apify",
+  "name": "keyword ideas",
+  "actors": 9,
+  "users30": 1048,
+  "typical": 27.0,
+  "top_share": 0.48,
+  "paid_share": 1.0,
+  "score": 14.07,
+  "blocked": null,
+  "examples": [
+   "clearpath/dataforseo",
+   "santhej/keyword-research-tool",
+   "memo23/semrush-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:scores fixtures": {
+  "id": "apify:scores fixtures",
+  "source": "apify",
+  "name": "scores fixtures",
+  "actors": 8,
+  "users30": 142,
+  "typical": 19,
+  "top_share": 0.27,
+  "paid_share": 1.0,
+  "score": 13.92,
+  "blocked": null,
+  "examples": [
+   "rl1987/sofascore-api-scraper",
+   "extractify-labs/flashscore-extractor",
+   "scrapesage/sofascore-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:rednote notes": {
+  "id": "apify:rednote notes",
+  "source": "apify",
+  "name": "rednote notes",
+  "actors": 8,
+  "users30": 316,
+  "typical": 26,
+  "top_share": 0.47,
+  "paid_share": 1.0,
+  "score": 13.91,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "vulnv/xiaohongshu-scraper",
+   "sian.agency/xiaohongshu-rednote-scraper",
+   "dataxapi/xiaohongshu-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:creative center": {
+  "id": "apify:creative center",
+  "source": "apify",
+  "name": "creative center",
+  "actors": 30,
+  "users30": 1838,
+  "typical": 17,
+  "top_share": 0.19,
+  "paid_share": 1.0,
+  "score": 13.7,
+  "blocked": null,
+  "examples": [
+   "fetch_cat/tiktok-ads-library-scraper",
+   "datapeak/tiktok-creative-center",
+   "azzouzana/tiktok-creative-center-top-ads-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:instagram story": {
+  "id": "apify:instagram story",
+  "source": "apify",
+  "name": "instagram story",
+  "actors": 12,
+  "users30": 546,
+  "typical": 19,
+  "top_share": 0.28,
+  "paid_share": 1.0,
+  "score": 13.68,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "louisdeconinck/instagram-story-details-scraper",
+   "gordian/instagram-story-scraper",
+   "seemuapps/instagram-story-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:counts monthly": {
+  "id": "apify:counts monthly",
+  "source": "apify",
+  "name": "counts monthly",
+  "actors": 4,
+  "users30": 359,
+  "typical": 39,
+  "top_share": 0.65,
+  "paid_share": 1.0,
+  "score": 13.58,
+  "blocked": null,
+  "examples": [
+   "automation-lab/spotify-scraper",
+   "eduair94/spotify-scraper",
+   "sourabhbgp/spotify-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:listeners playlists": {
+  "id": "apify:listeners playlists",
+  "source": "apify",
+  "name": "listeners playlists",
+  "actors": 4,
+  "users30": 359,
+  "typical": 39,
+  "top_share": 0.65,
+  "paid_share": 1.0,
+  "score": 13.58,
+  "blocked": null,
+  "examples": [
+   "automation-lab/spotify-scraper",
+   "eduair94/spotify-scraper",
+   "sourabhbgp/spotify-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:se asia": {
+  "id": "apify:se asia",
+  "source": "apify",
+  "name": "se asia",
+  "actors": 3,
+  "users30": 89,
+  "typical": 24.5,
+  "top_share": 0.45,
+  "paid_share": 1.0,
+  "score": 13.49,
+  "blocked": null,
+  "examples": [
+   "apimy/foundit-jobs-scraper",
+   "axery/shopee-scraper",
+   "memo23/jobstreet-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:rank geo": {
+  "id": "apify:rank geo",
+  "source": "apify",
+  "name": "rank geo",
+  "actors": 4,
+  "users30": 90,
+  "typical": 22,
+  "top_share": 0.39,
+  "paid_share": 1.0,
+  "score": 13.44,
+  "blocked": null,
+  "examples": [
+   "crashlattice57/geo-grid-rank-tracker",
+   "santhej/ai-rank-tracker-pro",
+   "steadyscrape/google-maps-rank-tracker"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:sold items": {
+  "id": "apify:sold items",
+  "source": "apify",
+  "name": "sold items",
+  "actors": 4,
+  "users30": 71,
+  "typical": 21,
+  "top_share": 0.37,
+  "paid_share": 1.0,
+  "score": 13.31,
+  "blocked": null,
+  "examples": [
+   "piotrv1001/mercari-listings-scraper",
+   "scrape.badger/ebay-sold-items-scraper",
+   "topapi/depop-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:ads targeting": {
+  "id": "apify:ads targeting",
+  "source": "apify",
+  "name": "ads targeting",
+  "actors": 3,
+  "users30": 99,
+  "typical": 25.5,
+  "top_share": 0.48,
+  "paid_share": 1.0,
+  "score": 13.14,
+  "blocked": null,
+  "examples": [
+   "rastriq/tiktok-ad-library-scraper",
+   "lergassy/tiktok-ads-library-scraper",
+   "foxlabs/tiktok-ads-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:hd mp4": {
+  "id": "apify:hd mp4",
+  "source": "apify",
+  "name": "hd mp4",
+  "actors": 4,
+  "users30": 301,
+  "typical": 23,
+  "top_share": 0.43,
+  "paid_share": 1.0,
+  "score": 13.07,
+  "blocked": null,
+  "examples": [
+   "memo23/facebook-reels-scraper",
+   "memo23/facebook-video-downloader",
+   "dltik/vimeo-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:goofish xianyu": {
+  "id": "apify:goofish xianyu",
+  "source": "apify",
+  "name": "goofish xianyu",
+  "actors": 16,
+  "users30": 1361,
+  "typical": 23,
+  "top_share": 0.43,
+  "paid_share": 1.0,
+  "score": 13.01,
+  "blocked": null,
+  "examples": [
+   "zen-studio/goofish-xianyu-search-scraper",
+   "fetch_cat/goofish-xianyu-search-scraper",
+   "unitbytes/goofish-xianyu-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:number osint": {
+  "id": "apify:number osint",
+  "source": "apify",
+  "name": "number osint",
+  "actors": 5,
+  "users30": 345,
+  "typical": 29.0,
+  "top_share": 0.55,
+  "paid_share": 1.0,
+  "score": 12.94,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "datacach/phoneinfoga-phone-number-osint-scanner",
+   "automation-lab/phone-number-osint-scanner",
+   "ntriqpro/phoneinfoga-osint"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:bilibili videos": {
+  "id": "apify:bilibili videos",
+  "source": "apify",
+  "name": "bilibili videos",
+  "actors": 6,
+  "users30": 337,
+  "typical": 24,
+  "top_share": 0.46,
+  "paid_share": 1.0,
+  "score": 12.89,
+  "blocked": null,
+  "examples": [
+   "lofomachines/bilibili-scraper",
+   "zhorex/bilibili-scraper",
+   "openclawai/tiktok-douyin-bilibili-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:domain availability": {
+  "id": "apify:domain availability",
+  "source": "apify",
+  "name": "domain availability",
+  "actors": 5,
+  "users30": 209,
+  "typical": 28.0,
+  "top_share": 0.43,
+  "paid_share": 0.8,
+  "score": 12.75,
+  "blocked": null,
+  "examples": [
+   "automation-lab/domain-availability-checker",
+   "ucchiii/domain-availability-checker",
+   "bridgeworks/domain-checker"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:tmall products": {
+  "id": "apify:tmall products",
+  "source": "apify",
+  "name": "tmall products",
+  "actors": 9,
+  "users30": 538,
+  "typical": 19.0,
+  "top_share": 0.33,
+  "paid_share": 1.0,
+  "score": 12.64,
+  "blocked": null,
+  "examples": [
+   "tortuga/taobao-scraper",
+   "scrapesage/taobao-scraper",
+   "tubetext/taobao-tmall-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:groups posts": {
+  "id": "apify:groups posts",
+  "source": "apify",
+  "name": "groups posts",
+  "actors": 13,
+  "users30": 1320,
+  "typical": 20.5,
+  "top_share": 0.39,
+  "paid_share": 1.0,
+  "score": 12.52,
+  "blocked": null,
+  "examples": [
+   "lofomachines/facebook-groups-posts-search-scraper",
+   "thedoor/facebook-group-post-scraper",
+   "nice_dev/facebook-groups-posts-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:top ads": {
+  "id": "apify:top ads",
+  "source": "apify",
+  "name": "top ads",
+  "actors": 27,
+  "users30": 1758,
+  "typical": 15.5,
+  "top_share": 0.2,
+  "paid_share": 1.0,
+  "score": 12.35,
+  "blocked": null,
+  "examples": [
+   "fetch_cat/tiktok-ads-library-scraper",
+   "datapeak/tiktok-creative-center",
+   "azzouzana/tiktok-creative-center-top-ads-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:entity kyb": {
+  "id": "apify:entity kyb",
+  "source": "apify",
+  "name": "entity kyb",
+  "actors": 3,
+  "users30": 212,
+  "typical": 36.0,
+  "top_share": 0.66,
+  "paid_share": 1.0,
+  "score": 12.23,
+  "blocked": null,
+  "examples": [
+   "clearpath/us-business-entity-search",
+   "pink_comic/us-business-entity-search",
+   "whetstonetools/secretary-of-state-business-search"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:profiles spotlight": {
+  "id": "apify:profiles spotlight",
+  "source": "apify",
+  "name": "profiles spotlight",
+  "actors": 5,
+  "users30": 97,
+  "typical": 18.5,
+  "top_share": 0.34,
+  "paid_share": 1.0,
+  "score": 12.21,
+  "blocked": null,
+  "examples": [
+   "lergassy/snapchat-profile-scraper",
+   "zen-studio/snapchat-scraper",
+   "piotrv1001/snapchat-profile-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:keyword planner": {
+  "id": "apify:keyword planner",
+  "source": "apify",
+  "name": "keyword planner",
+  "actors": 23,
+  "users30": 4933,
+  "typical": 16.0,
+  "top_share": 0.25,
+  "paid_share": 1.0,
+  "score": 11.92,
+  "blocked": null,
+  "examples": [
+   "memo23/keyword-metrics",
+   "magenta_waterwheel/keyword-search-volume",
+   "aitorsm/keyword-volume"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:odds nba": {
+  "id": "apify:odds nba",
+  "source": "apify",
+  "name": "odds nba",
+  "actors": 3,
+  "users30": 256,
+  "typical": 39.0,
+  "top_share": 0.7,
+  "paid_share": 1.0,
+  "score": 11.88,
+  "blocked": null,
+  "examples": [
+   "hgservices/apify-actor-espn",
+   "sports-odds-lab/nba-nfl-mlb-nhl-odds",
+   "pixflor/sports-scores-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:prices calendar": {
+  "id": "apify:prices calendar",
+  "source": "apify",
+  "name": "prices calendar",
+  "actors": 6,
+  "users30": 136,
+  "typical": 19,
+  "top_share": 0.38,
+  "paid_share": 1.0,
+  "score": 11.88,
+  "blocked": null,
+  "examples": [
+   "openclawai/airbnb-scraper",
+   "lergassy/airbnb-scraper",
+   "memo23/airbnb-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:career ats": {
+  "id": "apify:career ats",
+  "source": "apify",
+  "name": "career ats",
+  "actors": 3,
+  "users30": 137,
+  "typical": 28.5,
+  "top_share": 0.58,
+  "paid_share": 1.0,
+  "score": 11.86,
+  "blocked": null,
+  "examples": [
+   "openclawai/career-site-ats-jobs-scraper",
+   "memo23/career-site-ats-jobs-api",
+   "subimpact/ats-jobs-api"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:threads keyword": {
+  "id": "apify:threads keyword",
+  "source": "apify",
+  "name": "threads keyword",
+  "actors": 9,
+  "users30": 446,
+  "typical": 21.5,
+  "top_share": 0.45,
+  "paid_share": 1.0,
+  "score": 11.86,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "automation_craft/threads-search-scraper",
+   "scrapersdelight/threads-keyword-search-scraper",
+   "getanyapi/threads-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:video videos": {
+  "id": "apify:video videos",
+  "source": "apify",
+  "name": "video videos",
+  "actors": 4,
+  "users30": 147,
+  "typical": 24,
+  "top_share": 0.51,
+  "paid_share": 1.0,
+  "score": 11.76,
+  "blocked": null,
+  "examples": [
+   "toolzerhub/douyin-video-search-scraper",
+   "apimy/facebook-video-search-scraper",
+   "laptime/facebook-video-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:groups comments": {
+  "id": "apify:groups comments",
+  "source": "apify",
+  "name": "groups comments",
+  "actors": 5,
+  "users30": 144,
+  "typical": 20.0,
+  "top_share": 0.42,
+  "paid_share": 1.0,
+  "score": 11.67,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "automation-lab/vk-posts-scraper",
+   "solidrows/vk-posts-scraper",
+   "scrapysocial/facebook-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:miles taxes": {
+  "id": "apify:miles taxes",
+  "source": "apify",
+  "name": "miles taxes",
+  "actors": 6,
+  "users30": 127,
+  "typical": 17,
+  "top_share": 0.31,
+  "paid_share": 1.0,
+  "score": 11.65,
+  "blocked": null,
+  "examples": [
+   "memo23/award-flights-scraper",
+   "igolaizola/flight-award-scraper",
+   "maximedupre/award-flights-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:funding rounds": {
+  "id": "apify:funding rounds",
+  "source": "apify",
+  "name": "funding rounds",
+  "actors": 8,
+  "users30": 369,
+  "typical": 19,
+  "top_share": 0.39,
+  "paid_share": 1.0,
+  "score": 11.53,
+  "blocked": null,
+  "examples": [
+   "omkar-cloud/crunchbase-funding-rounds-scraper",
+   "jungle_synthesizer/crunchbase-pro-companies-scraper",
+   "datahyena/company-funding-rounds"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:story viewer": {
+  "id": "apify:story viewer",
+  "source": "apify",
+  "name": "story viewer",
+  "actors": 8,
+  "users30": 211,
+  "typical": 19,
+  "top_share": 0.4,
+  "paid_share": 1.0,
+  "score": 11.44,
+  "blocked": null,
+  "examples": [
+   "igview-owner/instagram-story-viewer",
+   "igview-owner/tiktok-story-viewer",
+   "instagram-data-api/instagram-stories-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:rent buy": {
+  "id": "apify:rent buy",
+  "source": "apify",
+  "name": "rent buy",
+  "actors": 11,
+  "users30": 215,
+  "typical": 14.5,
+  "top_share": 0.21,
+  "paid_share": 1.0,
+  "score": 11.4,
+  "blocked": null,
+  "examples": [
+   "memo23/magicbricks-property-scraper",
+   "memo23/99acres-property-scraper",
+   "azzouzana/real-estate-au-scraper-pro"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:lens reverse": {
+  "id": "apify:lens reverse",
+  "source": "apify",
+  "name": "lens reverse",
+  "actors": 8,
+  "users30": 927,
+  "typical": 18,
+  "top_share": 0.37,
+  "paid_share": 1.0,
+  "score": 11.36,
+  "blocked": null,
+  "examples": [
+   "s-r/google-lens",
+   "johnvc/google-lens-api",
+   "gio21/google-lens-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:transcript youtube": {
+  "id": "apify:transcript youtube",
+  "source": "apify",
+  "name": "transcript youtube",
+  "actors": 6,
+  "users30": 176,
+  "typical": 19,
+  "top_share": 0.4,
+  "paid_share": 1.0,
+  "score": 11.34,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "steadyfetch/youtube-transcript-scraper",
+   "automation-lab/video-transcript-scraper",
+   "invideoiq/video-transcript-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:whatsapp number": {
+  "id": "apify:whatsapp number",
+  "source": "apify",
+  "name": "whatsapp number",
+  "actors": 18,
+  "users30": 1780,
+  "typical": 19,
+  "top_share": 0.37,
+  "paid_share": 0.94,
+  "score": 11.34,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "devscrapper/whatsapp-number-validator",
+   "vero-api/whatsapp-number-checker",
+   "eduair94/whatsapp-data-lookup"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:name domain": {
+  "id": "apify:name domain",
+  "source": "apify",
+  "name": "name domain",
+  "actors": 22,
+  "users30": 1063,
+  "typical": 17,
+  "top_share": 0.33,
+  "paid_share": 1.0,
+  "score": 11.31,
+  "blocked": null,
+  "examples": [
+   "sandy_yclept/work-email-finder",
+   "snipercoder/email-finder-by-name-and-domain",
+   "pnda/email-finder"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:citations brand": {
+  "id": "apify:citations brand",
+  "source": "apify",
+  "name": "citations brand",
+  "actors": 3,
+  "users30": 90,
+  "typical": 22.5,
+  "top_share": 0.5,
+  "paid_share": 1.0,
+  "score": 11.25,
+  "blocked": null,
+  "examples": [
+   "clearpath/microsoft-copilot-scraper",
+   "alexmorain/chatgpt-search-scraper",
+   "parseforge/chatgpt-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:tiktok creative": {
+  "id": "apify:tiktok creative",
+  "source": "apify",
+  "name": "tiktok creative",
+  "actors": 15,
+  "users30": 987,
+  "typical": 17.0,
+  "top_share": 0.34,
+  "paid_share": 1.0,
+  "score": 11.23,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "datapeak/tiktok-creative-center",
+   "codebyte/tiktok-creative-center-top-ads",
+   "hyperbach/tiktok-creative-center-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:instagram phone": {
+  "id": "apify:instagram phone",
+  "source": "apify",
+  "name": "instagram phone",
+  "actors": 18,
+  "users30": 1218,
+  "typical": 16,
+  "top_share": 0.3,
+  "paid_share": 1.0,
+  "score": 11.18,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "memo23/instagram-email-phone-scraper",
+   "seemuapps/instagram-contact-scraper",
+   "devil_port369-owner/instagram-email-phone-scraper-pay-per-result"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:video images": {
+  "id": "apify:video images",
+  "source": "apify",
+  "name": "video images",
+  "actors": 3,
+  "users30": 95,
+  "typical": 23.0,
+  "top_share": 0.52,
+  "paid_share": 1.0,
+  "score": 11.14,
+  "blocked": null,
+  "examples": [
+   "lance_api/xiaohongshu-note-detail-scraper-api",
+   "apimy/video-frame-extractor",
+   "gazidev/video-frame-extractor"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:monthly listeners": {
+  "id": "apify:monthly listeners",
+  "source": "apify",
+  "name": "monthly listeners",
+  "actors": 13,
+  "users30": 544,
+  "typical": 19.0,
+  "top_share": 0.43,
+  "paid_share": 1.0,
+  "score": 10.83,
+  "blocked": null,
+  "examples": [
+   "automation-lab/spotify-scraper",
+   "eduair94/spotify-scraper",
+   "augeas/spotify-monthly-listeners"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:betting odds": {
+  "id": "apify:betting odds",
+  "source": "apify",
+  "name": "betting odds",
+  "actors": 15,
+  "users30": 539,
+  "typical": 13.0,
+  "top_share": 0.17,
+  "paid_share": 1.0,
+  "score": 10.76,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "scrapesage/sports-betting-odds-scraper",
+   "seemuapps/sports-odds-scraper",
+   "zen-studio/bet365-real-time-odds"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:seo competitor": {
+  "id": "apify:seo competitor",
+  "source": "apify",
+  "name": "seo competitor",
+  "actors": 3,
+  "users30": 86,
+  "typical": 21.5,
+  "top_share": 0.5,
+  "paid_share": 1.0,
+  "score": 10.75,
+  "blocked": null,
+  "examples": [
+   "doesaiknow/doesaiknow-competitor-keywords-apify",
+   "amassuo/semrush-competitor-keywords",
+   "khadinakbar/semrush-alternative"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:stories highlights": {
+  "id": "apify:stories highlights",
+  "source": "apify",
+  "name": "stories highlights",
+  "actors": 14,
+  "users30": 1618,
+  "typical": 19,
+  "top_share": 0.44,
+  "paid_share": 1.0,
+  "score": 10.72,
+  "blocked": null,
+  "examples": [
+   "goat255/instagram-stories-highlights-scraper",
+   "memo23/instagram-stories-highlights-scraper",
+   "snapinsta/instagram-downloader-api"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:osint lookup": {
+  "id": "apify:osint lookup",
+  "source": "apify",
+  "name": "osint lookup",
+  "actors": 8,
+  "users30": 280,
+  "typical": 21,
+  "top_share": 0.49,
+  "paid_share": 1.0,
+  "score": 10.65,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "s-r/apifyosintemail",
+   "automation-lab/username-checker",
+   "ntriqpro/phoneinfoga-osint"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:dr backlinks": {
+  "id": "apify:dr backlinks",
+  "source": "apify",
+  "name": "dr backlinks",
+  "actors": 3,
+  "users30": 309,
+  "typical": 40.5,
+  "top_share": 0.74,
+  "paid_share": 1.0,
+  "score": 10.62,
+  "blocked": null,
+  "examples": [
+   "pro100chok/ahrefs-seo-tools",
+   "memo23/ahrefs-scraper",
+   "apimy/ahrefs-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:products wholesale": {
+  "id": "apify:products wholesale",
+  "source": "apify",
+  "name": "products wholesale",
+  "actors": 4,
+  "users30": 1618,
+  "typical": 83,
+  "top_share": 0.87,
+  "paid_share": 1.0,
+  "score": 10.57,
+  "blocked": null,
+  "examples": [
+   "scrapewise/alibaba-1688-scraper",
+   "parsebird/1688-wholesale-scraper",
+   "hyperbach/1688-products-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:nfl mlb": {
+  "id": "apify:nfl mlb",
+  "source": "apify",
+  "name": "nfl mlb",
+  "actors": 5,
+  "users30": 299,
+  "typical": 26.0,
+  "top_share": 0.6,
+  "paid_share": 1.0,
+  "score": 10.52,
+  "blocked": null,
+  "examples": [
+   "hgservices/apify-actor-espn",
+   "sports-odds-lab/nba-nfl-mlb-nhl-odds",
+   "zinin/nfl-mlb-odds-movement-tracker"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:taobao tmall": {
+  "id": "apify:taobao tmall",
+  "source": "apify",
+  "name": "taobao tmall",
+  "actors": 29,
+  "users30": 1438,
+  "typical": 13.5,
+  "top_share": 0.23,
+  "paid_share": 1.0,
+  "score": 10.4,
+  "blocked": null,
+  "examples": [
+   "zen-studio/taobao-search-scraper",
+   "memo23/taobao-scraper",
+   "tortuga/taobao-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:similarweb traffic": {
+  "id": "apify:similarweb traffic",
+  "source": "apify",
+  "name": "similarweb traffic",
+  "actors": 29,
+  "users30": 1685,
+  "typical": 15.0,
+  "top_share": 0.31,
+  "paid_share": 1.0,
+  "score": 10.31,
+  "blocked": null,
+  "examples": [
+   "trakk/similarweb-scraper",
+   "memo23/similarweb-scraper",
+   "pro100chok/similarweb-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:channels groups": {
+  "id": "apify:channels groups",
+  "source": "apify",
+  "name": "channels groups",
+  "actors": 4,
+  "users30": 88,
+  "typical": 20,
+  "top_share": 0.49,
+  "paid_share": 1.0,
+  "score": 10.23,
+  "blocked": null,
+  "examples": [
+   "lightmoon/telegram-search-scraper",
+   "crawloop/whatsapp-scraper",
+   "khadinakbar/telegram-keyword-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:suppliers photo": {
+  "id": "apify:suppliers photo",
+  "source": "apify",
+  "name": "suppliers photo",
+  "actors": 11,
+  "users30": 260,
+  "typical": 14.0,
+  "top_share": 0.27,
+  "paid_share": 1.0,
+  "score": 10.18,
+  "blocked": null,
+  "examples": [
+   "topapi/1688-image-search-scraper",
+   "apimy/alibaba-image-search-scraper",
+   "piotrv1001/alibaba-image-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:nba mlb": {
+  "id": "apify:nba mlb",
+  "source": "apify",
+  "name": "nba mlb",
+  "actors": 8,
+  "users30": 271,
+  "typical": 15,
+  "top_share": 0.32,
+  "paid_share": 1.0,
+  "score": 10.13,
+  "blocked": null,
+  "examples": [
+   "seemuapps/sports-odds-scraper",
+   "lergassy/sports-injuries-api",
+   "ichigowa/sports-injury-reports"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:instagram username": {
+  "id": "apify:instagram username",
+  "source": "apify",
+  "name": "instagram username",
+  "actors": 7,
+  "users30": 120,
+  "typical": 15.0,
+  "top_share": 0.33,
+  "paid_share": 1.0,
+  "score": 10.12,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "goat255/instagram-username-availability-checker",
+   "maged120/instagram-username-checker",
+   "instagram-data-api/instagram-username-checker"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:product products": {
+  "id": "apify:product products",
+  "source": "apify",
+  "name": "product products",
+  "actors": 6,
+  "users30": 106,
+  "typical": 17,
+  "top_share": 0.41,
+  "paid_share": 1.0,
+  "score": 10.1,
+  "blocked": null,
+  "examples": [
+   "omkar-cloud/shein-product-scraper",
+   "scrapeunblocker/1688-product-scraper",
+   "blueskyscraper/lazada-product-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:india tech": {
+  "id": "apify:india tech",
+  "source": "apify",
+  "name": "india tech",
+  "actors": 14,
+  "users30": 953,
+  "typical": 17,
+  "top_share": 0.41,
+  "paid_share": 1.0,
+  "score": 10.01,
+  "blocked": null,
+  "examples": [
+   "getascraper/instahyre-jobs-scraper",
+   "getascraper/cutshort-scraper",
+   "memo23/instahyre-jobs-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:it real": {
+  "id": "apify:it real",
+  "source": "apify",
+  "name": "it real",
+  "actors": 3,
+  "users30": 76,
+  "typical": 19.5,
+  "top_share": 0.49,
+  "paid_share": 1.0,
+  "score": 10.01,
+  "blocked": null,
+  "examples": [
+   "igolaizola/immobiliare-it-scraper",
+   "emastra/subito-it-immobili",
+   "memo23/subito-real-estate-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:videos stats": {
+  "id": "apify:videos stats",
+  "source": "apify",
+  "name": "videos stats",
+  "actors": 9,
+  "users30": 213,
+  "typical": 16.0,
+  "top_share": 0.38,
+  "paid_share": 1.0,
+  "score": 9.99,
+  "blocked": null,
+  "examples": [
+   "topapi/pexels-scraper",
+   "memo23/tiktok-hashtag-scraper",
+   "apimy/pexels-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:foundit jobs": {
+  "id": "apify:foundit jobs",
+  "source": "apify",
+  "name": "foundit jobs",
+  "actors": 8,
+  "users30": 252,
+  "typical": 15,
+  "top_share": 0.34,
+  "paid_share": 1.0,
+  "score": 9.94,
+  "blocked": null,
+  "examples": [
+   "data_daemon/foundit-jobs-scraper",
+   "memo23/foundit-jobs-scraper",
+   "apimy/foundit-jobs-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:osint account": {
+  "id": "apify:osint account",
+  "source": "apify",
+  "name": "osint account",
+  "actors": 4,
+  "users30": 238,
+  "typical": 26,
+  "top_share": 0.62,
+  "paid_share": 1.0,
+  "score": 9.94,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "ntriqpro/email-osint-search",
+   "lance_api/email-osint-pro-account-finder",
+   "lance_api/email-osint-account-finder"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:shein product": {
+  "id": "apify:shein product",
+  "source": "apify",
+  "name": "shein product",
+  "actors": 9,
+  "users30": 246,
+  "typical": 16.0,
+  "top_share": 0.38,
+  "paid_share": 1.0,
+  "score": 9.89,
+  "blocked": null,
+  "examples": [
+   "native_emblem/shein-product-scraper",
+   "omkar-cloud/shein-product-scraper",
+   "clearpath/shein-product-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:pexels stock": {
+  "id": "apify:pexels stock",
+  "source": "apify",
+  "name": "pexels stock",
+  "actors": 5,
+  "users30": 394,
+  "typical": 21.5,
+  "top_share": 0.54,
+  "paid_share": 1.0,
+  "score": 9.88,
+  "blocked": null,
+  "examples": [
+   "automation-lab/pexels-stock-media-scraper",
+   "memo23/pexels-scraper",
+   "apimy/pexels-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:us canada": {
+  "id": "apify:us canada",
+  "source": "apify",
+  "name": "us canada",
+  "actors": 11,
+  "users30": 420,
+  "typical": 18.5,
+  "top_share": 0.47,
+  "paid_share": 1.0,
+  "score": 9.78,
+  "blocked": null,
+  "examples": [
+   "checkthatphone/phone-validator",
+   "memo23/apartments-cheerio-ppe",
+   "khadinakbar/cargurus-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:shine com": {
+  "id": "apify:shine com",
+  "source": "apify",
+  "name": "shine com",
+  "actors": 6,
+  "users30": 86,
+  "typical": 15,
+  "top_share": 0.35,
+  "paid_share": 1.0,
+  "score": 9.77,
+  "blocked": null,
+  "examples": [
+   "titian_fluorite/shine-jobs-scraper",
+   "themineworks/shine-jobs-scraper",
+   "data_daemon/shine-jobs-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:referring domains": {
+  "id": "apify:referring domains",
+  "source": "apify",
+  "name": "referring domains",
+  "actors": 7,
+  "users30": 299,
+  "typical": 14.5,
+  "top_share": 0.33,
+  "paid_share": 1.0,
+  "score": 9.7,
+  "blocked": null,
+  "examples": [
+   "santhej/backlink-checker",
+   "s-r/backlinks-checker",
+   "meridianlabs/backlink-checker"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:upwork freelancers": {
+  "id": "apify:upwork freelancers",
+  "source": "apify",
+  "name": "upwork freelancers",
+  "actors": 3,
+  "users30": 114,
+  "typical": 23.5,
+  "top_share": 0.59,
+  "paid_share": 1.0,
+  "score": 9.69,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "parseforge/upwork-freelancers-scraper",
+   "memo23/upwork-freelancers-scraper",
+   "nice_dev/upwork-freelancers-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:sellers releases": {
+  "id": "apify:sellers releases",
+  "source": "apify",
+  "name": "sellers releases",
+  "actors": 5,
+  "users30": 81,
+  "typical": 14.0,
+  "top_share": 0.32,
+  "paid_share": 1.0,
+  "score": 9.51,
+  "blocked": null,
+  "examples": [
+   "s-r/amazon-bestsellers",
+   "aurelix/amazon-best-sellers",
+   "lergassy/amazon-bestsellers-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:tiktok ads": {
+  "id": "apify:tiktok ads",
+  "source": "apify",
+  "name": "tiktok ads",
+  "actors": 25,
+  "users30": 1711,
+  "typical": 15.0,
+  "top_share": 0.37,
+  "paid_share": 1.0,
+  "score": 9.5,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "lexis-solutions/tiktok-ads-scraper",
+   "fetch_cat/tiktok-ads-library-scraper",
+   "data_xplorer/tiktok-ads-library-fast"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:crunchbase companies": {
+  "id": "apify:crunchbase companies",
+  "source": "apify",
+  "name": "crunchbase companies",
+  "actors": 7,
+  "users30": 546,
+  "typical": 19.0,
+  "top_share": 0.5,
+  "paid_share": 1.0,
+  "score": 9.47,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "memo23/crunchbase-scraper",
+   "omkar-cloud/crunchbase-scraper",
+   "apimy/crunchbase-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:portugal france": {
+  "id": "apify:portugal france",
+  "source": "apify",
+  "name": "portugal france",
+  "actors": 5,
+  "users30": 829,
+  "typical": 26.0,
+  "top_share": 0.64,
+  "paid_share": 1.0,
+  "score": 9.47,
+  "blocked": null,
+  "examples": [
+   "igolaizola/idealista-scraper",
+   "memo23/idealista-scraper",
+   "blackfalcondata/idealista-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:ahrefs dr": {
+  "id": "apify:ahrefs dr",
+  "source": "apify",
+  "name": "ahrefs dr",
+  "actors": 5,
+  "users30": 113,
+  "typical": 15.0,
+  "top_share": 0.37,
+  "paid_share": 1.0,
+  "score": 9.42,
+  "blocked": null,
+  "examples": [
+   "memo23/ahrefs-scraper",
+   "apimy/ahrefs-scraper",
+   "quarra/bulk-domain-rating-checker"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:reels views": {
+  "id": "apify:reels views",
+  "source": "apify",
+  "name": "reels views",
+  "actors": 16,
+  "users30": 272,
+  "typical": 13,
+  "top_share": 0.28,
+  "paid_share": 1.0,
+  "score": 9.42,
+  "blocked": null,
+  "examples": [
+   "laptime/instagram-reels-scraper",
+   "laptime/facebook-reels-scraper",
+   "automation_craft/facebook-reels-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:sounds music": {
+  "id": "apify:sounds music",
+  "source": "apify",
+  "name": "sounds music",
+  "actors": 4,
+  "users30": 468,
+  "typical": 42,
+  "top_share": 0.78,
+  "paid_share": 1.0,
+  "score": 9.42,
+  "blocked": null,
+  "examples": [
+   "memo23/instagram-audio-scraper",
+   "apimy/instagram-audio-scraper",
+   "blueskyscraper/tiktok-sounds-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:shop product": {
+  "id": "apify:shop product",
+  "source": "apify",
+  "name": "shop product",
+  "actors": 25,
+  "users30": 834,
+  "typical": 12.5,
+  "top_share": 0.22,
+  "paid_share": 0.96,
+  "score": 9.41,
+  "blocked": null,
+  "examples": [
+   "coregent/tiktok-shop-product-scraper",
+   "cunning_soil/tiktok-shop-product-scraper-mobile-api",
+   "vistics/tiktok-shop-product-reviews"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:facebook video": {
+  "id": "apify:facebook video",
+  "source": "apify",
+  "name": "facebook video",
+  "actors": 33,
+  "users30": 2408,
+  "typical": 14.0,
+  "top_share": 0.33,
+  "paid_share": 1.0,
+  "score": 9.4,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "apify/facebook-video-search-scraper",
+   "sian.agency/facebook-ai-transcript-extractor",
+   "apple_yang/facebook-video-audio-downloader"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:g2 products": {
+  "id": "apify:g2 products",
+  "source": "apify",
+  "name": "g2 products",
+  "actors": 4,
+  "users30": 633,
+  "typical": 21,
+  "top_share": 0.55,
+  "paid_share": 1.0,
+  "score": 9.39,
+  "blocked": null,
+  "examples": [
+   "automation-lab/g2-scraper",
+   "omkar-cloud/g2-product-scraper",
+   "kaix/g2-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:ean lookup": {
+  "id": "apify:ean lookup",
+  "source": "apify",
+  "name": "ean lookup",
+  "actors": 4,
+  "users30": 161,
+  "typical": 19,
+  "top_share": 0.51,
+  "paid_share": 1.0,
+  "score": 9.32,
+  "blocked": null,
+  "examples": [
+   "apimy/idealo-scraper",
+   "apimy/geizhals-scraper",
+   "ahmed_jasarevic/idealo-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:image find": {
+  "id": "apify:image find",
+  "source": "apify",
+  "name": "image find",
+  "actors": 10,
+  "users30": 1063,
+  "typical": 21,
+  "top_share": 0.56,
+  "paid_share": 1.0,
+  "score": 9.23,
+  "blocked": null,
+  "examples": [
+   "crawleast/1688-image-search-scraper",
+   "piotrv1001/aliexpress-image-search-scraper",
+   "topapi/1688-image-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:listings shops": {
+  "id": "apify:listings shops",
+  "source": "apify",
+  "name": "listings shops",
+  "actors": 7,
+  "users30": 338,
+  "typical": 21.5,
+  "top_share": 0.57,
+  "paid_share": 1.0,
+  "score": 9.22,
+  "blocked": null,
+  "examples": [
+   "sourabhbgp/etsy-scraper",
+   "themineworks/etsy-reviews-scraper",
+   "cirkit/etsy-shop-product-scraper"
+  ],
+  "first_seen": "2026-12-24T08:35:13+00:00",
+  "verdict": null
+ },
+ "apify:instagram followers": {
+  "id": "apify:instagram followers",
+  "source": "apify",
+  "name": "instagram followers",
+  "actors": 63,
+  "users30": 7028,
+  "typical": 13.0,
+  "top_share": 0.28,
+  "paid_share": 0.98,
+  "score": 9.2,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "scraping_solutions/instagram-scraper-followers-following-no-cookies",
+   "apify/instagram-followers-following-scraper",
+   "apify/instagram-followers-count-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:government bids": {
+  "id": "apify:government bids",
+  "source": "apify",
+  "name": "government bids",
+  "actors": 3,
+  "users30": 83,
+  "typical": 19.5,
+  "top_share": 0.53,
+  "paid_share": 1.0,
+  "score": 9.16,
+  "blocked": null,
+  "examples": [
+   "talcoe/us-government-bids-rfps",
+   "parseforge/governmentbids-scraper",
+   "jungle_synthesizer/bidnetdirect-government-bids-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:upwork job": {
+  "id": "apify:upwork job",
+  "source": "apify",
+  "name": "upwork job",
+  "actors": 10,
+  "users30": 1448,
+  "typical": 19,
+  "top_share": 0.52,
+  "paid_share": 1.0,
+  "score": 9.15,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "blackfalcondata/upwork-scraper",
+   "neatrat/upwork-job-scraper",
+   "hyperbach/upwork-scraper-ai"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:mercado livre": {
+  "id": "apify:mercado livre",
+  "source": "apify",
+  "name": "mercado livre",
+  "actors": 22,
+  "users30": 752,
+  "typical": 17,
+  "top_share": 0.46,
+  "paid_share": 1.0,
+  "score": 9.11,
+  "blocked": null,
+  "examples": [
+   "riseandcode/apify-mercadolivre-search",
+   "gio21/mercadolivre-product-detail",
+   "lergassy/mercado-livre-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:shopee product": {
+  "id": "apify:shopee product",
+  "source": "apify",
+  "name": "shopee product",
+  "actors": 22,
+  "users30": 1677,
+  "typical": 22,
+  "top_share": 0.59,
+  "paid_share": 1.0,
+  "score": 9.1,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "lergassy/shopee-scraper",
+   "gio21/shopee-product-detail",
+   "zen-studio/shopee-product-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:estate israel": {
+  "id": "apify:estate israel",
+  "source": "apify",
+  "name": "estate israel",
+  "actors": 5,
+  "users30": 132,
+  "typical": 15.0,
+  "top_share": 0.39,
+  "paid_share": 1.0,
+  "score": 9.09,
+  "blocked": null,
+  "examples": [
+   "swerve/yad2-scraper",
+   "nice_dev/yad2-listings-scraper",
+   "igolaizola/madlan-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:lookup linkedin": {
+  "id": "apify:lookup linkedin",
+  "source": "apify",
+  "name": "lookup linkedin",
+  "actors": 4,
+  "users30": 317,
+  "typical": 22,
+  "top_share": 0.59,
+  "paid_share": 1.0,
+  "score": 9.09,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "oday/mawsool-email-linkedin-lookup",
+   "b2bsearch/reverse-email-lookup",
+   "bulkleads/linkedin-email-finder"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:reels stories": {
+  "id": "apify:reels stories",
+  "source": "apify",
+  "name": "reels stories",
+  "actors": 3,
+  "users30": 185,
+  "typical": 29.0,
+  "top_share": 0.69,
+  "paid_share": 1.0,
+  "score": 9.09,
+  "blocked": null,
+  "examples": [
+   "snapinsta/instagram-downloader-api",
+   "lance_api/advanced-instagram-transcript-scraper",
+   "thenetaji/instagram-video-downloader"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:india jobs": {
+  "id": "apify:india jobs",
+  "source": "apify",
+  "name": "india jobs",
+  "actors": 21,
+  "users30": 984,
+  "typical": 15.5,
+  "top_share": 0.39,
+  "paid_share": 0.95,
+  "score": 9.05,
+  "blocked": null,
+  "examples": [
+   "getascraper/india-job-inventory-feed",
+   "themineworks/foundit-jobs-scraper",
+   "getascraper/apna-co-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:linkedin ad": {
+  "id": "apify:linkedin ad",
+  "source": "apify",
+  "name": "linkedin ad",
+  "actors": 21,
+  "users30": 466,
+  "typical": 11.5,
+  "top_share": 0.22,
+  "paid_share": 1.0,
+  "score": 8.93,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "alexmorain/linkedin-ad-library-scraper",
+   "ivanvs/linkedin-ad-library-scraper",
+   "scrapesage/linkedin-ad-library-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:ios google": {
+  "id": "apify:ios google",
+  "source": "apify",
+  "name": "ios google",
+  "actors": 3,
+  "users30": 81,
+  "typical": 19.0,
+  "top_share": 0.53,
+  "paid_share": 1.0,
+  "score": 8.91,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "slothtechlabs/ios-android-app-rankings-scraper",
+   "seibs.co/app-store-revenue-estimator",
+   "memo23/app-revenue-transfers-tracker"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:reactions comments": {
+  "id": "apify:reactions comments",
+  "source": "apify",
+  "name": "reactions comments",
+  "actors": 7,
+  "users30": 152,
+  "typical": 13.0,
+  "top_share": 0.32,
+  "paid_share": 1.0,
+  "score": 8.89,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "apimy/facebook-posts-scraper",
+   "data_pool/linkedin-post-engagement-scraper",
+   "lergassy/facebook-reels-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:google serp": {
+  "id": "apify:google serp",
+  "source": "apify",
+  "name": "google serp",
+  "actors": 28,
+  "users30": 2897,
+  "typical": 14,
+  "top_share": 0.37,
+  "paid_share": 1.0,
+  "score": 8.81,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "scrape.badger/google-search-scraper",
+   "apidojo/google-search-scraper",
+   "eiv/google-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:transcriber video": {
+  "id": "apify:transcriber video",
+  "source": "apify",
+  "name": "transcriber video",
+  "actors": 5,
+  "users30": 81,
+  "typical": 14.5,
+  "top_share": 0.4,
+  "paid_share": 1.0,
+  "score": 8.77,
+  "blocked": null,
+  "examples": [
+   "viralanalyzer/video-transcriber",
+   "scrapewise/media-transcriber",
+   "lergassy/whisper-transcriber"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:ebay price": {
+  "id": "apify:ebay price",
+  "source": "apify",
+  "name": "ebay price",
+  "actors": 3,
+  "users30": 70,
+  "typical": 17.5,
+  "top_share": 0.5,
+  "paid_share": 1.0,
+  "score": 8.75,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "apimy/ebay-price-tracker",
+   "pnda/ebay-scraper",
+   "khadinakbar/ebay-sold-comps-analytics-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:justdial business": {
+  "id": "apify:justdial business",
+  "source": "apify",
+  "name": "justdial business",
+  "actors": 5,
+  "users30": 104,
+  "typical": 16.5,
+  "top_share": 0.47,
+  "paid_share": 1.0,
+  "score": 8.73,
+  "blocked": null,
+  "examples": [
+   "thirdwatch/justdial-business-scraper",
+   "memo23/justdial-business-scraper",
+   "tugelbay/justdial-leads-extractor"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:decision makers": {
+  "id": "apify:decision makers",
+  "source": "apify",
+  "name": "decision makers",
+  "actors": 13,
+  "users30": 749,
+  "typical": 13.5,
+  "top_share": 0.35,
+  "paid_share": 1.0,
+  "score": 8.72,
+  "blocked": null,
+  "examples": [
+   "memo23/linkedin-company-employees-scraper",
+   "snipercoder/decision-maker-email-finder",
+   "pequod-labs/company-decision-maker-finder"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:instahyre jobs": {
+  "id": "apify:instahyre jobs",
+  "source": "apify",
+  "name": "instahyre jobs",
+  "actors": 8,
+  "users30": 647,
+  "typical": 22,
+  "top_share": 0.61,
+  "paid_share": 1.0,
+  "score": 8.67,
+  "blocked": null,
+  "examples": [
+   "getascraper/instahyre-jobs-scraper",
+   "s_actors/instahyre-jobs-scraper",
+   "memo23/instahyre-jobs-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:mp4 mp3": {
+  "id": "apify:mp4 mp3",
+  "source": "apify",
+  "name": "mp4 mp3",
+  "actors": 18,
+  "users30": 1757,
+  "typical": 15,
+  "top_share": 0.35,
+  "paid_share": 0.89,
+  "score": 8.63,
+  "blocked": null,
+  "examples": [
+   "marielise.dev/youtube-video-downloader",
+   "memo23/youtube-video-downloader",
+   "johnvc/youtube-download-api"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:youtube transcripts": {
+  "id": "apify:youtube transcripts",
+  "source": "apify",
+  "name": "youtube transcripts",
+  "actors": 7,
+  "users30": 1576,
+  "typical": 15.5,
+  "top_share": 0.44,
+  "paid_share": 1.0,
+  "score": 8.61,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "karamelo/youtube-transcripts",
+   "scrape-creators/best-youtube-transcripts-scraper",
+   "dami_studio/youtube-transcript-bulk-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:volume cpc": {
+  "id": "apify:volume cpc",
+  "source": "apify",
+  "name": "volume cpc",
+  "actors": 28,
+  "users30": 4418,
+  "typical": 12,
+  "top_share": 0.28,
+  "paid_share": 1.0,
+  "score": 8.59,
+  "blocked": null,
+  "examples": [
+   "memo23/keyword-metrics",
+   "magenta_waterwheel/keyword-search-volume",
+   "aitorsm/keyword-volume"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:la centrale": {
+  "id": "apify:la centrale",
+  "source": "apify",
+  "name": "la centrale",
+  "actors": 4,
+  "users30": 103,
+  "typical": 16,
+  "top_share": 0.47,
+  "paid_share": 1.0,
+  "score": 8.54,
+  "blocked": null,
+  "examples": [
+   "memo23/lacentrale-scraper",
+   "apimy/lacentrale-scraper",
+   "muhammetakkurtt/lacentrale-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:jobs india": {
+  "id": "apify:jobs india",
+  "source": "apify",
+  "name": "jobs india",
+  "actors": 27,
+  "users30": 4622,
+  "typical": 24.0,
+  "top_share": 0.65,
+  "paid_share": 1.0,
+  "score": 8.51,
+  "blocked": null,
+  "examples": [
+   "valig/naukri-jobs-scraper",
+   "getascraper/instahyre-jobs-scraper",
+   "getascraper/cutshort-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:following followers": {
+  "id": "apify:following followers",
+  "source": "apify",
+  "name": "following followers",
+  "actors": 4,
+  "users30": 104,
+  "typical": 14,
+  "top_share": 0.39,
+  "paid_share": 1.0,
+  "score": 8.48,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "memo23/instagram-following-scraper",
+   "nologin/instagram-followers-scraper",
+   "hyperbach/tiktok-followers-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:douyin product": {
+  "id": "apify:douyin product",
+  "source": "apify",
+  "name": "douyin product",
+  "actors": 5,
+  "users30": 615,
+  "typical": 24.0,
+  "top_share": 0.65,
+  "paid_share": 1.0,
+  "score": 8.47,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "zen-studio/douyin-product-search-scraper",
+   "khadinakbar/douyin-product-search-scraper",
+   "blueskyscraper/douyin-product-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:notes users": {
+  "id": "apify:notes users",
+  "source": "apify",
+  "name": "notes users",
+  "actors": 4,
+  "users30": 222,
+  "typical": 25,
+  "top_share": 0.66,
+  "paid_share": 1.0,
+  "score": 8.45,
+  "blocked": null,
+  "examples": [
+   "vulnv/xiaohongshu-scraper",
+   "sian.agency/xiaohongshu-rednote-scraper",
+   "openclawai/rednote-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:number lookup": {
+  "id": "apify:number lookup",
+  "source": "apify",
+  "name": "number lookup",
+  "actors": 12,
+  "users30": 595,
+  "typical": 16,
+  "top_share": 0.37,
+  "paid_share": 0.83,
+  "score": 8.43,
+  "blocked": null,
+  "examples": [
+   "eduair94/whatsapp-data-lookup",
+   "akula.marketing/Telegram-Get-Phone-Info",
+   "arjun_code/linkedin-email-phone-finder"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:hashtag stats": {
+  "id": "apify:hashtag stats",
+  "source": "apify",
+  "name": "hashtag stats",
+  "actors": 4,
+  "users30": 229,
+  "typical": 27,
+  "top_share": 0.69,
+  "paid_share": 1.0,
+  "score": 8.37,
+  "blocked": null,
+  "examples": [
+   "leadsbrary/instagram-hashtag-stats",
+   "funny_ground/tiktok-hashtag-stats",
+   "neverempty/tiktok-hashtag-stats-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:also ask": {
+  "id": "apify:also ask",
+  "source": "apify",
+  "name": "also ask",
+  "actors": 8,
+  "users30": 136,
+  "typical": 13,
+  "top_share": 0.26,
+  "paid_share": 0.88,
+  "score": 8.36,
+  "blocked": null,
+  "examples": [
+   "fetch_cat/google-people-also-ask-scraper",
+   "pnda/google-search-scraper",
+   "santhej/people-also-ask-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:people also": {
+  "id": "apify:people also",
+  "source": "apify",
+  "name": "people also",
+  "actors": 8,
+  "users30": 136,
+  "typical": 13,
+  "top_share": 0.26,
+  "paid_share": 0.88,
+  "score": 8.36,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "fetch_cat/google-people-also-ask-scraper",
+   "pnda/google-search-scraper",
+   "santhej/people-also-ask-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:tiktok live": {
+  "id": "apify:tiktok live",
+  "source": "apify",
+  "name": "tiktok live",
+  "actors": 21,
+  "users30": 267,
+  "typical": 10.0,
+  "top_share": 0.17,
+  "paid_share": 1.0,
+  "score": 8.31,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "maximedupre/tiktok-live-search-scraper",
+   "invideoiq/tiktok-live-scraper",
+   "coregent/tiktok-live-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:ebay sold": {
+  "id": "apify:ebay sold",
+  "source": "apify",
+  "name": "ebay sold",
+  "actors": 22,
+  "users30": 2322,
+  "typical": 21,
+  "top_share": 0.6,
+  "paid_share": 1.0,
+  "score": 8.3,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "caffein.dev/ebay-sold-listings",
+   "memo23/ebay-search-scraper-ppe",
+   "memo23/apify-ebay-search-cheerio"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:lens ocr": {
+  "id": "apify:lens ocr",
+  "source": "apify",
+  "name": "lens ocr",
+  "actors": 4,
+  "users30": 120,
+  "typical": 16,
+  "top_share": 0.48,
+  "paid_share": 1.0,
+  "score": 8.27,
+  "blocked": null,
+  "examples": [
+   "zen-studio/google-lens-ocr",
+   "getascraper/google-lens-ocr",
+   "s-r/google-lens-ocr"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:text markdown": {
+  "id": "apify:text markdown",
+  "source": "apify",
+  "name": "text markdown",
+  "actors": 8,
+  "users30": 432,
+  "typical": 14,
+  "top_share": 0.41,
+  "paid_share": 1.0,
+  "score": 8.23,
+  "blocked": null,
+  "examples": [
+   "automation-lab/pdf-text-extractor",
+   "memo23/pdf-text-extractor",
+   "topapi/website-content-crawler"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:library spy": {
+  "id": "apify:library spy",
+  "source": "apify",
+  "name": "library spy",
+  "actors": 4,
+  "users30": 95,
+  "typical": 19,
+  "top_share": 0.57,
+  "paid_share": 1.0,
+  "score": 8.2,
+  "blocked": null,
+  "examples": [
+   "automation_craft/facebook-ads-library-scraper",
+   "beyondops/tiktok-ad-library-scraper",
+   "bovi/meta-ads-library-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:jobs ch": {
+  "id": "apify:jobs ch",
+  "source": "apify",
+  "name": "jobs ch",
+  "actors": 11,
+  "users30": 184,
+  "typical": 11.5,
+  "top_share": 0.29,
+  "paid_share": 1.0,
+  "score": 8.19,
+  "blocked": null,
+  "examples": [
+   "santamaria-automations/jobs-ch-scraper",
+   "lexis-solutions/jobs-ch-scraper",
+   "unfenced-group/jobs-ch-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:buy pg": {
+  "id": "apify:buy pg",
+  "source": "apify",
+  "name": "buy pg",
+  "actors": 5,
+  "users30": 99,
+  "typical": 15.0,
+  "top_share": 0.45,
+  "paid_share": 1.0,
+  "score": 8.18,
+  "blocked": null,
+  "examples": [
+   "memo23/99acres-property-scraper",
+   "thirdwatch/acres99-scraper",
+   "memo23/nobroker-property-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:keyword views": {
+  "id": "apify:keyword views",
+  "source": "apify",
+  "name": "keyword views",
+  "actors": 3,
+  "users30": 291,
+  "typical": 34.5,
+  "top_share": 0.76,
+  "paid_share": 1.0,
+  "score": 8.18,
+  "blocked": null,
+  "examples": [
+   "neverempty/facebook-videos-keyword-search",
+   "apimy/tiktok-search-scraper",
+   "dz_omar/youtube-shorts-trend-finder"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:tracks playlists": {
+  "id": "apify:tracks playlists",
+  "source": "apify",
+  "name": "tracks playlists",
+  "actors": 4,
+  "users30": 65,
+  "typical": 14,
+  "top_share": 0.42,
+  "paid_share": 1.0,
+  "score": 8.18,
+  "blocked": null,
+  "examples": [
+   "epicscrapers/spotify-scraper",
+   "fetch_cat/soundcloud-tracks-search-scraper",
+   "khadinakbar/spotify-all-in-one-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:listings agencies": {
+  "id": "apify:listings agencies",
+  "source": "apify",
+  "name": "listings agencies",
+  "actors": 7,
+  "users30": 314,
+  "typical": 22.5,
+  "top_share": 0.64,
+  "paid_share": 1.0,
+  "score": 8.17,
+  "blocked": null,
+  "examples": [
+   "memo23/immobiliare-scraper",
+   "memo23/fotocasa-scraper",
+   "memo23/sreality-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:tiktok shop": {
+  "id": "apify:tiktok shop",
+  "source": "apify",
+  "name": "tiktok shop",
+  "actors": 117,
+  "users30": 5087,
+  "typical": 10.0,
+  "top_share": 0.17,
+  "paid_share": 0.98,
+  "score": 8.15,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "lergassy/tiktok-shop-top-products-scraper",
+   "pro100chok/tiktok-shop-scraper-usage",
+   "pratikdani/tiktok-shop-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:hotel rates": {
+  "id": "apify:hotel rates",
+  "source": "apify",
+  "name": "hotel rates",
+  "actors": 6,
+  "users30": 93,
+  "typical": 12,
+  "top_share": 0.32,
+  "paid_share": 1.0,
+  "score": 8.13,
+  "blocked": null,
+  "examples": [
+   "xtracto/agoda-hotels-scraper",
+   "scrapercompany/booking-hotel-rates-scraper",
+   "mu0i/hotel-rates-award-points"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:companies investors": {
+  "id": "apify:companies investors",
+  "source": "apify",
+  "name": "companies investors",
+  "actors": 4,
+  "users30": 76,
+  "typical": 14,
+  "top_share": 0.42,
+  "paid_share": 1.0,
+  "score": 8.11,
+  "blocked": null,
+  "examples": [
+   "memo23/pitchbook-scraper",
+   "silentflow/dealroom-scraper-ppe",
+   "pnda/pitchbook-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:people reverse": {
+  "id": "apify:people reverse",
+  "source": "apify",
+  "name": "people reverse",
+  "actors": 5,
+  "users30": 105,
+  "typical": 13.5,
+  "top_share": 0.4,
+  "paid_share": 1.0,
+  "score": 8.1,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "jungle_synthesizer/truepeoplesearch-people-search-scraper",
+   "intelscrape/truepeoplesearch-scraper",
+   "jungle_synthesizer/fastpeoplesearch-people-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:tiktok trends": {
+  "id": "apify:tiktok trends",
+  "source": "apify",
+  "name": "tiktok trends",
+  "actors": 11,
+  "users30": 1514,
+  "typical": 19.5,
+  "top_share": 0.58,
+  "paid_share": 1.0,
+  "score": 8.1,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "data_xplorer/tiktok-trends",
+   "automation-lab/tiktok-trends-scraper",
+   "hyperbach/tiktok-creative-center-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:linkedin employees": {
+  "id": "apify:linkedin employees",
+  "source": "apify",
+  "name": "linkedin employees",
+  "actors": 4,
+  "users30": 65,
+  "typical": 15,
+  "top_share": 0.46,
+  "paid_share": 1.0,
+  "score": 8.08,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "caprolok/linkedin-employees-scraper",
+   "blueskyscraper/linkedin-employees-finder",
+   "steadyfetch/linkedin-company-employees-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:shopee ratings": {
+  "id": "apify:shopee ratings",
+  "source": "apify",
+  "name": "shopee ratings",
+  "actors": 4,
+  "users30": 196,
+  "typical": 15,
+  "top_share": 0.46,
+  "paid_share": 1.0,
+  "score": 8.04,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "memo23/shopee-reviews-scraper",
+   "themineworks/shopee-reviews-scraper",
+   "scrapewise/shopee-reviews-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:linkedin sales": {
+  "id": "apify:linkedin sales",
+  "source": "apify",
+  "name": "linkedin sales",
+  "actors": 18,
+  "users30": 2014,
+  "typical": 11,
+  "top_share": 0.28,
+  "paid_share": 1.0,
+  "score": 7.97,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "freshdata/linkedin-sales-navigator-scraper",
+   "bestscrapers/linkedin-sales-navigator-scraper",
+   "bestscrapers/linkedin-sales-account-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:price stock": {
+  "id": "apify:price stock",
+  "source": "apify",
+  "name": "price stock",
+  "actors": 18,
+  "users30": 176,
+  "typical": 9,
+  "top_share": 0.12,
+  "paid_share": 1.0,
+  "score": 7.93,
+  "blocked": null,
+  "examples": [
+   "usefulapi/shopify-products",
+   "battery/naver-smartstore-product-info",
+   "zinin/verkkokauppa-product-facts"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:ads repository": {
+  "id": "apify:ads repository",
+  "source": "apify",
+  "name": "ads repository",
+  "actors": 5,
+  "users30": 74,
+  "typical": 13.0,
+  "top_share": 0.39,
+  "paid_share": 1.0,
+  "score": 7.91,
+  "blocked": null,
+  "examples": [
+   "lexxer/x-ads-repository-monitor",
+   "aboo.script/ads-x-scraper",
+   "rastriq/x-ads-repository-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:reels text": {
+  "id": "apify:reels text",
+  "source": "apify",
+  "name": "reels text",
+  "actors": 13,
+  "users30": 549,
+  "typical": 13.0,
+  "top_share": 0.39,
+  "paid_share": 1.0,
+  "score": 7.89,
+  "blocked": null,
+  "examples": [
+   "memo23/facebook-video-transcript-scraper",
+   "memo23/instagram-reel-transcript-scraper",
+   "steadyfetch/instagram-keyword-reels-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:moz domain": {
+  "id": "apify:moz domain",
+  "source": "apify",
+  "name": "moz domain",
+  "actors": 6,
+  "users30": 119,
+  "typical": 14,
+  "top_share": 0.44,
+  "paid_share": 1.0,
+  "score": 7.88,
+  "blocked": null,
+  "examples": [
+   "memo23/moz-scraper",
+   "topapi/moz-domain-authority-scraper",
+   "getascraper/moz-scraper"
+  ],
+  "first_seen": "2026-12-24T08:35:13+00:00",
+  "verdict": null
+ },
+ "apify:username osint": {
+  "id": "apify:username osint",
+  "source": "apify",
+  "name": "username osint",
+  "actors": 10,
+  "users30": 270,
+  "typical": 14,
+  "top_share": 0.44,
+  "paid_share": 1.0,
+  "score": 7.88,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "ntriqpro/maigret-actor",
+   "automation-lab/username-checker",
+   "dev00/email-username-osint-intelligence-api-700-platforms"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:linkedin experience": {
+  "id": "apify:linkedin experience",
+  "source": "apify",
+  "name": "linkedin experience",
+  "actors": 3,
+  "users30": 78,
+  "typical": 17.5,
+  "top_share": 0.55,
+  "paid_share": 1.0,
+  "score": 7.85,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "automation-lab/linkedin-profile-scraper",
+   "apivault_labs/linkedin-profile-scraper-no-cookies",
+   "neuralverge/neuralverge-linkedin-person"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:irishjobs ie": {
+  "id": "apify:irishjobs ie",
+  "source": "apify",
+  "name": "irishjobs ie",
+  "actors": 4,
+  "users30": 98,
+  "typical": 16,
+  "top_share": 0.51,
+  "paid_share": 1.0,
+  "score": 7.84,
+  "blocked": null,
+  "examples": [
+   "blackfalcondata/irishjobs-scraper",
+   "getascraper/ireland-jobs-feed",
+   "memo23/irishjobs-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:jobs feed": {
+  "id": "apify:jobs feed",
+  "source": "apify",
+  "name": "jobs feed",
+  "actors": 15,
+  "users30": 711,
+  "typical": 18.0,
+  "top_share": 0.54,
+  "paid_share": 0.93,
+  "score": 7.8,
+  "blocked": null,
+  "examples": [
+   "getascraper/india-job-inventory-feed",
+   "getascraper/apna-co-scraper",
+   "titian_fluorite/shine-jobs-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:reverse image": {
+  "id": "apify:reverse image",
+  "source": "apify",
+  "name": "reverse image",
+  "actors": 24,
+  "users30": 1548,
+  "typical": 10,
+  "top_share": 0.22,
+  "paid_share": 1.0,
+  "score": 7.79,
+  "blocked": null,
+  "examples": [
+   "s-r/google-lens",
+   "johnvc/google-lens-api",
+   "borderline/google-lens"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:image text": {
+  "id": "apify:image text",
+  "source": "apify",
+  "name": "image text",
+  "actors": 16,
+  "users30": 748,
+  "typical": 12,
+  "top_share": 0.35,
+  "paid_share": 1.0,
+  "score": 7.78,
+  "blocked": null,
+  "examples": [
+   "steadydata/image-ocr-text",
+   "zenomastro/image-ocr-text-extractor",
+   "gochujang/image-ocr-extractor"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:yandex market": {
+  "id": "apify:yandex market",
+  "source": "apify",
+  "name": "yandex market",
+  "actors": 13,
+  "users30": 402,
+  "typical": 12.5,
+  "top_share": 0.38,
+  "paid_share": 1.0,
+  "score": 7.74,
+  "blocked": null,
+  "examples": [
+   "apt_marble/yandex-market-search-price-scraper",
+   "zen-studio/yandex-market-scraper-parser",
+   "fetch_cat/yandex-market-products-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:price tracking": {
+  "id": "apify:price tracking",
+  "source": "apify",
+  "name": "price tracking",
+  "actors": 5,
+  "users30": 105,
+  "typical": 14.5,
+  "top_share": 0.47,
+  "paid_share": 1.0,
+  "score": 7.73,
+  "blocked": null,
+  "examples": [
+   "kazkn/vinted-smart-scraper",
+   "dltik/pige-immo-fr-scraper",
+   "memo23/facebook-marketplace-status-check"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:spain real": {
+  "id": "apify:spain real",
+  "source": "apify",
+  "name": "spain real",
+  "actors": 6,
+  "users30": 130,
+  "typical": 12,
+  "top_share": 0.36,
+  "paid_share": 1.0,
+  "score": 7.66,
+  "blocked": null,
+  "examples": [
+   "trev0n/habitaclia-com-spain-scraper",
+   "memo23/fotocasa-scraper",
+   "logiover/pisos-com-property-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:name company": {
+  "id": "apify:name company",
+  "source": "apify",
+  "name": "name company",
+  "actors": 13,
+  "users30": 396,
+  "typical": 10.0,
+  "top_share": 0.23,
+  "paid_share": 1.0,
+  "score": 7.65,
+  "blocked": null,
+  "examples": [
+   "b2bsearch/reverse-email-lookup",
+   "parvenu/email-enrichment",
+   "b2bsearch/name-to-profile"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:moq image": {
+  "id": "apify:moq image",
+  "source": "apify",
+  "name": "moq image",
+  "actors": 3,
+  "users30": 127,
+  "typical": 22.0,
+  "top_share": 0.65,
+  "paid_share": 1.0,
+  "score": 7.62,
+  "blocked": null,
+  "examples": [
+   "hyperbach/1688-products-scraper",
+   "piotrv1001/1688-listings-scraper",
+   "scrapewise/alibaba-com-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:coupang products": {
+  "id": "apify:coupang products",
+  "source": "apify",
+  "name": "coupang products",
+  "actors": 6,
+  "users30": 172,
+  "typical": 17,
+  "top_share": 0.55,
+  "paid_share": 1.0,
+  "score": 7.61,
+  "blocked": null,
+  "examples": [
+   "zen-studio/coupang-search-scraper",
+   "omkar-cloud/coupang-scraper",
+   "hyperbach/coupang-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:posts video": {
+  "id": "apify:posts video",
+  "source": "apify",
+  "name": "posts video",
+  "actors": 4,
+  "users30": 120,
+  "typical": 16,
+  "top_share": 0.53,
+  "paid_share": 1.0,
+  "score": 7.6,
+  "blocked": null,
+  "examples": [
+   "scrapingmonkey/tiktok-scraper",
+   "unseenuser/TikTok-posts",
+   "logiover/instagram-media-downloader"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:ratings text": {
+  "id": "apify:ratings text",
+  "source": "apify",
+  "name": "ratings text",
+  "actors": 13,
+  "users30": 280,
+  "typical": 10.5,
+  "top_share": 0.28,
+  "paid_share": 1.0,
+  "score": 7.58,
+  "blocked": null,
+  "examples": [
+   "factden/expedia-hotel-reviews-scraper",
+   "memo23/booking-reviews-scraper",
+   "thirdwatch/amazon-reviews-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:home depot": {
+  "id": "apify:home depot",
+  "source": "apify",
+  "name": "home depot",
+  "actors": 19,
+  "users30": 366,
+  "typical": 10.5,
+  "top_share": 0.28,
+  "paid_share": 1.0,
+  "score": 7.57,
+  "blocked": null,
+  "examples": [
+   "s_actors/home-depot-scraper",
+   "sian.agency/home-depot-product-scraper",
+   "khadinakbar/home-depot-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:keyword volume": {
+  "id": "apify:keyword volume",
+  "source": "apify",
+  "name": "keyword volume",
+  "actors": 36,
+  "users30": 4035,
+  "typical": 11,
+  "top_share": 0.31,
+  "paid_share": 1.0,
+  "score": 7.57,
+  "blocked": null,
+  "examples": [
+   "memo23/keyword-metrics",
+   "aitorsm/keyword-volume",
+   "steadyfetch/keyword-search-volume-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:followers following": {
+  "id": "apify:followers following",
+  "source": "apify",
+  "name": "followers following",
+  "actors": 49,
+  "users30": 4709,
+  "typical": 13.0,
+  "top_share": 0.42,
+  "paid_share": 1.0,
+  "score": 7.55,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "scraping_solutions/instagram-scraper-followers-following-no-cookies",
+   "apify/instagram-followers-following-scraper",
+   "apify/facebook-followers-following-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:registro imprese": {
+  "id": "apify:registro imprese",
+  "source": "apify",
+  "name": "registro imprese",
+  "actors": 6,
+  "users30": 67,
+  "typical": 11,
+  "top_share": 0.31,
+  "paid_share": 1.0,
+  "score": 7.55,
+  "blocked": null,
+  "examples": [
+   "scrapersdelight/it-company-pec-scraper",
+   "memo23/italy-company-registry-scraper",
+   "jungle_synthesizer/italy-registroimprese-bilanci-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:pg commercial": {
+  "id": "apify:pg commercial",
+  "source": "apify",
+  "name": "pg commercial",
+  "actors": 4,
+  "users30": 85,
+  "typical": 16,
+  "top_share": 0.53,
+  "paid_share": 1.0,
+  "score": 7.53,
+  "blocked": null,
+  "examples": [
+   "memo23/99acres-property-scraper",
+   "thirdwatch/acres99-scraper",
+   "memo23/nobroker-property-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:audio transcription": {
+  "id": "apify:audio transcription",
+  "source": "apify",
+  "name": "audio transcription",
+  "actors": 8,
+  "users30": 556,
+  "typical": 27,
+  "top_share": 0.68,
+  "paid_share": 0.88,
+  "score": 7.52,
+  "blocked": null,
+  "examples": [
+   "tidytools/audio-transcriber",
+   "kaz_kakyo/audio-transcriber",
+   "pnda/speech-to-text"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:insights lighthouse": {
+  "id": "apify:insights lighthouse",
+  "source": "apify",
+  "name": "insights lighthouse",
+  "actors": 3,
+  "users30": 96,
+  "typical": 19.0,
+  "top_share": 0.6,
+  "paid_share": 1.0,
+  "score": 7.52,
+  "blocked": null,
+  "examples": [
+   "rod_analytics/lighthouse-audit",
+   "zinin/google-pagespeed-insights-bulk-auditor",
+   "dev00/Google-PageSpeed-Insights-api"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:time trending": {
+  "id": "apify:time trending",
+  "source": "apify",
+  "name": "time trending",
+  "actors": 3,
+  "users30": 64,
+  "typical": 15.5,
+  "top_share": 0.52,
+  "paid_share": 1.0,
+  "score": 7.51,
+  "blocked": null,
+  "examples": [
+   "vnx0/google-trends-scraper",
+   "zen-studio/douyin-hot-search-scraper",
+   "memo23/google-trends-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:social blade": {
+  "id": "apify:social blade",
+  "source": "apify",
+  "name": "social blade",
+  "actors": 8,
+  "users30": 175,
+  "typical": 12,
+  "top_share": 0.38,
+  "paid_share": 1.0,
+  "score": 7.47,
+  "blocked": null,
+  "examples": [
+   "rl1987/social-blade-lookup",
+   "radeance/socialblade-api",
+   "dami_studio/socialblade-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:posts keyword": {
+  "id": "apify:posts keyword",
+  "source": "apify",
+  "name": "posts keyword",
+  "actors": 31,
+  "users30": 3391,
+  "typical": 13.5,
+  "top_share": 0.45,
+  "paid_share": 1.0,
+  "score": 7.45,
+  "blocked": null,
+  "examples": [
+   "topapi/facebook-search-posts-scraper",
+   "seemuapps/instagram-keyword-posts-scraper",
+   "scrapersdelight/reddit-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:skip trace": {
+  "id": "apify:skip trace",
+  "source": "apify",
+  "name": "skip trace",
+  "actors": 16,
+  "users30": 1243,
+  "typical": 15,
+  "top_share": 0.5,
+  "paid_share": 1.0,
+  "score": 7.45,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "one-api/skip-trace",
+   "thermostatic/skiptrace",
+   "clearpath/skip-trace-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:validator smtp": {
+  "id": "apify:validator smtp",
+  "source": "apify",
+  "name": "validator smtp",
+  "actors": 4,
+  "users30": 112,
+  "typical": 17,
+  "top_share": 0.56,
+  "paid_share": 1.0,
+  "score": 7.44,
+  "blocked": null,
+  "examples": [
+   "memo23/email-verifier",
+   "devil_port369-owner/email-verifier",
+   "zaiq/email-verifier"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:lever workday": {
+  "id": "apify:lever workday",
+  "source": "apify",
+  "name": "lever workday",
+  "actors": 3,
+  "users30": 211,
+  "typical": 28.0,
+  "top_share": 0.73,
+  "paid_share": 1.0,
+  "score": 7.43,
+  "blocked": null,
+  "examples": [
+   "cleanrowdata/fresh-jobs-index",
+   "memo23/career-site-ats-jobs-api",
+   "om_kh/ats-jobs-api"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:posts groups": {
+  "id": "apify:posts groups",
+  "source": "apify",
+  "name": "posts groups",
+  "actors": 4,
+  "users30": 63,
+  "typical": 13,
+  "top_share": 0.43,
+  "paid_share": 1.0,
+  "score": 7.43,
+  "blocked": null,
+  "examples": [
+   "scrapysocial/facebook-scraper",
+   "a.actors/facebook-posts-scraper",
+   "pnda/facebook-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:find accounts": {
+  "id": "apify:find accounts",
+  "source": "apify",
+  "name": "find accounts",
+  "actors": 9,
+  "users30": 306,
+  "typical": 13.5,
+  "top_share": 0.45,
+  "paid_share": 1.0,
+  "score": 7.41,
+  "blocked": null,
+  "examples": [
+   "s-r/apifyosintemail",
+   "scrapesage/holehe-scraper",
+   "vero-api/phone-osint"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:traffic keywords": {
+  "id": "apify:traffic keywords",
+  "source": "apify",
+  "name": "traffic keywords",
+  "actors": 4,
+  "users30": 991,
+  "typical": 48,
+  "top_share": 0.85,
+  "paid_share": 1.0,
+  "score": 7.41,
+  "blocked": null,
+  "examples": [
+   "trakk/ahrefs-seo-scraper",
+   "agentx/similarweb-pro-scraper",
+   "blueskyscraper/semrush-domain-overview"
+  ],
+  "first_seen": "2026-12-24T08:35:13+00:00",
+  "verdict": null
+ },
+ "apify:sellers packages": {
+  "id": "apify:sellers packages",
+  "source": "apify",
+  "name": "sellers packages",
+  "actors": 3,
+  "users30": 169,
+  "typical": 25.0,
+  "top_share": 0.7,
+  "paid_share": 1.0,
+  "score": 7.4,
+  "blocked": null,
+  "examples": [
+   "memo23/fiverr-scraper",
+   "blackfalcondata/fiverr-scraper",
+   "parsebird/fiverr-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:shopee products": {
+  "id": "apify:shopee products",
+  "source": "apify",
+  "name": "shopee products",
+  "actors": 5,
+  "users30": 1320,
+  "typical": 20.5,
+  "top_share": 0.64,
+  "paid_share": 1.0,
+  "score": 7.39,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "cliqtomedia/shopee-scraper",
+   "memo23/shopee-scraper",
+   "khadinakbar/shopee-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:trends regions": {
+  "id": "apify:trends regions",
+  "source": "apify",
+  "name": "trends regions",
+  "actors": 3,
+  "users30": 137,
+  "typical": 22.5,
+  "top_share": 0.67,
+  "paid_share": 1.0,
+  "score": 7.39,
+  "blocked": null,
+  "examples": [
+   "cheapapi/yandex-wordstat-keyword-tool",
+   "eurasia-data/yandex-wordstat",
+   "clean-fetch/google-trends-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:instagram following": {
+  "id": "apify:instagram following",
+  "source": "apify",
+  "name": "instagram following",
+  "actors": 22,
+  "users30": 1102,
+  "typical": 12,
+  "top_share": 0.38,
+  "paid_share": 1.0,
+  "score": 7.38,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "datadoping/instagram-following-scraper",
+   "publicsignallabs/instagram-following",
+   "louisdeconinck/instagram-following-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:text hooks": {
+  "id": "apify:text hooks",
+  "source": "apify",
+  "name": "text hooks",
+  "actors": 3,
+  "users30": 98,
+  "typical": 19.0,
+  "top_share": 0.61,
+  "paid_share": 1.0,
+  "score": 7.37,
+  "blocked": null,
+  "examples": [
+   "memo23/instagram-transcript-scraper",
+   "lergassy/instagram-reels-transcript-scraper",
+   "pikoulas/instagram-transcripts"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:text ocr": {
+  "id": "apify:text ocr",
+  "source": "apify",
+  "name": "text ocr",
+  "actors": 10,
+  "users30": 676,
+  "typical": 12,
+  "top_share": 0.39,
+  "paid_share": 1.0,
+  "score": 7.33,
+  "blocked": null,
+  "examples": [
+   "steadydata/image-ocr-text",
+   "zenomastro/image-ocr-text-extractor",
+   "rainminer/instagram-post-text-extractor"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:apps phones": {
+  "id": "apify:apps phones",
+  "source": "apify",
+  "name": "apps phones",
+  "actors": 3,
+  "users30": 207,
+  "typical": 27.5,
+  "top_share": 0.73,
+  "paid_share": 1.0,
+  "score": 7.31,
+  "blocked": null,
+  "examples": [
+   "clearpath/shopify-store-leads",
+   "apivault_labs/shopify-store-analyzer",
+   "shoplist/shopify-store-leads"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:library linkedin": {
+  "id": "apify:library linkedin",
+  "source": "apify",
+  "name": "library linkedin",
+  "actors": 3,
+  "users30": 151,
+  "typical": 23.5,
+  "top_share": 0.69,
+  "paid_share": 1.0,
+  "score": 7.31,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "alexmorain/linkedin-ad-library-scraper",
+   "s-r/linkedin-ads-library",
+   "jy-labs/linkedin-ad-library-multi-search-scraper"
+  ],
+  "first_seen": "2026-12-24T08:35:13+00:00",
+  "verdict": null
+ },
+ "apify:eu ads": {
+  "id": "apify:eu ads",
+  "source": "apify",
+  "name": "eu ads",
+  "actors": 5,
+  "users30": 89,
+  "typical": 12.5,
+  "top_share": 0.42,
+  "paid_share": 1.0,
+  "score": 7.3,
+  "blocked": null,
+  "examples": [
+   "lergassy/tiktok-ads-library-scraper",
+   "aurelix/tiktok-ads-library-scraper",
+   "automation_craft/tiktok-ads-library-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:linkedin people": {
+  "id": "apify:linkedin people",
+  "source": "apify",
+  "name": "linkedin people",
+  "actors": 35,
+  "users30": 1698,
+  "typical": 10.0,
+  "top_share": 0.25,
+  "paid_share": 0.97,
+  "score": 7.3,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "memo23/linkedin-people-search",
+   "automly/linkedin-people-search-scraper",
+   "b2bsearch/people-database-search"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:rednote xiaohongshu": {
+  "id": "apify:rednote xiaohongshu",
+  "source": "apify",
+  "name": "rednote xiaohongshu",
+  "actors": 35,
+  "users30": 3077,
+  "typical": 10.0,
+  "top_share": 0.27,
+  "paid_share": 1.0,
+  "score": 7.28,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "zen-studio/rednote-search-scraper",
+   "atomus/xiaohongshu-scraper",
+   "zhorex/rednote-xiaohongshu-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:instagram youtube": {
+  "id": "apify:instagram youtube",
+  "source": "apify",
+  "name": "instagram youtube",
+  "actors": 3,
+  "users30": 62,
+  "typical": 15.0,
+  "top_share": 0.52,
+  "paid_share": 1.0,
+  "score": 7.26,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "pomlabs/video-downloader",
+   "scrape-lads/video-transcript-scraper",
+   "mambalabs/creator-finder"
+  ],
+  "first_seen": "2026-12-24T08:35:13+00:00",
+  "verdict": null
+ },
+ "apify:uae property": {
+  "id": "apify:uae property",
+  "source": "apify",
+  "name": "uae property",
+  "actors": 5,
+  "users30": 171,
+  "typical": 17.0,
+  "top_share": 0.57,
+  "paid_share": 1.0,
+  "score": 7.26,
+  "blocked": null,
+  "examples": [
+   "memo23/apify-bayut-scraper",
+   "blackfalcondata/bayut-scraper",
+   "logiover/dubizzle-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:merge dedup": {
+  "id": "apify:merge dedup",
+  "source": "apify",
+  "name": "merge dedup",
+  "actors": 6,
+  "users30": 724,
+  "typical": 40,
+  "top_share": 0.78,
+  "paid_share": 0.83,
+  "score": 7.23,
+  "blocked": null,
+  "examples": [
+   "lukaskrivka/dedup-datasets-limited-permissions",
+   "gazidev/dataset-filter-transform",
+   "saliga/dataset-merge-dedupe"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:businesses sale": {
+  "id": "apify:businesses sale",
+  "source": "apify",
+  "name": "businesses sale",
+  "actors": 12,
+  "users30": 181,
+  "typical": 9,
+  "top_share": 0.2,
+  "paid_share": 1.0,
+  "score": 7.21,
+  "blocked": null,
+  "examples": [
+   "scrapesage/bizbuysell-scraper",
+   "memo23/bizquest-scraper",
+   "abotapi/bizbuysell-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:depop listings": {
+  "id": "apify:depop listings",
+  "source": "apify",
+  "name": "depop listings",
+  "actors": 5,
+  "users30": 80,
+  "typical": 12.0,
+  "top_share": 0.4,
+  "paid_share": 1.0,
+  "score": 7.2,
+  "blocked": null,
+  "examples": [
+   "abotapi/depop-scraper",
+   "piotrv1001/depop-listings-scraper",
+   "topapi/depop-scraper"
+  ],
+  "first_seen": "2026-12-24T08:35:13+00:00",
+  "verdict": null
+ },
+ "apify:ads ad": {
+  "id": "apify:ads ad",
+  "source": "apify",
+  "name": "ads ad",
+  "actors": 9,
+  "users30": 489,
+  "typical": 17.5,
+  "top_share": 0.59,
+  "paid_share": 1.0,
+  "score": 7.19,
+  "blocked": null,
+  "examples": [
+   "memo23/linkedin-ads-scraper",
+   "dz_omar/facebook-ads-scraper-pro",
+   "memo23/tiktok-ads-scraper-cheerio"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:posts company": {
+  "id": "apify:posts company",
+  "source": "apify",
+  "name": "posts company",
+  "actors": 4,
+  "users30": 164,
+  "typical": 21,
+  "top_share": 0.66,
+  "paid_share": 1.0,
+  "score": 7.17,
+  "blocked": null,
+  "examples": [
+   "memo23/linkedin-posts-scraper",
+   "lergassy/linkedin-posts-scraper",
+   "innolabs/linkedin-posts-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:reverse lookup": {
+  "id": "apify:reverse lookup",
+  "source": "apify",
+  "name": "reverse lookup",
+  "actors": 17,
+  "users30": 655,
+  "typical": 10.0,
+  "top_share": 0.28,
+  "paid_share": 1.0,
+  "score": 7.16,
+  "blocked": null,
+  "examples": [
+   "oday/mawsool-email-linkedin-lookup",
+   "ntriqpro/email-osint-search",
+   "neuralverge/neuralverge-email-enrichment"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:date range": {
+  "id": "apify:date range",
+  "source": "apify",
+  "name": "date range",
+  "actors": 7,
+  "users30": 171,
+  "typical": 13.5,
+  "top_share": 0.47,
+  "paid_share": 1.0,
+  "score": 7.11,
+  "blocked": null,
+  "examples": [
+   "zen-studio/weibo-search-scraper",
+   "delicious_zebu/advanced-x-twitter-profile-scraper",
+   "lurkapi/google-maps-reviews-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:luma event": {
+  "id": "apify:luma event",
+  "source": "apify",
+  "name": "luma event",
+  "actors": 4,
+  "users30": 156,
+  "typical": 19,
+  "top_share": 0.63,
+  "paid_share": 1.0,
+  "score": 7.06,
+  "blocked": null,
+  "examples": [
+   "solidcode/luma-scraper",
+   "haketa/luma-event-scraper",
+   "matyascimbulka/luma-event-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:stock sellers": {
+  "id": "apify:stock sellers",
+  "source": "apify",
+  "name": "stock sellers",
+  "actors": 7,
+  "users30": 221,
+  "typical": 11.0,
+  "top_share": 0.37,
+  "paid_share": 1.0,
+  "score": 6.97,
+  "blocked": null,
+  "examples": [
+   "topapi/naver-shopping-scraper",
+   "abotapi/coupang-scraper",
+   "zen-studio/tiktok-shop-product-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:geo grid": {
+  "id": "apify:geo grid",
+  "source": "apify",
+  "name": "geo grid",
+  "actors": 3,
+  "users30": 65,
+  "typical": 15.0,
+  "top_share": 0.54,
+  "paid_share": 1.0,
+  "score": 6.92,
+  "blocked": null,
+  "examples": [
+   "crashlattice57/geo-grid-rank-tracker",
+   "steadyscrape/google-maps-rank-tracker",
+   "aurelix/google-maps-rank-tracker"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:grid local": {
+  "id": "apify:grid local",
+  "source": "apify",
+  "name": "grid local",
+  "actors": 3,
+  "users30": 65,
+  "typical": 15.0,
+  "top_share": 0.54,
+  "paid_share": 1.0,
+  "score": 6.92,
+  "blocked": null,
+  "examples": [
+   "crashlattice57/geo-grid-rank-tracker",
+   "steadyscrape/google-maps-rank-tracker",
+   "aurelix/google-maps-rank-tracker"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:keyword posts": {
+  "id": "apify:keyword posts",
+  "source": "apify",
+  "name": "keyword posts",
+  "actors": 14,
+  "users30": 1387,
+  "typical": 19,
+  "top_share": 0.64,
+  "paid_share": 1.0,
+  "score": 6.92,
+  "blocked": null,
+  "examples": [
+   "seemuapps/instagram-keyword-posts-scraper",
+   "data-slayer/instagram-keyword-posts-scraper",
+   "automation_craft/facebook-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:shop products": {
+  "id": "apify:shop products",
+  "source": "apify",
+  "name": "shop products",
+  "actors": 38,
+  "users30": 1788,
+  "typical": 9,
+  "top_share": 0.23,
+  "paid_share": 1.0,
+  "score": 6.9,
+  "blocked": null,
+  "examples": [
+   "pro100chok/tiktok-shop-scraper-usage",
+   "pratikdani/tiktok-shop-search-scraper",
+   "harshmaur/tiktok-shop-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:verifier mx": {
+  "id": "apify:verifier mx",
+  "source": "apify",
+  "name": "verifier mx",
+  "actors": 4,
+  "users30": 98,
+  "typical": 13,
+  "top_share": 0.47,
+  "paid_share": 1.0,
+  "score": 6.9,
+  "blocked": null,
+  "examples": [
+   "ryanclinton/bulk-email-verifier",
+   "apimy/bulk-email-verifier",
+   "lergassy/bulk-email-verifier"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:audit core": {
+  "id": "apify:audit core",
+  "source": "apify",
+  "name": "audit core",
+  "actors": 3,
+  "users30": 61,
+  "typical": 14.5,
+  "top_share": 0.52,
+  "paid_share": 1.0,
+  "score": 6.89,
+  "blocked": null,
+  "examples": [
+   "tidytools/seo-audit-crawler",
+   "neverempty/pagespeed-lighthouse-audit",
+   "manageable_gully/lighthouse-bulk-audit"
+  ],
+  "first_seen": "2026-12-24T08:35:13+00:00",
+  "verdict": null
+ },
+ "apify:bilibili video": {
+  "id": "apify:bilibili video",
+  "source": "apify",
+  "name": "bilibili video",
+  "actors": 11,
+  "users30": 112,
+  "typical": 9.0,
+  "top_share": 0.16,
+  "paid_share": 0.91,
+  "score": 6.87,
+  "blocked": null,
+  "examples": [
+   "atomus/bilibili-scraper",
+   "blueskyscraper/bilibili-video-scraper",
+   "socialdatax/socialdatax-bilibili-data-api"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:price sellers": {
+  "id": "apify:price sellers",
+  "source": "apify",
+  "name": "price sellers",
+  "actors": 3,
+  "users30": 410,
+  "typical": 37.5,
+  "top_share": 0.82,
+  "paid_share": 1.0,
+  "score": 6.86,
+  "blocked": null,
+  "examples": [
+   "piotrv1001/aliexpress-listings-scraper",
+   "blueskyscraper/ozon-scraper",
+   "flarewow/allegro-ean-price-tracker"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:salaries jobs": {
+  "id": "apify:salaries jobs",
+  "source": "apify",
+  "name": "salaries jobs",
+  "actors": 5,
+  "users30": 217,
+  "typical": 19.0,
+  "top_share": 0.64,
+  "paid_share": 1.0,
+  "score": 6.83,
+  "blocked": null,
+  "examples": [
+   "memo23/apify-indeed-reviews-ppr",
+   "automation-lab/mycareersfuture-singapore-jobs-scraper",
+   "memo23/kununu-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:places phones": {
+  "id": "apify:places phones",
+  "source": "apify",
+  "name": "places phones",
+  "actors": 10,
+  "users30": 118,
+  "typical": 9,
+  "top_share": 0.25,
+  "paid_share": 1.0,
+  "score": 6.79,
+  "blocked": null,
+  "examples": [
+   "apimy/google-maps-leads-scraper",
+   "silentflow/tencent-scraper",
+   "lergassy/2gis-places-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:instagram comment": {
+  "id": "apify:instagram comment",
+  "source": "apify",
+  "name": "instagram comment",
+  "actors": 11,
+  "users30": 127,
+  "typical": 8.5,
+  "top_share": 0.2,
+  "paid_share": 1.0,
+  "score": 6.76,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "dead00/instagram-comment-bot",
+   "futurizerush/instagram-comment-scraper",
+   "dz_omar/instagram-comment-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:posts vkontakte": {
+  "id": "apify:posts vkontakte",
+  "source": "apify",
+  "name": "posts vkontakte",
+  "actors": 3,
+  "users30": 96,
+  "typical": 18.0,
+  "top_share": 0.62,
+  "paid_share": 1.0,
+  "score": 6.75,
+  "blocked": null,
+  "examples": [
+   "automation-lab/vk-posts-scraper",
+   "solidrows/vk-posts-scraper",
+   "whoareyouanas/vk-posts-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:secretary state": {
+  "id": "apify:secretary state",
+  "source": "apify",
+  "name": "secretary state",
+  "actors": 12,
+  "users30": 360,
+  "typical": 11,
+  "top_share": 0.39,
+  "paid_share": 1.0,
+  "score": 6.72,
+  "blocked": null,
+  "examples": [
+   "clearpath/us-business-entity-search",
+   "shelvick/business-entity-lien-search",
+   "pink_comic/us-business-entity-search"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:instagram trending": {
+  "id": "apify:instagram trending",
+  "source": "apify",
+  "name": "instagram trending",
+  "actors": 12,
+  "users30": 499,
+  "typical": 12,
+  "top_share": 0.44,
+  "paid_share": 1.0,
+  "score": 6.71,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "s_actors/instagram-trending-audio",
+   "agentx/instagram-trending-scraper",
+   "deepmine/instagram-trending-reels"
+  ],
+  "first_seen": "2026-12-24T08:35:13+00:00",
+  "verdict": null
+ },
+ "apify:remote jobs": {
+  "id": "apify:remote jobs",
+  "source": "apify",
+  "name": "remote jobs",
+  "actors": 36,
+  "users30": 1486,
+  "typical": 8,
+  "top_share": 0.16,
+  "paid_share": 1.0,
+  "score": 6.7,
+  "blocked": null,
+  "examples": [
+   "hirebase/remote-jobs",
+   "memo23/remote-jobs-aggregator",
+   "benthepythondev/remote-jobs-aggregator"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:planner volume": {
+  "id": "apify:planner volume",
+  "source": "apify",
+  "name": "planner volume",
+  "actors": 5,
+  "users30": 99,
+  "typical": 12.5,
+  "top_share": 0.46,
+  "paid_share": 1.0,
+  "score": 6.69,
+  "blocked": null,
+  "examples": [
+   "magenta_waterwheel/bulk-keyword-planner",
+   "moggedhq/keyword-search-volume",
+   "pomlabs/keyword-search-volume"
+  ],
+  "first_seen": "2026-12-24T08:35:13+00:00",
+  "verdict": null
+ },
+ "apify:jobs linkedin": {
+  "id": "apify:jobs linkedin",
+  "source": "apify",
+  "name": "jobs linkedin",
+  "actors": 13,
+  "users30": 471,
+  "typical": 11.0,
+  "top_share": 0.39,
+  "paid_share": 1.0,
+  "score": 6.68,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "apimaestro/linkedin-jobs-scraper-api",
+   "jobspipe/jobspipe-job-search",
+   "piotrv1001/linkedin-company-jobs-scraper"
+  ],
+  "first_seen": "2026-12-24T08:35:13+00:00",
+  "verdict": null
+ },
+ "apify:linkedin verified": {
+  "id": "apify:linkedin verified",
+  "source": "apify",
+  "name": "linkedin verified",
+  "actors": 4,
+  "users30": 158,
+  "typical": 16,
+  "top_share": 0.58,
+  "paid_share": 1.0,
+  "score": 6.68,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "parvenu/email-enrichment",
+   "blueskyscraper/linkedin-profile-email-finder",
+   "memo23/linkedin-email-finder"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:foundit monster": {
+  "id": "apify:foundit monster",
+  "source": "apify",
+  "name": "foundit monster",
+  "actors": 5,
+  "users30": 292,
+  "typical": 16.5,
+  "top_share": 0.6,
+  "paid_share": 1.0,
+  "score": 6.67,
+  "blocked": null,
+  "examples": [
+   "themineworks/foundit-jobs-scraper",
+   "data_daemon/foundit-jobs-scraper",
+   "khadinakbar/foundit-jobs-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:audio text": {
+  "id": "apify:audio text",
+  "source": "apify",
+  "name": "audio text",
+  "actors": 13,
+  "users30": 1017,
+  "typical": 11.0,
+  "top_share": 0.4,
+  "paid_share": 1.0,
+  "score": 6.64,
+  "blocked": null,
+  "examples": [
+   "steadyfetch/media-transcriber",
+   "tidytools/audio-transcriber",
+   "scraping_solutions/instagram-reels-transcript-scraper-audio-to-text"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:fares calendar": {
+  "id": "apify:fares calendar",
+  "source": "apify",
+  "name": "fares calendar",
+  "actors": 3,
+  "users30": 1496,
+  "typical": 70.5,
+  "top_share": 0.91,
+  "paid_share": 1.0,
+  "score": 6.64,
+  "blocked": null,
+  "examples": [
+   "lergassy/google-flights-scraper",
+   "memo23/google-flights-scraper",
+   "laptime/google-flights-scraper"
+  ],
+  "first_seen": "2026-12-24T08:35:13+00:00",
+  "verdict": null
+ },
+ "apify:board jobs": {
+  "id": "apify:board jobs",
+  "source": "apify",
+  "name": "board jobs",
+  "actors": 5,
+  "users30": 60,
+  "typical": 11.0,
+  "top_share": 0.4,
+  "paid_share": 1.0,
+  "score": 6.6,
+  "blocked": null,
+  "examples": [
+   "oswaldocarabano/getonbrd-jobs-scraper",
+   "johnvc/greenhouse-job-board-api",
+   "spool/job-boards-scraper-api"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:instagram reels": {
+  "id": "apify:instagram reels",
+  "source": "apify",
+  "name": "instagram reels",
+  "actors": 120,
+  "users30": 17381,
+  "typical": 9,
+  "top_share": 0.27,
+  "paid_share": 1.0,
+  "score": 6.56,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "steadyfetch/instagram-reel-transcript-scraper",
+   "tubetext/instagram-reels-transcript",
+   "memo23/instagram-reels-search-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:mobile numbers": {
+  "id": "apify:mobile numbers",
+  "source": "apify",
+  "name": "mobile numbers",
+  "actors": 5,
+  "users30": 466,
+  "typical": 28.5,
+  "top_share": 0.77,
+  "paid_share": 1.0,
+  "score": 6.54,
+  "blocked": null,
+  "examples": [
+   "b2bsearch/linkedin-to-phone",
+   "b2bsearch/name-to-phone",
+   "memo23/linkedin-phone-number-finder"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:audit seo": {
+  "id": "apify:audit seo",
+  "source": "apify",
+  "name": "audit seo",
+  "actors": 3,
+  "users30": 60,
+  "typical": 14.0,
+  "top_share": 0.53,
+  "paid_share": 1.0,
+  "score": 6.53,
+  "blocked": null,
+  "examples": [
+   "tidytools/seo-audit-crawler",
+   "santhej/website-seo-audit",
+   "zhorex/domain-authority-checker"
+  ],
+  "first_seen": "2026-12-24T08:35:13+00:00",
+  "verdict": null
+ },
+ "apify:instagram keyword": {
+  "id": "apify:instagram keyword",
+  "source": "apify",
+  "name": "instagram keyword",
+  "actors": 14,
+  "users30": 1429,
+  "typical": 17,
+  "top_share": 0.62,
+  "paid_share": 1.0,
+  "score": 6.51,
+  "blocked": "rủi ro điều khoản/dữ liệu cá nhân",
+  "examples": [
+   "seemuapps/instagram-keyword-posts-scraper",
+   "scraping_solutions/instagram-boolean-search-scraper-posts-reels",
+   "data-slayer/instagram-keyword-posts-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:license lookup": {
+  "id": "apify:license lookup",
+  "source": "apify",
+  "name": "license lookup",
+  "actors": 38,
+  "users30": 276,
+  "typical": 7,
+  "top_share": 0.07,
+  "paid_share": 1.0,
+  "score": 6.49,
+  "blocked": null,
+  "examples": [
+   "scrapebench/california-contractor-license-lookup",
+   "pink_comic/cslb-contractor-license-search",
+   "scrapebench/minnesota-contractor-license-lookup"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:rewards clipping": {
+  "id": "apify:rewards clipping",
+  "source": "apify",
+  "name": "rewards clipping",
+  "actors": 3,
+  "users30": 74,
+  "typical": 15.5,
+  "top_share": 0.58,
+  "paid_share": 1.0,
+  "score": 6.49,
+  "blocked": null,
+  "examples": [
+   "tactful_anvil/whop-content-rewards-scraper",
+   "fayoussef/whop-clipping-campaigns-scraper",
+   "memo23/whop-content-rewards-scraper"
+  ],
+  "first_seen": "2026-12-24T08:35:13+00:00",
+  "verdict": null
+ },
+ "apify:twitch clips": {
+  "id": "apify:twitch clips",
+  "source": "apify",
+  "name": "twitch clips",
+  "actors": 3,
+  "users30": 79,
+  "typical": 16.0,
+  "top_share": 0.59,
+  "paid_share": 1.0,
+  "score": 6.48,
+  "blocked": null,
+  "examples": [
+   "omkar-cloud/twitch-clips-scraper",
+   "exportaire/twitch-clips-scraper",
+   "adventurous_vanity/twitch-clips-scraper"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ },
+ "apify:dedup datasets": {
+  "id": "apify:dedup datasets",
+  "source": "apify",
+  "name": "dedup datasets",
+  "actors": 4,
+  "users30": 102,
+  "typical": 12,
+  "top_share": 0.46,
+  "paid_share": 1.0,
+  "score": 6.47,
+  "blocked": null,
+  "examples": [
+   "saliga/dataset-merge-dedupe",
+   "apimy/merge-dedup-datasets",
+   "charlesmarkette/merge-deduplicate-datasets-only-new-items"
+  ],
+  "first_seen": "2026-12-24T03:54:32+00:00",
+  "verdict": null
+ }
+}

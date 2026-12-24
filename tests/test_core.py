@@ -70,7 +70,7 @@ class RankTest(unittest.TestCase):
     def test_weights_and_real_dataset(self):
         self.assertEqual(sum(WEIGHTS.values()), 100)
         ok, blocked = rank(REPO / "business/opportunities/opportunities.csv")
-        self.assertGreaterEqual(len(ok), 30)
+        self.assertGreaterEqual(len(ok + blocked), 30)
         self.assertEqual(len({o["id"] for o in ok + blocked}), len(ok + blocked))
         self.assertEqual(ok, sorted(ok, key=lambda o: (-o["score"], o["id"])))
 

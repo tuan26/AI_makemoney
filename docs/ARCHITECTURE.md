@@ -1,37 +1,60 @@
 # Kiến trúc
 
-## Hiện tại
-
 ```
-Founder ── duyệt, gửi chào hàng, giữ tài khoản và tiền
+Founder: tài khoản, KYC, nhận tiền, phê duyệt
    │
-Claude Code ── một model, nhiều vai trò theo AGENTS.md
+Phiên Claude theo lịch: đọc PLAYBOOK, thẩm định, xây, sửa
    │
-   ├── business/   cơ hội, thử nghiệm, bằng chứng
-   ├── amm/        chấm điểm, sổ cái, kiểm soát chi, báo cáo
-   ├── audit/      công cụ giao hàng cho E01
-   └── governance/ hạn mức và phê duyệt của Founder
+   ├── amm/        engine: hàng đợi, quét chợ, xét thử nghiệm, KPI, sổ cái
+   ├── state/      trạng thái bền vững trong Git
+   ├── products/   sản phẩm bán được
+   └── governance/ hạn mức, phê duyệt, kill switch
+   │
+Apify: chạy sản phẩm 24/7, giao hàng, thu tiền
 ```
 
-Trạng thái nằm trong file và Git, nên có thể tiếp tục sau khi khởi động lại mà không cần máy chủ.
+## Nền tảng tối thiểu
+
+| Thành phần | Nơi thực hiện |
+|---|---|
+| Persistent state, task queue | `state/tasks.json`, `amm/state.py`, `amm/engine.py` |
+| Scheduler | Phiên Claude theo lịch gọi `python3 -m amm tick` |
+| Opportunity database | `state/discover_apify.json`, `business/opportunities/` |
+| Experiment tracker | `state/experiments.json` |
+| Ledger, budget, approval, kill switch | `amm/core.py`, `governance/` |
+| Account registry | `state/accounts.json` |
+| Audit log | `state/audit.jsonl` |
+| Notification | `reports/LATEST.md`; Telegram nếu có cấu hình |
+
+## Chạy khi không có ai ngồi máy
+
+Ba thứ khác nhau:
+
+- **Subscription (Claude Pro):** quota tương tác và phiên theo lịch. Không kèm API.
+- **API:** trả tiền theo lượng dùng, tính riêng. Hiện không dùng.
+- **Runtime:** nơi mã chạy. Sản phẩm đã đăng trên Apify không cần Claude.
+
+| Tình huống | Sản phẩm bán hàng | Nghiên cứu và phát triển |
+|---|---|---|
+| Phiên Claude kết thúc | Vẫn chạy | Tiếp tục ở phiên theo lịch kế tiếp, đọc từ `state/` |
+| Máy tính tắt | Vẫn chạy | Vẫn chạy, phiên nằm trên đám mây của Anthropic |
+| Hết quota Claude | Vẫn chạy | Dừng tới khi quota mở lại, không mất trạng thái |
+
+| Phương án chạy engine | Chi phí | Kết luận |
+|---|---|---|
+| Phiên Claude theo lịch | Trong gói hiện có, dùng chung quota | **Chọn.** Có cả khả năng phán đoán. Chạy dày nhất mỗi giờ một lần [S32] |
+| GitHub Actions | Miễn phí | **Loại.** Điều khoản cấm việc không liên quan tới phát triển phần mềm của repo [S33] |
+| Cloudflare Workers | Có gói miễn phí, 5 cron | Dự phòng khi cần theo dõi hằng giờ |
+| LLM miễn phí (Groq, OpenRouter, Gemini) | $0, hạn mức thấp | Chưa cần: engine và sản phẩm không gọi LLM |
+| Model chạy trên máy | Điện, cần phần cứng | Chưa biết cấu hình máy; máy tắt thì dừng |
 
 ## Quyết định
 
 | ID | Quyết định | Lý do |
 |---|---|---|
-| AD-01 | Chưa tạo agent, dashboard, database, scheduler riêng | Chưa có doanh thu; chưa có dữ liệu để hiển thị |
-| AD-02 | Python thuần, không thư viện ngoài | $0, ít bảo trì |
-| AD-03 | Sổ cái JSONL, số nguyên cent, chuỗi hash | Dễ kiểm tra, tránh sai số |
-| AD-04 | Chưa tích hợp API sàn hoặc thanh toán | Chưa có tài khoản và khối lượng giao dịch |
-| AD-05 | Công cụ quét chạy cục bộ, không gửi mã khách ra ngoài; không in khóa bí mật | Bảo mật dữ liệu khách |
-
-Bước quét chạy cục bộ. Nếu dùng dịch vụ AI để đọc mã khách thì phải có sự đồng ý của khách.
-
-## Khi nào xây thêm
-
-| Thành phần | Điều kiện |
-|---|---|
-| Lịch chạy hằng ngày | E01 hoặc E02 đã hoạt động, có dữ liệu để báo cáo |
-| Dashboard | Có từ 2 nguồn thu hoặc 20 giao dịch |
-| Database | Nhiều tiến trình cùng ghi, hoặc trên 1.000 giao dịch |
-| Agent riêng | Một vai trò có quy trình lặp lại đã sinh lời |
+| AD-01 | Một model, nhiều vai trò; chưa tạo nhiều agent | Chưa có quy trình nào cần tách |
+| AD-02 | Engine chỉ dùng thư viện chuẩn | $0, ít hỏng |
+| AD-03 | Trạng thái là JSON trong Git | Sống qua mọi phiên, xem được lịch sử |
+| AD-04 | Engine không thể tiêu tiền, đăng bài hay nhắn khách | Các việc đó cần Founder |
+| AD-05 | Bỏ quét HN và bounty tự động | Chạy thử 120 kết quả, gần như không có kết quả dùng được |
+| AD-06 | Sản phẩm chỉ dùng API công khai, không đăng nhập, không proxy | Rủi ro điều khoản thấp, chi phí chạy thấp |

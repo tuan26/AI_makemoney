@@ -1,5 +1,7 @@
 # E01: Kiểm tra bảo mật app Lovable/Supabase
 
+> **Tạm dừng 24/12/2026:** cần Founder vận hành thường xuyên. Tài liệu giữ lại để dùng khi điều kiện thay đổi.
+
 **Giả thuyết:** người không chuyên đã dựng app bằng AI sẽ trả ít nhất $49 để biết app có lộ dữ liệu không trước khi ra mắt.
 
 | Quyết định | Điều kiện (tính từ ngày gig được duyệt) |

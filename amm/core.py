@@ -8,6 +8,7 @@ from pathlib import Path
 
 WEIGHTS = {"profit": 25, "speed": 25, "demand": 15, "automation": 15, "scale": 10, "capital": 10}
 KINDS = ("revenue", "refund", "expense")
+CATEGORIES = ("ai", "infra", "marketing", "fee", "other")
 
 
 class AMMError(Exception):
@@ -48,6 +49,8 @@ def rank(path):
 
 
 class Company:
+    project_start = "2026-12-24T00:00:00+00:00"  # ngày bắt đầu dự án
+
     def __init__(self, root):
         self.root = Path(root)
         self.ledger = self.root / "data" / "ledger.jsonl"
@@ -83,9 +86,11 @@ class Company:
         profit = totals["revenue"] - totals["refund"] - totals["expense"]
         return {**totals, "profit": profit, "cash": cash}
 
-    def record(self, kind, amount, business, evidence, approval=None):
+    def record(self, kind, amount, business, evidence, approval=None, category="other", recurring=False):
         if kind not in KINDS:
             raise AMMError(f"Loại giao dịch không hợp lệ: {kind}")
+        if category not in CATEGORIES:
+            raise AMMError(f"Nhóm chi phí không hợp lệ: {category}")
         if not business.strip() or not evidence.strip():
             raise AMMError("Phải có mô hình kinh doanh và mã chứng từ thật")
         cents = to_cents(amount)
@@ -98,6 +103,7 @@ class Company:
             "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "kind": kind, "cents": cents, "business": business,
             "evidence": evidence, "approval": approval,
+            "category": category, "recurring": bool(recurring),
             "prev": self._last if entries else "",
         }
         entry["hash"] = self._hash(entry)

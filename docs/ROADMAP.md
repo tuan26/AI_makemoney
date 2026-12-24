@@ -2,22 +2,22 @@
 
 | Mốc | Mục tiêu | Điều kiện hoàn thành |
 |---|---|---|
-| Phase 0 (đến 27/12/2026) | Chọn và chuẩn bị | Nghiên cứu xong ✔; gig E01 đã đăng; danh sách 10 người quen |
-| Phase 1 (đến 07/01/2027) | Giao dịch đầu tiên | Có tiền cọc E02 hoặc đơn E01 trả tiền |
-| Phase 2 (đến 24/01/2027) | Tự bù chi phí | Tiền đã nhận ≥ chi phí tháng |
-| Phase 3 (tháng 2–3) | Tự động hóa phần đã sinh lời | Từ 10 đơn cùng loại |
-| Phase 4 (tháng 4 trở đi) | Mở rộng | Hai tháng liên tiếp có lãi |
+| Phase 0 | Chọn và chuẩn bị | Xong ✔ sản phẩm E03 đã xây và chạy với dữ liệu thật |
+| Phase 1 (đến 10/01/2027) | Đăng bán E03 | Actor công khai, chạy lỗi dưới 5% |
+| Phase 2 (tháng 1–2) | Khách trả tiền đầu tiên | Tiền về sổ; sớm nhất 21–25/02/2027 theo lịch Apify [S34] |
+| Phase 3 (tháng 2–3) | Đủ bù chi phí | Tiền nhận mỗi tháng từ $20 |
+| Phase 4 (từ tháng 4) | Mở rộng mô hình có lãi | Hai tháng liên tiếp có lãi |
 
-Tiền Fiverr bị giữ khoảng 14 ngày: đơn E01 của Phase 1 có thể chỉ thành doanh thu ở Phase 2. Ngày là mục tiêu, không phải cam kết.
+Ngày là mục tiêu, không phải cam kết. Đa số Actor gần như không có người dùng, nên khả năng E03 thất bại là đáng kể.
 
 ## Backlog
 
 | Ưu tiên | Việc | Người làm |
 |---:|---|---|
-| 1 | Chuyển repo sang private | Founder |
-| 2 | Mở tài khoản và đăng gig E01 | Founder |
-| 3 | Nói chuyện với 10 cửa hàng (E02) | Founder |
-| 4 | Dựng bản nháp website cho người đồng ý xem | AI |
-| 5 | Đối chiếu giá 10 gig cạnh tranh trên Fiverr | AI + Founder (trang bị chặn trong môi trường này) |
-| 6 | Quét thêm GRANT, storage, edge function | AI, sau đơn E01 đầu tiên |
-| 7 | Kiểm chứng nhu cầu E03 | AI, sau mục 2 và 3 |
+| 1 | Tạo tài khoản Apify, bật 2FA | Founder |
+| 2 | Duyệt lịch chạy phiên Claude | Founder |
+| 3 | Tải mã, build, chạy thử trên Apify | AI, sau mục 1 |
+| 4 | Duyệt giá và cho phép đăng công khai | Founder |
+| 5 | Thẩm định 15 ngách đầu, chọn E04 | AI |
+| 6 | Thêm nhà cung cấp cho E03 (Workable, Recruitee, Personio) | AI, khi có người dùng hỏi hoặc trả tiền |
+| 7 | Chuyển repo sang private | Founder |

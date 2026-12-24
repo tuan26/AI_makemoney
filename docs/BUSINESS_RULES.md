@@ -8,9 +8,14 @@
 | BR-04 | Mọi khoản chi cần phê duyệt (hạn mức tự chi là $0) | Mã + test |
 | BR-05 | Tổng chi theo một phê duyệt không vượt hạn mức của nó | Mã + test |
 | BR-06 | Giao dịch phải có chứng từ, không ghi trùng | Mã + test |
-| BR-07 | Tạo file `governance/KILL_SWITCH` sẽ chặn mọi khoản chi | Mã + test |
+| BR-07 | Tạo file `governance/KILL_SWITCH` sẽ chặn mọi khoản chi và dừng engine | Mã + test |
 | BR-08 | Đề xuất chia lợi nhuận 50/20/30, chỉ khi có lãi và có tiền | Mã + test |
 | BR-09 | AI không tự sửa hạn mức hoặc phê duyệt | Quy trình, xem giới hạn bên dưới |
+| BR-11 | Tạm dừng mô hình cần Founder vận hành thường xuyên | Cột `gate` |
+| BR-12 | Dừng hoặc mở rộng thử nghiệm chỉ theo tiền đã nhận và ngưỡng đặt trước | Mã + test |
+| BR-13 | Sổ tài khoản không chứa trường mật khẩu, token, khóa | Mã + test |
+| BR-14 | Trước khi xây sản phẩm phải đo đối thủ; loại nếu người bán hạng 10 dưới 10 người dùng/30 ngày | `amm probe` + PLAYBOOK |
+| BR-15 | Doanh thu chưa nhận, tiền thưởng chưa xác nhận không phải vốn | Chỉ ghi sổ khi tiền đã về |
 | BR-10 | Không gửi tin hàng loạt; Founder gửi mọi chào hàng | Quy trình |
 
 **Cách duyệt chi:** Founder thêm vào `governance/approvals.json`:

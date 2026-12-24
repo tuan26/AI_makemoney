@@ -1,0 +1,29 @@
+{
+  "title": "Company Hiring Monitor",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "companies": {
+      "title": "Companies",
+      "type": "array",
+      "description": "Job board URLs (https://jobs.lever.co/acme), provider and slug (greenhouse:acme), or just the slug (acme).",
+      "editor": "stringList",
+      "items": {"type": "string"},
+      "minItems": 1,
+      "prefill": ["greenhouse:gitlab"]
+    },
+    "onlyChanges": {
+      "title": "Only return changes",
+      "type": "boolean",
+      "description": "On: return jobs that are new, changed or closed since your last run. The first run records a baseline and returns summaries only. Off: return every open job on every run.",
+      "default": true
+    },
+    "includeDescriptions": {
+      "title": "Include job descriptions",
+      "type": "boolean",
+      "description": "Add the full job description as plain text.",
+      "default": false
+    }
+  },
+  "required": ["companies"]
+}

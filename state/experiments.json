@@ -1,0 +1,25 @@
+{
+ "E01": {
+  "name": "Kiểm tra bảo mật app (Fiverr)",
+  "status": "parked",
+  "reason": "Cần Founder giao tiếp và duyệt từng đơn"
+ },
+ "E02": {
+  "name": "Website cửa hàng VN",
+  "status": "parked",
+  "reason": "Cần Founder bán hàng"
+ },
+ "E03": {
+  "name": "Company Hiring Monitor (Apify)",
+  "status": "waiting_founder",
+  "started_at": null,
+  "scale_at_paid": 2,
+  "stop_after_days": 90,
+  "product": "products/hiring-monitor"
+ },
+ "E04": {
+  "name": "Actor thứ hai, chọn từ dữ liệu",
+  "status": "research",
+  "reason": "Bắt đầu khi E03 đã đăng"
+ }
+}

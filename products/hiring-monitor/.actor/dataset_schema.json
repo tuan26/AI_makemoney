@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "signals": {
+      "title": "Hiring signals",
+      "transformation": {"fields": ["company", "openJobs", "openJobsLastRun", "newJobs", "closedJobs", "growthPercent", "firstTimeDepartments", "error"]},
+      "display": {"component": "table"}
+    },
+    "jobs": {
+      "title": "Jobs",
+      "transformation": {"fields": ["change", "company", "title", "department", "locations", "salary", "postedAt", "url"]},
+      "display": {"component": "table", "properties": {"url": {"format": "link"}}}
+    }
+  }
+}

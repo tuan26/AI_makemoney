@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "hiring-monitor",
+  "title": "Company Hiring Monitor: New & Closed Jobs",
+  "description": "Track which roles companies open, close or change on Greenhouse, Lever and Ashby. Get a hiring-signal summary per company and pay only for what changed.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "./Dockerfile",
+  "input": "./input_schema.json",
+  "defaultMemoryMbytes": 512,
+  "storages": {"dataset": "./dataset_schema.json"}
+}

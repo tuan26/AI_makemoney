@@ -1,15 +1,24 @@
 # Phase 0: Nghiên cứu cơ hội (24/12/2026)
 
-## Kết luận
+## Kết luận sau vòng đánh giá lại
 
-| Thử nghiệm | Vai trò | Điểm | Tiền về sớm nhất |
-|---|---|---:|---|
-| [E01](experiments/E01-app-audit.md) Kiểm tra bảo mật app Lovable/Supabase | Nguồn thu chính | 71,0 | Khoảng 14 ngày sau khi đơn hoàn tất (Fiverr giữ tiền) |
-| [E02](experiments/E02-local-website.md) Website cho cửa hàng VN | Đường tới đồng đầu tiên | 68,0 | Ngay khi khách đặt cọc |
-| [E03](experiments/E03-apify-actor.md) Apify Actor | Thu nhập tự động về sau | 64,5 | Chưa ước lượng được |
+Đã xét 46 cơ hội, với bộ lọc mới: mô hình cần Founder bán hoặc giao hàng thường xuyên thì tạm dừng.
 
-Đã xét 37 cơ hội: 31 được chấm điểm, 6 bị loại từ trước do vượt vốn, điều khoản hoặc pháp lý.
-Danh sách đầy đủ: [opportunities.csv](opportunities/opportunities.csv). Chạy `python3 -m amm rank` để tính lại.
+| Thử nghiệm | Trạng thái | Lý do |
+|---|---|---|
+| [E03](experiments/E03-hiring-monitor.md) Company Hiring Monitor | **Chờ tài khoản** | Bán nhiều lần, chạy và thu tiền không cần Founder |
+| E04 Actor thứ hai | Đang nghiên cứu | Chọn từ dữ liệu quét chợ hằng tuần |
+| [E01](experiments/E01-app-audit.md) Kiểm tra bảo mật app | Tạm dừng | Cần Founder giao tiếp từng đơn. Nếu mở lại, chỉ bán gói báo cáo; không bán sửa lỗi |
+| [E02](experiments/E02-local-website.md) Website cửa hàng VN | Tạm dừng | Cần Founder bán hàng. Cách tiếp cận hợp lệ duy nhất đã xét là khách tự tìm đến; chào hàng hàng loạt cần đồng ý trước |
+
+Danh sách: [opportunities.csv](opportunities/opportunities.csv), `python3 -m amm rank`.
+
+## Dữ liệu thật từ Apify Store (24/12/2026)
+
+- 142.475 Actor. Hạng 1.000 có 86 người dùng/30 ngày; hạng 5.000 còn 5 [S26].
+- Apify nói trả nhà phát triển khoảng $1,4–2 triệu mỗi tháng; con số chưa được kiểm toán [S35]. Phần lớn chảy về số ít sản phẩm.
+- Người bán tự công bố: $466 trong khoảng 3 tháng, 64% đến từ một sản phẩm [S36].
+- Bị loại nhờ đo trước: hóa đơn điện tử EU, gói thầu chính phủ, quét Supabase, sitemap, SEC, bằng sáng chế.
 
 ## Những điều làm thay đổi kế hoạch ban đầu
 
@@ -20,20 +29,11 @@ Danh sách đầy đủ: [opportunities.csv](opportunities/opportunities.csv). C
 5. **Không được tự động hóa khâu gửi chào hàng.** Fiverr cấm bot nhắn hàng loạt và tin nhắn quảng cáo [S23]. Phần tự động hóa phải nằm ở khâu giao hàng.
 6. **Claude Pro giá $20/tháng** nếu trả theo tháng [S24], gấp đôi vốn. Không mua thêm API ở giai đoạn này.
 
-## Vì sao chọn E01
-
-- Upwork báo việc sửa sản phẩm do AI tạo tăng 70%/năm; nhóm phát triển phần mềm tăng 8,3 lần từ 2023 [S1]. Đây là số của chính Upwork, chưa được kiểm chứng độc lập.
-- Có giá tham chiếu: từ $199 [S2], $497 [S3], $1.500 [S4].
-- Có sự kiện mới: Supabase ngừng tự mở bảng mới cho Data API; mốc áp dụng cho dự án cũ là 30/10/2026 [S5].
-- Phần quét tự động đã làm xong và chạy được.
-
-**Điểm yếu:** tìm nhanh đã thấy hơn 15 gig giống hệt. Tài khoản mới chưa có đánh giá, nên khả năng không có đơn trong 14 ngày là đáng kể. Vì vậy E02 chạy song song.
-
 ## Độ tin cậy
 
-- **B:** có nguồn từ tìm kiếm, phần lớn đọc qua đoạn trích. Môi trường này chặn mở trực tiếp hầu hết trang nguồn. Chỉ [S24] được đọc nguyên trang.
+- **B:** có nguồn từ tìm kiếm, phần lớn đọc qua đoạn trích. Môi trường này chặn mở trực tiếp hầu hết trang nguồn. Các nguồn đọc trực tiếp: [S24], [S26], [S32], [S33], [S34].
 - **C:** nhận định của AI, chưa có dữ liệu.
-- **A:** dành cho nhu cầu đã có khách trả tiền. **Hiện chưa có cơ hội nào đạt mức A.**
+- **A:** đo trực tiếp từ dữ liệu gốc. Đo được người dùng của đối thủ không có nghĩa là họ sẽ mua của ta. **Chưa mô hình nào có khách trả tiền.**
 
 Điểm thành phần 1–10 là đánh giá của AI. Chênh lệch vài điểm giữa hai cơ hội không có ý nghĩa thống kê.
 
@@ -66,3 +66,14 @@ Danh sách đầy đủ: [opportunities.csv](opportunities/opportunities.csv). C
 - S23: [Fiverr Community Standards](https://help.fiverr.com/hc/en-us/articles/32242973123985), [Upwork bots](https://support.upwork.com/hc/en-us/articles/43342677368467-Use-bots-and-other-automation-properly)
 - S24: [Claude pricing](https://claude.com/pricing)
 - S25: [Fiverr fees](https://vaultleap.com/blog/fiverr-fees-explained-2026), [AI trên Fiverr](https://help.fiverr.com/hc/en-us/articles/37333301560593)
+- S26: [Apify Store API](https://api.apify.com/v2/store), đo 24/12/2026
+- S27: [E-Invoice Validator](https://apify.com/eleqant/e-invoice-validator-parser), [Parser](https://apify.com/fast_data_asap/xrechnung-zugferd-einvoice-parser)
+- S28: [Supabase RLS Scanner](https://apify.com/renzomacar/supabase-rls-scanner), [Pre-Launch Audit](https://apify.com/pricegate/pricegate-7.md)
+- S29: [RapidAPI payouts](https://docs.rapidapi.com/docs/payouts-and-finance), [Trustpilot](https://ca.trustpilot.com/review/rapidapi.com)
+- S30: [x402 và MCP](https://eseospace.com/blog/mcp-payments-x402-and-stripe/)
+- S31: [Apify Affiliate](https://apify.com/partners/affiliate)
+- S32: [Claude Code scheduled tasks](https://code.claude.com/docs/en/routines)
+- S33: [Điều khoản GitHub Actions](https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features)
+- S34: [Điều khoản đăng bán Apify](https://docs.apify.com/legal/store-publishing-terms-and-conditions), [lịch trả tiền](https://docs.apify.com/actors/monetize/monthly-payouts)
+- S35: [Phân tích số liệu trả tiền của Apify](https://explainx.ai/blog/apify-2-million-creator-payouts-agents-pay-for-tools-x402-claimed-vs-verified-december-2026)
+- S36: [Ba tháng bán Actor, số liệu thật](https://dev.to/fade97/three-months-of-selling-scrapers-on-the-apify-store-with-the-real-numbers-5fd0)

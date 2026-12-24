@@ -3,3 +3,4 @@ __pycache__/
 .env*
 # Dữ liệu khách hàng, danh sách liên hệ, mã nguồn khách: KHÔNG BAO GIỜ commit
 private/
+reports/*.tmp

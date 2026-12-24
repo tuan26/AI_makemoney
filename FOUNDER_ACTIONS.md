@@ -1,21 +1,27 @@
 # Founder Action Required
 
-Tổng chi phí của các bước này: **$0**. Không cần dùng tới 10 USD vốn.
+## 1. Tài khoản Apify (cần ngay, khoảng 10 phút)
 
-## Làm ngay
+| Mục | Nội dung |
+|---|---|
+| Nền tảng | Apify, chợ công cụ dữ liệu trả tiền theo lượt dùng |
+| Đăng ký | https://console.apify.com/sign-up |
+| Mục đích | Bán Company Hiring Monitor (E03), sản phẩm đã xây xong |
+| Chi phí | $0. Không nhập thẻ, không mua gói Creator |
+| Kiếm tiền | Nhận 80% doanh thu trừ chi phí chạy. Người dùng gói miễn phí không tạo doanh thu |
+| Rút tiền | Từ $20 qua PayPal, từ $100 qua cách khác. Hóa đơn ngày 11, trả ngày 21–25 tháng sau |
+| Việt Nam | **Chưa xác nhận.** Tài liệu Apify không liệt kê nước. Hãy kiểm tra ở Development → Insights → Payouts |
+| Quyền cần cấp | Một khóa API. Chưa gửi vội: khi tài khoản sẵn sàng, tôi mở biểu mẫu bảo mật để anh nhập, tôi không nhìn thấy khóa |
+| Tự động hóa | Rất cao: chạy, giao hàng, thu tiền đều do nền tảng làm |
 
-| # | Việc | Vì sao |
-|---|---|---|
-| 1 | Chuyển repo sang **private** (Settings → General → Danger Zone) | Repo đang public, chiến lược giá và sổ cái sẽ lộ. Làm trước khi ghi giao dịch đầu tiên |
-| 2 | Tạo hồ sơ người bán Fiverr, xác minh danh tính, nối cách nhận tiền | Mở thử nghiệm E01. Nội dung đăng đã soạn sẵn |
-| 3 | Liệt kê 10 người quen có cửa hàng hoặc dịch vụ và nhắn từng người theo mẫu E02 | Đường ngắn nhất tới tiền thật, không mất phí sàn |
+**Anh làm:** tạo tài khoản, dùng mật khẩu riêng và bật 2FA (Apify từng bị xâm nhập tháng 11/2026), kiểm tra Việt Nam ở mục Payouts. KYC bằng CCCD chỉ cần trước lần rút đầu.
 
-## Chỉ Founder trả lời được
+**AI làm sau đó:** tải mã, build, chạy thử, soạn trang bán, theo dõi lỗi và doanh thu. Trước khi đăng công khai, tôi xin anh duyệt một lần.
 
-- Anh có tự kiểm tra được bản vá Supabase/React trước khi giao khách không? Nếu không, E01 chỉ bán gói báo cáo.
-- Mỗi tuần anh có bao nhiêu giờ? Kế hoạch hiện giả định 5 giờ.
-- Gói Claude hiện tại anh đã trả riêng chưa, hay phải tính vào 10 USD?
+## 2. Repo đang public
+
+Ai cũng đọc được chiến lược, giá và báo cáo. Đổi ở GitHub: Settings → General → Danger Zone.
 
 ## Chưa cần
 
-Quảng cáo, tên miền, API key, Upwork Connects, tài khoản mạng xã hội, PayPal Business.
+Fiverr, Upwork, Devpost, Telegram, mạng xã hội, tên miền, API trả phí. PayPal chỉ cần khi Apify có doanh thu.
