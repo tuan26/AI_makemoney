@@ -5,7 +5,7 @@ Mục tiêu của mỗi phiên: đưa một mô hình đến gần tiền thật
 ## Trước khi làm
 
 1. Có `governance/KILL_SWITCH`: dừng.
-2. Kiểm tra phiên bằng công cụ `get_session`. Nếu `isUsingOverage` là true: dừng ngay và ghi lý do.
+2. Kiểm tra chi phí: nếu có công cụ `get_session` và `isUsingOverage` là true thì dừng. Nếu không có công cụ đó, chỉ làm tiếp khi `usage_credits` của Claude trong `state/accounts.json` là `confirmed_off`. Chỉ Founder được xác nhận điều này.
 3. Đọc `reports/LATEST.md`, `state/experiments.json`, `state/accounts.json`. Chạy `python3 -m amm tick`.
 
 ## Làm theo thứ tự, dừng khi đã xong hai việc có giá trị

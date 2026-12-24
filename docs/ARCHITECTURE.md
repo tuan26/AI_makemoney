@@ -40,6 +40,18 @@ Ba thứ khác nhau:
 | Máy tính tắt | Vẫn chạy | Vẫn chạy, phiên nằm trên đám mây của Anthropic |
 | Hết quota Claude | Vẫn chạy | Dừng tới khi quota mở lại, không mất trạng thái |
 
+### Đã kiểm chứng tới đâu (24/12/2026)
+
+| Điều cần kiểm chứng | Kết quả |
+|---|---|
+| Tác vụ tự mở phiên mới trên đám mây | **Đã thấy chạy**, kích hoạt thủ công lúc 09:16 UTC |
+| Phiên làm được việc và push lên repo | **Chưa được.** Phiên không có repo, nên đã dừng an toàn |
+| Chạy đúng giờ đã đặt | Chưa thấy; lần đầu 04:34 ngày 25/12 giờ Việt Nam |
+| Chạy khi máy tính Founder tắt | Theo [tài liệu](https://code.claude.com/docs/en/routines) là được; chưa thử riêng |
+| Hết quota | Theo tài liệu, lượt chạy bị từ chối tới khi quota mở lại. Nếu bật usage credits thì có thể tính thêm tiền |
+
+Hệ thống **chưa** hoạt động liên tục 24/7.
+
 | Phương án chạy engine | Chi phí | Kết luận |
 |---|---|---|
 | Phiên Claude theo lịch | Trong gói hiện có, dùng chung quota | **Chọn.** Có cả khả năng phán đoán. Chạy dày nhất mỗi giờ một lần [S32] |

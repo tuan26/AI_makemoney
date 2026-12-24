@@ -2,7 +2,13 @@
 
 Thứ tự theo hạn. Tổng thời gian khoảng 1 giờ 15 phút, chi phí $0.
 
-## 0. Tắt quota trả thêm tiền (1 phút)
+## 0. Hoàn tất tác vụ hằng ngày (3 phút)
+
+Lần chạy thử đầu tiên khởi động được nhưng không có repo, nên đã dừng. Việc cần làm:
+
+1. Mở https://claude.ai/code/routines/trig_01LPJ1BYCG3LztV9W3LiGp8u, bấm sửa, thêm repo `tuan26/AI_makemoney`, lưu.
+2. Kiểm tra quota trả thêm tiền như dưới đây, rồi nhắn cho AI "usage credits đã tắt".
+
 
 Mở https://claude.ai/settings/usage và bảo đảm **usage credits đang tắt**. Nếu bật, tác vụ hằng ngày có thể phát sinh tiền khi hết quota. Nếu tắt, tác vụ chỉ tạm dừng.
 

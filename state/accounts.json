@@ -1,4 +1,13 @@
 {
+ "Claude": {
+  "status": "requested",
+  "url": "https://claude.ai/code/routines",
+  "purpose": "Chạy tác vụ hằng ngày",
+  "cost": "$0 thêm nếu usage credits tắt",
+  "usage_credits": "unknown",
+  "founder_task": "Thêm repo AI_makemoney vào tác vụ hằng ngày; xác nhận usage credits đang tắt",
+  "ai_task": "Chạy thử lại và báo kết quả"
+ },
  "GitHub": {
   "status": "active",
   "url": "https://github.com",

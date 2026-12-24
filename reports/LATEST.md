@@ -1,4 +1,4 @@
-# Báo cáo ngày 2026-12-24 09:16 UTC
+# Báo cáo ngày 2026-12-24 09:19 UTC
 
 ## Tiền
 | Chỉ số | Giá trị | Loại số liệu |
@@ -11,6 +11,7 @@
 | Doanh thu đã xác nhận, chờ trả | $0.00 | Nền tảng xác nhận, chưa phải tiền |
 
 ## Cần Founder
+- Claude: Thêm repo AI_makemoney vào tác vụ hằng ngày; xác nhận usage credits đang tắt
 - Apify: Tạo tài khoản, bật 2FA, kiểm tra Việt Nam có trong mục Payouts
 - DEV: Tạo tài khoản; đọc lại và đăng bài trước 28/12 14:59 giờ Việt Nam
 - Sentry: Tạo tài khoản, tạo project Python, chụp 3-4 màn hình theo hướng dẫn
@@ -26,6 +27,7 @@
 
 ## Kết quả thử nghiệm
 - Phiên xây dựng: một lần chờ duyệt 4 giờ 35 phút, sau đó phải nạp lại 262.183 token
+- Chạy thử tác vụ hằng ngày: tự khởi động được nhưng thiếu repo nên dừng an toàn, chưa làm việc nào
 
 ## Việc tiếp theo
 - Hoàn thiện bài E05 khi có tài khoản Sentry và DEV
